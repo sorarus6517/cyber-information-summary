@@ -314,17 +314,6 @@ CVE-2026-123007に言及した公的機関の発表です。
 ・JPCERT/CC 11月26日
 ```
 
-### CVE-2026-106931
-
-そのまま投稿できます [ 153 / 280 ]
-
-```
-CVE-2026-106931（EG Secure Solutions SiteGuard Server Edition）に言及した公的機関の発表です。
-
-・JPCERT/CC 10月14日
-・CISA 10月20日（悪用確認として登録）
-```
-
 ### 「Siemens」に触れた発表（2機関・31件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
@@ -360,4 +349,18 @@ CVE-2026-106931（EG Secure Solutions SiteGuard Server Edition）に言及した
 - CISA 11月17日 … Siemens ROS#
 - CISA 11月17日 … Siemens Simcenter Femap
 - JVN 11月25日 JVNVU#98354779 … Siemens製品に対するアップデート（2026年11月）
+
+### 「Google」に触れた発表（3機関・9件）
+
+同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
+
+- JPCERT/CC 10月15日 … Weekly Report: Google Chromeに複数の脆弱性
+- JVN 10月15日 JVNVU#95613365 … Google BoringSSL証明書検証における複数の名前制約回避の脆弱性
+- JPCERT/CC 10月21日 … Weekly Report: Google Chromeに複数の脆弱性
+- CISA 10月27日 … 悪用確認(KEV): Google Brotli — Unchecked Return Value (CVE-2026-111497)
+- JPCERT/CC 10月28日 … Weekly Report: Google Chromeに複数の脆弱性
+- JPCERT/CC 11月5日 … Weekly Report: Google Chromeに複数の脆弱性
+- JPCERT/CC 11月11日 … Weekly Report: Google Chromeに複数の脆弱性
+- JPCERT/CC 11月18日 … Weekly Report: Google Chromeに複数の脆弱性
+- JPCERT/CC 11月26日 … Weekly Report: Google Chromeに複数の脆弱性
 
