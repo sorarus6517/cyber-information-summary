@@ -10,18 +10,17 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ---
 
-## 1. 本日のまとめ（注意: 3日前の分です。新しい発表がまだありません）
+## 1. 本日のまとめ
 
-**本文** [ 223 / 280 ]
+**本文** [ 156 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】11月27日
+【本日の公式セキュリティ情報】11月30日
 
 主な発表:
-・CISA Adds Three Known Exploited Vulnerabilities to Catalog
-・EspoCRMにおけるクロスサイトスクリプティングの脆弱性
+・Siemens製品に対するアップデート（2026年11月）
 
-日本の機関（JVN）からは2件。
+日本の機関（JVN）からは1件。
 詳細はリプライのリンクから。
 ```
 
@@ -37,16 +36,15 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 250 / 280 ]
+**本文** [ 165 / 280 ]
 
 ```
-【今週の公式セキュリティ情報】11月23日〜11月29日
+【今週の公式セキュリティ情報】11月30日〜12月6日
 
 主な発表:
-・CISA Adds Three Known Exploited Vulnerabilities to Catalog
-・EspoCRMにおけるクロスサイトスクリプティングの脆弱性
+・Siemens製品に対するアップデート（2026年11月）
 
-日本の機関（JPCERT/CC・JVN・IPA）からは33件。
+日本の機関（JVN）からは1件。
 詳細はリプライのリンクから。
 ```
 
@@ -54,7 +52,7 @@ https://cyber-information-summary.pages.dev/
 
 ```
 一覧はこちら
-https://cyber-information-summary.pages.dev/w/2026-W48.html
+https://cyber-information-summary.pages.dev/w/2026-W49.html
 #セキュリティ #脆弱性情報
 ```
 
@@ -62,12 +60,12 @@ https://cyber-information-summary.pages.dev/w/2026-W48.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### CISA（2026年11月27日）
+### JVN（2026年11月30日）
 
-本文 [ 80 / 280 ]
+本文 [ 66 / 280 ]
 
 ```
-【CISA】CISA Adds Three Known Exploited Vulnerabilities to Catalog
+【JVN】Siemens製品に対するアップデート（2026年11月）
 #セキュリティ
 ```
 
@@ -75,183 +73,7 @@ https://cyber-information-summary.pages.dev/w/2026-W48.html
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog
-```
-
-### JVN（2026年11月27日）
-
-本文 [ 72 / 280 ]
-
-```
-【JVN】EspoCRMにおけるクロスサイトスクリプティングの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN36592422/
-```
-
-### JVN（2026年11月27日）
-
-本文 [ 147 / 280 ]
-
-```
-【JVN】スマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」における入力リストによる制限が不十分なことに起因する複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN19729125/
-```
-
-### JVN（2026年11月26日）
-
-本文 [ 90 / 280 ]
-
-```
-【JVN】Androidアプリ「東京消防庁公式アプリ」におけるパストラバーサルの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN16383801/
-```
-
-### JVN（2026年11月26日）
-
-本文 [ 49 / 280 ]
-
-```
-【JVN】baserCMSにおける複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN25972114/
-```
-
-### JPCERT/CC（2026年11月26日）
-
-本文 [ 78 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のPalo Alto Networks製品に脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261126.html#1
-```
-
-### JPCERT/CC（2026年11月26日）
-
-本文 [ 84 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Synology DiskStation Managerに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261126.html#2
-```
-
-### JPCERT/CC（2026年11月26日）
-
-本文 [ 70 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Microsoft Edgeに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261126.html#3
-```
-
-### JPCERT/CC（2026年11月26日）
-
-本文 [ 84 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: IBM Guardium Data Protectionに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261126.html#4
-```
-
-### JPCERT/CC（2026年11月26日）
-
-本文 [ 80 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: UniFi Access Applicationに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261126.html#5
-```
-
-### JPCERT/CC（2026年11月26日）
-
-本文 [ 60 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Rubyに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261126.html#6
-```
-
-### JPCERT/CC（2026年11月26日）
-
-本文 [ 67 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Drupal coreに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261126.html#7
+https://jvn.jp/vu/JVNVU98354779/
 ```
 
 ---
@@ -348,7 +170,7 @@ CVE-2026-123007に言及した公的機関の発表です。
 - CISA 11月17日 … Siemens SIMATIC
 - CISA 11月17日 … Siemens ROS#
 - CISA 11月17日 … Siemens Simcenter Femap
-- JVN 11月25日 JVNVU#98354779 … Siemens製品に対するアップデート（2026年11月）
+- JVN 11月30日 JVNVU#98354779 … Siemens製品に対するアップデート（2026年11月）
 
 ### 「Google」に触れた発表（3機関・9件）
 

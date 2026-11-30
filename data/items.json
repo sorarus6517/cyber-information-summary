@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-11-29T17:56:55.869982+00:00",
+ "generated_at": "2026-11-30T00:24:28.232427+00:00",
  "count": 469,
  "items": [
+  {
+   "title": "Siemens製品に対するアップデート（2026年11月）",
+   "url": "https://jvn.jp/vu/JVNVU98354779/",
+   "published": "2026-11-30T00:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-11-05T06:56:25.797139+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
@@ -356,18 +368,6 @@
    "published": "2026-11-25T03:00:00+00:00",
    "date_estimated": false,
    "first_seen": "2026-11-25T08:45:04.513229+00:00",
-   "source_id": "jvn",
-   "source_name": "JVN(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
-  },
-  {
-   "title": "Siemens製品に対するアップデート（2026年11月）",
-   "url": "https://jvn.jp/vu/JVNVU98354779/",
-   "published": "2026-11-25T00:15:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-11-05T06:56:25.797139+00:00",
    "source_id": "jvn",
    "source_name": "JVN(日本)",
    "country": "JP",

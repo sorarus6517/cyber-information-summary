@@ -1121,13 +1121,18 @@
     "CWE-829"
    ],
    "desc_en": "Ivanti Connect Secure 22.8R2.4 mishandles the manner in which the dsinvoked broker trusts DSCache configuration data, leading to privilege escalation to root, as exploited in the wild in October 2026.",
-   "fetched_at": "2026-10-30T18:04:32.291769+00:00",
+   "fetched_at": "2026-11-30T00:24:30.567583+00:00",
    "found": true,
    "id": "CVE-2026-111357",
-   "last_modified": "2026-10-30T04:18:10.020",
-   "products": [],
+   "last_modified": "2026-10-31T04:18:16.040",
+   "products": [
+    [
+     "ivanti",
+     "connect_secure"
+    ]
+   ],
    "published": "2026-10-15T21:17:13.190",
-   "status": "Awaiting Analysis"
+   "status": "Analyzed"
   },
   "CVE-2026-111497": {
    "cvss": {
@@ -2791,5 +2796,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-11-29T17:56:57.562290+00:00"
+ "generated_at": "2026-11-30T00:24:30.382619+00:00"
 }
