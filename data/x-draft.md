@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年11月30日 自動生成）
+# Xの投稿下書き（2026年12月1日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,15 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 156 / 280 ]
+**本文** [ 227 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】11月30日
+【本日の公式セキュリティ情報】12月1日
 
 主な発表:
-・Siemens製品に対するアップデート（2026年11月）
+・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
 
-日本の機関（JVN）からは1件。
+日本の機関（JPCERT/CC・JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,15 +36,15 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 165 / 280 ]
+**本文** [ 237 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】11月30日〜12月6日
 
 主な発表:
-・Siemens製品に対するアップデート（2026年11月）
+・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
 
-日本の機関（JVN）からは1件。
+日本の機関（JPCERT/CC・JVN）からは3件。
 詳細はリプライのリンクから。
 ```
 
@@ -59,6 +59,70 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### JPCERT/CC（2026年12月1日）
+
+本文 [ 133 / 280 ]
+
+```
+【JPCERT/CC】注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/at/2026/at260036.html
+```
+
+### JVN（2026年12月1日）
+
+本文 [ 75 / 280 ]
+
+```
+【JVN】Movable TypeにおけるOSコマンドインジェクションの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN73624238/
+```
+
+### CISA（2026年11月30日）
+
+本文 [ 78 / 280 ]
+
+```
+【CISA】CISA Adds Two Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
+```
+
+### CISA（2026年11月30日）
+
+本文 [ 85 / 280 ]
+
+```
+【CISA】Defending Against Malicious Use of Agentic Offensive Frameworks
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
+```
 
 ### JVN（2026年11月30日）
 

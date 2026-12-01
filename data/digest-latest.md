@@ -1,8 +1,10 @@
-件名: 今週のサイバー注意喚起まとめ(2026年11月30日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月1日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
+・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)（2026年12月1日）
+  https://www.jpcert.or.jp/at/2026/at260036.html
 ・Weekly Report: 複数のPalo Alto Networks製品に脆弱性（2026年11月26日）
   https://www.jpcert.or.jp/wr/2026/wr261126.html#1
 ・Weekly Report: Synology DiskStation Managerに複数の脆弱性（2026年11月26日）
@@ -49,6 +51,8 @@
   https://www.jpcert.or.jp/wr/2026/wr261126.html#22
 
 ■ JVN(日本)
+・Movable TypeにおけるOSコマンドインジェクションの脆弱性（2026年12月1日）
+  https://jvn.jp/jp/JVN73624238/
 ・Siemens製品に対するアップデート（2026年11月）（2026年11月30日）
   https://jvn.jp/vu/JVNVU98354779/
 ・EspoCRMにおけるクロスサイトスクリプティングの脆弱性（2026年11月27日）
@@ -67,22 +71,18 @@
   https://jvn.jp/vu/JVNVU95723901/
 ・CISA ICS Advisory / ICS Medical Advisory（2026年11月24日）（2026年11月25日）
   https://jvn.jp/vu/JVNVU93291989/
-・Zoraxyにおける複数の脆弱性（2026年11月24日）
-  https://jvn.jp/jp/JVN84156789/
 
 ■ CISA(米国)
+・CISA Adds Two Known Exploited Vulnerabilities to Catalog（2026年11月30日）
+  https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
+・Defending Against Malicious Use of Agentic Offensive Frameworks（2026年11月30日）
+  https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
 ・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年11月27日）
   https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog
 ・CISA Adds 10 Known Exploited Vulnerabilities to Catalog（2026年11月25日）
   https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog
 ・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年11月24日）
   https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog
-・Danfoss AK-SM 8xxA Series（2026年11月24日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03
-・Schneider Electric EcoStruxure Power Build Rapsody software（2026年11月24日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02
-・AutomationDirect C-More EA9 Programming Software（2026年11月24日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01
 
 ■ NCSC(英国)
 ・Introducing CORNERSTONE: delivering external services for the NCSC（2026年11月24日）
