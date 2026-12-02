@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月1日 自動生成）
+# Xの投稿下書き（2026年12月2日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,15 +12,16 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 227 / 280 ]
+**本文** [ 241 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月1日
+【本日の公式セキュリティ情報】12月2日
 
 主な発表:
-・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
+・OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）
+・CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）
 
-日本の機関（JPCERT/CC・JVN）からは2件。
+日本の機関（JPCERT/CC・JVN）からは18件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,15 +37,16 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 237 / 280 ]
+**本文** [ 259 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】11月30日〜12月6日
 
 主な発表:
 ・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
+・WAGO OS Linux
 
-日本の機関（JPCERT/CC・JVN）からは3件。
+日本の機関（JPCERT/CC・JVN・IPA）からは23件。
 詳細はリプライのリンクから。
 ```
 
@@ -60,12 +62,12 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### JPCERT/CC（2026年12月1日）
+### JVN（2026年12月2日）
 
-本文 [ 133 / 280 ]
+本文 [ 79 / 280 ]
 
 ```
-【JPCERT/CC】注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
+【JVN】OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）
 #セキュリティ
 ```
 
@@ -73,15 +75,15 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 
 ```
 原文はこちら
-https://www.jpcert.or.jp/at/2026/at260036.html
+https://jvn.jp/vu/JVNVU93781704/
 ```
 
-### JVN（2026年12月1日）
+### JVN（2026年12月2日）
 
-本文 [ 75 / 280 ]
+本文 [ 79 / 280 ]
 
 ```
-【JVN】Movable TypeにおけるOSコマンドインジェクションの脆弱性
+【JVN】CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）
 #セキュリティ
 ```
 
@@ -89,47 +91,15 @@ https://www.jpcert.or.jp/at/2026/at260036.html
 
 ```
 原文はこちら
-https://jvn.jp/jp/JVN73624238/
+https://jvn.jp/vu/JVNVU96910018/
 ```
 
-### CISA（2026年11月30日）
-
-本文 [ 78 / 280 ]
-
-```
-【CISA】CISA Adds Two Known Exploited Vulnerabilities to Catalog
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
-```
-
-### CISA（2026年11月30日）
-
-本文 [ 85 / 280 ]
-
-```
-【CISA】Defending Against Malicious Use of Agentic Offensive Frameworks
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
-```
-
-### JVN（2026年11月30日）
+### JVN（2026年12月2日）
 
 本文 [ 66 / 280 ]
 
 ```
-【JVN】Siemens製品に対するアップデート（2026年11月）
+【JVN】Siemens製品に対するアップデート（2026年12月）
 #セキュリティ
 ```
 
@@ -137,7 +107,151 @@ https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-u
 
 ```
 原文はこちら
-https://jvn.jp/vu/JVNVU98354779/
+https://jvn.jp/vu/JVNVU94213869/
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 65 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: GeoServerに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#1
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 97 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#2
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 73 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: 複数のJenkinsプラグインに脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#3
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 67 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: 複数のMozilla製品に脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#4
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 69 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: Apache Tomcatに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#5
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 63 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: OpenSSLに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#6
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 66 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: 複数のVMware製品に脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#7
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 64 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: 複数のASUS製品に脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#8
+```
+
+### JPCERT/CC（2026年12月2日）
+
+本文 [ 65 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: 複数のAdobe製品に脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261202.html#9
 ```
 
 ---
@@ -200,7 +314,7 @@ CVE-2026-123007に言及した公的機関の発表です。
 ・JPCERT/CC 11月26日
 ```
 
-### 「Siemens」に触れた発表（2機関・31件）
+### 「Siemens」に触れた発表（2機関・32件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
 
@@ -235,8 +349,9 @@ CVE-2026-123007に言及した公的機関の発表です。
 - CISA 11月17日 … Siemens ROS#
 - CISA 11月17日 … Siemens Simcenter Femap
 - JVN 11月30日 JVNVU#98354779 … Siemens製品に対するアップデート（2026年11月）
+- JVN 12月2日 JVNVU#94213869 … Siemens製品に対するアップデート（2026年12月）
 
-### 「Google」に触れた発表（2機関・7件）
+### 「Google」に触れた発表（2機関・8件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
 
@@ -247,4 +362,5 @@ CVE-2026-123007に言及した公的機関の発表です。
 - JPCERT/CC 11月11日 … Weekly Report: Google Chromeに複数の脆弱性
 - JPCERT/CC 11月18日 … Weekly Report: Google Chromeに複数の脆弱性
 - JPCERT/CC 11月26日 … Weekly Report: Google Chromeに複数の脆弱性
+- JPCERT/CC 12月2日 … Weekly Report: Google Chromeに不適切な入力検証の脆弱性
 
