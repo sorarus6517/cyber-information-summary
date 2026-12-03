@@ -1,7 +1,79 @@
 {
- "generated_at": "2026-12-02T02:52:32.997015+00:00",
- "count": 498,
+ "generated_at": "2026-12-03T02:32:24.770804+00:00",
+ "count": 504,
  "items": [
+  {
+   "title": "Defense Critical Infrastructure Community Coordination Guide",
+   "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+   "published": "2026-12-02T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-03T02:32:24.770804+00:00",
+   "source_id": "cisa",
+   "source_name": "CISA(米国)",
+   "country": "US",
+   "theme": "cyber",
+   "lang": "en"
+  },
+  {
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "published": "2026-12-02T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-03T02:32:24.770804+00:00",
+   "source_id": "ncsc",
+   "source_name": "NCSC(英国)",
+   "country": "GB",
+   "theme": "cyber",
+   "lang": "en"
+  },
+  {
+   "title": "Outsourced IT? Make Cyber Essentials easier",
+   "url": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+   "published": "2026-12-02T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-03T02:32:24.770804+00:00",
+   "source_id": "ncsc",
+   "source_name": "NCSC(英国)",
+   "country": "GB",
+   "theme": "cyber",
+   "lang": "en"
+  },
+  {
+   "title": "GROWIにおける権限チェックの欠如の脆弱性",
+   "url": "https://jvn.jp/jp/JVN78644665/",
+   "published": "2026-12-02T03:00:30+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-03T02:32:24.770804+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性",
+   "url": "https://jvn.jp/jp/JVN02532046/",
+   "published": "2026-12-02T03:00:15+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-03T02:32:24.770804+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "EasyCTF 機能改善版における権限チェックの欠如の脆弱性",
+   "url": "https://jvn.jp/jp/JVN88590921/",
+   "published": "2026-12-02T03:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-03T02:32:24.770804+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）",
    "url": "https://jvn.jp/vu/JVNVU93781704/",

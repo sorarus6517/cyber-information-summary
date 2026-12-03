@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月2日 自動生成）
+# Xの投稿下書き（2026年12月3日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,16 +12,16 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 241 / 280 ]
+**本文** [ 253 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月2日
 
 主な発表:
-・OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）
-・CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）
+・Defense Critical Infrastructure Community Coordination Guide
+・NCSC advises urgent action on migration to post-quantum cryptography
 
-日本の機関（JPCERT/CC・JVN）からは18件。
+日本の機関（JPCERT/CC・JVN）からは21件。
 詳細はリプライのリンクから。
 ```
 
@@ -46,7 +46,7 @@ https://cyber-information-summary.pages.dev/
 ・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
 ・WAGO OS Linux
 
-日本の機関（JPCERT/CC・JVN・IPA）からは23件。
+日本の機関（JPCERT/CC・JVN・IPA）からは26件。
 詳細はリプライのリンクから。
 ```
 
@@ -61,6 +61,102 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### CISA（2026年12月2日）
+
+本文 [ 82 / 280 ]
+
+```
+【CISA】Defense Critical Infrastructure Community Coordination Guide
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide
+```
+
+### NCSC（2026年12月2日）
+
+本文 [ 90 / 280 ]
+
+```
+【NCSC】NCSC advises urgent action on migration to post-quantum cryptography
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography
+```
+
+### NCSC（2026年12月2日）
+
+本文 [ 65 / 280 ]
+
+```
+【NCSC】Outsourced IT? Make Cyber Essentials easier
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier
+```
+
+### JVN（2026年12月2日）
+
+本文 [ 60 / 280 ]
+
+```
+【JVN】GROWIにおける権限チェックの欠如の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN78644665/
+```
+
+### JVN（2026年12月2日）
+
+本文 [ 77 / 280 ]
+
+```
+【JVN】WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN02532046/
+```
+
+### JVN（2026年12月2日）
+
+本文 [ 73 / 280 ]
+
+```
+【JVN】EasyCTF 機能改善版における権限チェックの欠如の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN88590921/
+```
 
 ### JVN（2026年12月2日）
 
@@ -156,102 +252,6 @@ https://www.jpcert.or.jp/wr/2026/wr261202.html#2
 ```
 原文はこちら
 https://www.jpcert.or.jp/wr/2026/wr261202.html#3
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 67 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のMozilla製品に脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#4
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 69 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Apache Tomcatに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#5
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 63 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: OpenSSLに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#6
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 66 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のVMware製品に脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#7
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 64 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のASUS製品に脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#8
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 65 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のAdobe製品に脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#9
 ```
 
 ---
