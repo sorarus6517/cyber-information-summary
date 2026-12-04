@@ -4,7 +4,35 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Thu, 03 Dec 2026 02:32:26 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 04:28:52 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU93684101/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU93684101/</guid>
+<pubDate>Fri, 04 Dec 2026 02:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU93684101/</description>
+</item>
+<item>
+<title>[CISA(米国)] CISA Adds One Known Exploited Vulnerability to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog</description>
+</item>
+<item>
+<title>[NCSC(英国)] Cryptographic agility: part of your PQC migration</title>
+<link>https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</link>
+<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration</description>
+</item>
+<item>
+<title>[JVN(日本)] SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性</title>
+<link>https://jvn.jp/jp/JVN12986769/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN12986769/</guid>
+<pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN12986769/</description>
+</item>
 <item>
 <title>[CISA(米国)] Defense Critical Infrastructure Community Coordination Guide</title>
 <link>https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide</link>
@@ -326,33 +354,5 @@
 <guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#5</guid>
 <pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
 <description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#5</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Rubyに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261126.html#6</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#6</guid>
-<pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#6</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Drupal coreに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261126.html#7</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#7</guid>
-<pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#7</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のSplunk製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261126.html#8</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#8</guid>
-<pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#8</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のASUS製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261126.html#9</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#9</guid>
-<pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#9</description>
 </item>
 </channel></rss>

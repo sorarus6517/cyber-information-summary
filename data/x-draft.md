@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月3日 自動生成）
+# Xの投稿下書き（2026年12月4日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,16 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 253 / 280 ]
+**本文** [ 170 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月2日
+【本日の公式セキュリティ情報】12月4日
 
 主な発表:
-・Defense Critical Infrastructure Community Coordination Guide
-・NCSC advises urgent action on migration to post-quantum cryptography
+・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性
 
-日本の機関（JPCERT/CC・JVN）からは21件。
+日本の機関（JVN）からは1件。
 詳細はリプライのリンクから。
 ```
 
@@ -46,7 +45,7 @@ https://cyber-information-summary.pages.dev/
 ・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
 ・WAGO OS Linux
 
-日本の機関（JPCERT/CC・JVN・IPA）からは26件。
+日本の機関（JPCERT/CC・JVN・IPA）からは28件。
 詳細はリプライのリンクから。
 ```
 
@@ -61,6 +60,70 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### JVN（2026年12月4日）
+
+本文 [ 81 / 280 ]
+
+```
+【JVN】TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU93684101/
+```
+
+### CISA（2026年12月3日）
+
+本文 [ 76 / 280 ]
+
+```
+【CISA】CISA Adds One Known Exploited Vulnerability to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
+```
+
+### NCSC（2026年12月3日）
+
+本文 [ 71 / 280 ]
+
+```
+【NCSC】Cryptographic agility: part of your PQC migration
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration
+```
+
+### JVN（2026年12月3日）
+
+本文 [ 80 / 280 ]
+
+```
+【JVN】SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN12986769/
+```
 
 ### CISA（2026年12月2日）
 
@@ -188,70 +251,6 @@ https://jvn.jp/vu/JVNVU93781704/
 ```
 原文はこちら
 https://jvn.jp/vu/JVNVU96910018/
-```
-
-### JVN（2026年12月2日）
-
-本文 [ 66 / 280 ]
-
-```
-【JVN】Siemens製品に対するアップデート（2026年12月）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU94213869/
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 65 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: GeoServerに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#1
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 97 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#2
-```
-
-### JPCERT/CC（2026年12月2日）
-
-本文 [ 73 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のJenkinsプラグインに脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261202.html#3
 ```
 
 ---

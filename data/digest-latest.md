@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月3日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月4日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -37,6 +37,10 @@
   https://www.jpcert.or.jp/at/2026/at260036.html
 
 ■ JVN(日本)
+・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性（2026年12月4日）
+  https://jvn.jp/vu/JVNVU93684101/
+・SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性（2026年12月3日）
+  https://jvn.jp/jp/JVN12986769/
 ・GROWIにおける権限チェックの欠如の脆弱性（2026年12月2日）
   https://jvn.jp/jp/JVN78644665/
 ・WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性（2026年12月2日）
@@ -55,18 +59,14 @@
   https://jvn.jp/vu/JVNVU91472227/
 ・Siemens製品に対するアップデート（2026年11月）（2026年11月30日）
   https://jvn.jp/vu/JVNVU98354779/
-・EspoCRMにおけるクロスサイトスクリプティングの脆弱性（2026年11月27日）
-  https://jvn.jp/jp/JVN36592422/
-・スマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」における入力リストによる制限が不十分なことに起因する複数の脆弱性（2026年11月27日）
-  https://jvn.jp/jp/JVN19729125/
-・Androidアプリ「東京消防庁公式アプリ」におけるパストラバーサルの脆弱性（2026年11月26日）
-  https://jvn.jp/jp/JVN16383801/
 
 ■ IPA(日本)
 ・「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）（2026年12月1日）
   https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html
 
 ■ CISA(米国)
+・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月3日）
+  https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
 ・Defense Critical Infrastructure Community Coordination Guide（2026年12月2日）
   https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide
 ・Nextgen Healthcare Mirth Connect（2026年12月1日）
@@ -79,10 +79,10 @@
   https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
 ・Defending Against Malicious Use of Agentic Offensive Frameworks（2026年11月30日）
   https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
-・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年11月27日）
-  https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog
 
 ■ NCSC(英国)
+・Cryptographic agility: part of your PQC migration（2026年12月3日）
+  https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration
 ・NCSC advises urgent action on migration to post-quantum cryptography（2026年12月2日）
   https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography
 ・Outsourced IT? Make Cyber Essentials easier（2026年12月2日）
