@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月4日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月5日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -57,14 +57,14 @@
   https://jvn.jp/jp/JVN73624238/
 ・Apache Struts 2における複数の脆弱性（2026年11月）（2026年12月1日）
   https://jvn.jp/vu/JVNVU91472227/
-・Siemens製品に対するアップデート（2026年11月）（2026年11月30日）
-  https://jvn.jp/vu/JVNVU98354779/
 
 ■ IPA(日本)
 ・「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）（2026年12月1日）
   https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html
 
 ■ CISA(米国)
+・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年12月4日）
+  https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
 ・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月3日）
   https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
 ・Defense Critical Infrastructure Community Coordination Guide（2026年12月2日）

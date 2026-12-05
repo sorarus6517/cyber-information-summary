@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月4日 自動生成）
+# Xの投稿下書き（2026年12月5日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,12 +12,13 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 170 / 280 ]
+**本文** [ 231 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月4日
 
 主な発表:
+・CISA Adds Three Known Exploited Vulnerabilities to Catalog
 ・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性
 
 日本の機関（JVN）からは1件。
@@ -60,6 +61,22 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### CISA（2026年12月4日）
+
+本文 [ 80 / 280 ]
+
+```
+【CISA】CISA Adds Three Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
+```
 
 ### JVN（2026年12月4日）
 
@@ -237,22 +254,6 @@ https://jvn.jp/jp/JVN88590921/
 https://jvn.jp/vu/JVNVU93781704/
 ```
 
-### JVN（2026年12月2日）
-
-本文 [ 79 / 280 ]
-
-```
-【JVN】CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU96910018/
-```
-
 ---
 
 ## 4. 照合ネタ（引用リポスト用）
@@ -313,43 +314,6 @@ CVE-2026-123007に言及した公的機関の発表です。
 ・JPCERT/CC 11月26日
 ```
 
-### 「Siemens」に触れた発表（2機関・32件）
-
-同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
-
-- CISA 10月20日 … 悪用確認(KEV): Siemens Software Center — Uncontrolled Search Path Element (CVE-2026-110936)
-- CISA 10月22日 … Siemens WinCC
-- CISA 10月22日 … Siemens SENTRON 3NA COM Fuse
-- CISA 10月22日 … Siemens RUGGEDCOM CROSSBOW
-- CISA 10月22日 … Siemens SIMATIC S7 PLCs Web Server
-- CISA 10月22日 … Siemens RUGGEDCOM APE1808 Devices
-- CISA 10月22日 … Siemens SIMATIC S7-1500 CPU 1518(F)-4 PN/DP MFP
-- CISA 10月22日 … Siemens Industrial Edge Device Kit
-- CISA 10月22日 … Siemens SIMATIC S7-1500 TM MFP
-- CISA 10月22日 … Siemens Capital Embedded AR Classic
-- CISA 10月22日 … Siemens SIMATIC IPCs
-- CISA 10月22日 … Siemens Software Center
-- CISA 10月22日 … Siemens RUGGEDCOM CROSSBOW Station Access Controller
-- CISA 10月29日 … Siemens Mendix SAML Module
-- JVN 11月2日 JVNVU#90141693 … Siemens製品に対するアップデート（2026年10月）
-- CISA 11月12日 … Siemens Desigo, Gridscale
-- CISA 11月12日 … Siemens RUGGEDCOM APE1808
-- CISA 11月12日 … Siemens RUGGEDCOM APE1808
-- CISA 11月12日 … Siemens Building Automation and Energy Products
-- CISA 11月12日 … Siemens Industrial Edge Management
-- CISA 11月17日 … Siemens Mendix Studio Pro
-- CISA 11月17日 … Siemens .NET Client Library for SIMATIC S7 Webserver API
-- CISA 11月17日 … Siemens meta-iot2050
-- CISA 11月17日 … Siemens SIMATIC WinCC
-- CISA 11月17日 … Siemens RUGGEDCOM APE1808
-- CISA 11月17日 … Siemens Industrial Software Products
-- CISA 11月17日 … Siemens Industrial Automation Software Products
-- CISA 11月17日 … Siemens SIMATIC
-- CISA 11月17日 … Siemens ROS#
-- CISA 11月17日 … Siemens Simcenter Femap
-- JVN 11月30日 JVNVU#98354779 … Siemens製品に対するアップデート（2026年11月）
-- JVN 12月2日 JVNVU#94213869 … Siemens製品に対するアップデート（2026年12月）
-
 ### 「Google」に触れた発表（2機関・8件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
@@ -362,4 +326,14 @@ CVE-2026-123007に言及した公的機関の発表です。
 - JPCERT/CC 11月18日 … Weekly Report: Google Chromeに複数の脆弱性
 - JPCERT/CC 11月26日 … Weekly Report: Google Chromeに複数の脆弱性
 - JPCERT/CC 12月2日 … Weekly Report: Google Chromeに不適切な入力検証の脆弱性
+
+### 「Adobe」に触れた発表（2機関・5件）
+
+同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
+
+- JPCERT/CC 10月21日 … Weekly Report: 複数のAdobe製品に脆弱性
+- CISA 10月27日 … 悪用確認(KEV): Adobe Commerce and Magento — 危険な種類のファイルのアップロード制限不備 (CVE-2026-48356)
+- JPCERT/CC 11月5日 … Weekly Report: 複数のAdobe製品に脆弱性
+- JPCERT/CC 11月18日 … Weekly Report: 複数のAdobe製品に脆弱性
+- JPCERT/CC 12月2日 … Weekly Report: 複数のAdobe製品に脆弱性
 

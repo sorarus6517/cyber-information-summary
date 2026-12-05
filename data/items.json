@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-04T14:58:19.562174+00:00",
- "count": 508,
+ "generated_at": "2026-12-05T01:02:01.361494+00:00",
+ "count": 509,
  "items": [
+  {
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-04T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-05T01:02:01.361494+00:00",
+   "source_id": "cisa",
+   "source_name": "CISA(米国)",
+   "country": "US",
+   "theme": "cyber",
+   "lang": "en"
+  },
   {
    "title": "TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性",
    "url": "https://jvn.jp/vu/JVNVU93684101/",

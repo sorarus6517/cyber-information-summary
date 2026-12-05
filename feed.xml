@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Fri, 04 Dec 2026 14:58:20 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 01:02:02 +0000</lastBuildDate>
+<item>
+<title>[CISA(米国)] CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
+<pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</description>
+</item>
 <item>
 <title>[JVN(日本)] TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性</title>
 <link>https://jvn.jp/vu/JVNVU93684101/</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#4</guid>
 <pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
 <description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#4</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: UniFi Access Applicationに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261126.html#5</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#5</guid>
-<pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#5</description>
 </item>
 </channel></rss>
