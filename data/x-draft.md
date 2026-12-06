@@ -314,11 +314,10 @@ CVE-2026-123007に言及した公的機関の発表です。
 ・JPCERT/CC 11月26日
 ```
 
-### 「Google」に触れた発表（2機関・8件）
+### 「Google」に触れた発表（2機関・7件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
 
-- JPCERT/CC 10月21日 … Weekly Report: Google Chromeに複数の脆弱性
 - CISA 10月27日 … 悪用確認(KEV): Google Brotli — Unchecked Return Value (CVE-2026-111497)
 - JPCERT/CC 10月28日 … Weekly Report: Google Chromeに複数の脆弱性
 - JPCERT/CC 11月5日 … Weekly Report: Google Chromeに複数の脆弱性
@@ -327,11 +326,10 @@ CVE-2026-123007に言及した公的機関の発表です。
 - JPCERT/CC 11月26日 … Weekly Report: Google Chromeに複数の脆弱性
 - JPCERT/CC 12月2日 … Weekly Report: Google Chromeに不適切な入力検証の脆弱性
 
-### 「Adobe」に触れた発表（2機関・5件）
+### 「Adobe」に触れた発表（2機関・4件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
 
-- JPCERT/CC 10月21日 … Weekly Report: 複数のAdobe製品に脆弱性
 - CISA 10月27日 … 悪用確認(KEV): Adobe Commerce and Magento — 危険な種類のファイルのアップロード制限不備 (CVE-2026-48356)
 - JPCERT/CC 11月5日 … Weekly Report: 複数のAdobe製品に脆弱性
 - JPCERT/CC 11月18日 … Weekly Report: 複数のAdobe製品に脆弱性
