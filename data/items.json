@@ -1,7 +1,31 @@
 {
- "generated_at": "2026-12-07T02:37:39.028483+00:00",
- "count": 509,
+ "generated_at": "2026-12-07T13:42:57.719626+00:00",
+ "count": 511,
  "items": [
+  {
+   "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
+   "url": "https://jvn.jp/jp/JVN63837644/",
+   "published": "2026-12-07T05:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-07T13:42:57.719626+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU97751833/",
+   "published": "2026-12-07T04:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-07T13:42:57.719626+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",

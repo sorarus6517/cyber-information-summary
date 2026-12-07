@@ -37,6 +37,10 @@
   https://www.jpcert.or.jp/at/2026/at260036.html
 
 ■ JVN(日本)
+・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性（2026年12月7日）
+  https://jvn.jp/jp/JVN63837644/
+・複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性（2026年12月7日）
+  https://jvn.jp/vu/JVNVU97751833/
 ・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性（2026年12月4日）
   https://jvn.jp/vu/JVNVU93684101/
 ・SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性（2026年12月3日）
@@ -75,10 +79,6 @@
   https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02
 ・WAGO OS Linux（2026年12月1日）
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01
-・CISA Adds Two Known Exploited Vulnerabilities to Catalog（2026年11月30日）
-  https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
-・Defending Against Malicious Use of Agentic Offensive Frameworks（2026年11月30日）
-  https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
 
 ■ NCSC(英国)
 ・Cryptographic agility: part of your PQC migration（2026年12月3日）

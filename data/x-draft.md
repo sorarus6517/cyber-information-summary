@@ -10,18 +10,17 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ---
 
-## 1. 本日のまとめ（注意: 3日前の分です。新しい発表がまだありません）
+## 1. 本日のまとめ
 
-**本文** [ 231 / 280 ]
+**本文** [ 186 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月4日
+【本日の公式セキュリティ情報】12月7日
 
 主な発表:
-・CISA Adds Three Known Exploited Vulnerabilities to Catalog
-・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性
+・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性
 
-日本の機関（JVN）からは1件。
+日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -37,16 +36,15 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 259 / 280 ]
+**本文** [ 196 / 280 ]
 
 ```
-【今週の公式セキュリティ情報】11月30日〜12月6日
+【今週の公式セキュリティ情報】12月7日〜12月13日
 
 主な発表:
-・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)
-・WAGO OS Linux
+・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性
 
-日本の機関（JPCERT/CC・JVN・IPA）からは28件。
+日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -54,7 +52,7 @@ https://cyber-information-summary.pages.dev/
 
 ```
 一覧はこちら
-https://cyber-information-summary.pages.dev/w/2026-W49.html
+https://cyber-information-summary.pages.dev/w/2026-W50.html
 #セキュリティ #脆弱性情報
 ```
 
@@ -62,12 +60,12 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### CISA（2026年12月4日）
+### JVN（2026年12月7日）
 
-本文 [ 80 / 280 ]
+本文 [ 97 / 280 ]
 
 ```
-【CISA】CISA Adds Three Known Exploited Vulnerabilities to Catalog
+【JVN】会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性
 #セキュリティ
 ```
 
@@ -75,15 +73,15 @@ https://cyber-information-summary.pages.dev/w/2026-W49.html
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
+https://jvn.jp/jp/JVN63837644/
 ```
 
-### JVN（2026年12月4日）
+### JVN（2026年12月7日）
 
-本文 [ 81 / 280 ]
+本文 [ 101 / 280 ]
 
 ```
-【JVN】TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性
+【JVN】複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性
 #セキュリティ
 ```
 
@@ -91,167 +89,7 @@ https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploit
 
 ```
 原文はこちら
-https://jvn.jp/vu/JVNVU93684101/
-```
-
-### CISA（2026年12月3日）
-
-本文 [ 76 / 280 ]
-
-```
-【CISA】CISA Adds One Known Exploited Vulnerability to Catalog
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
-```
-
-### NCSC（2026年12月3日）
-
-本文 [ 71 / 280 ]
-
-```
-【NCSC】Cryptographic agility: part of your PQC migration
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration
-```
-
-### JVN（2026年12月3日）
-
-本文 [ 80 / 280 ]
-
-```
-【JVN】SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN12986769/
-```
-
-### CISA（2026年12月2日）
-
-本文 [ 82 / 280 ]
-
-```
-【CISA】Defense Critical Infrastructure Community Coordination Guide
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide
-```
-
-### NCSC（2026年12月2日）
-
-本文 [ 90 / 280 ]
-
-```
-【NCSC】NCSC advises urgent action on migration to post-quantum cryptography
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography
-```
-
-### NCSC（2026年12月2日）
-
-本文 [ 65 / 280 ]
-
-```
-【NCSC】Outsourced IT? Make Cyber Essentials easier
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier
-```
-
-### JVN（2026年12月2日）
-
-本文 [ 60 / 280 ]
-
-```
-【JVN】GROWIにおける権限チェックの欠如の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN78644665/
-```
-
-### JVN（2026年12月2日）
-
-本文 [ 77 / 280 ]
-
-```
-【JVN】WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN02532046/
-```
-
-### JVN（2026年12月2日）
-
-本文 [ 73 / 280 ]
-
-```
-【JVN】EasyCTF 機能改善版における権限チェックの欠如の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN88590921/
-```
-
-### JVN（2026年12月2日）
-
-本文 [ 79 / 280 ]
-
-```
-【JVN】OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU93781704/
+https://jvn.jp/vu/JVNVU97751833/
 ```
 
 ---

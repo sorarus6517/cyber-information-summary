@@ -4,7 +4,21 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Mon, 07 Dec 2026 02:37:41 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 13:43:00 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] 会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性</title>
+<link>https://jvn.jp/jp/JVN63837644/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN63837644/</guid>
+<pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN63837644/</description>
+</item>
+<item>
+<title>[JVN(日本)] 複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU97751833/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU97751833/</guid>
+<pubDate>Mon, 07 Dec 2026 04:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU97751833/</description>
+</item>
 <item>
 <title>[CISA(米国)] CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
 <link>https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
@@ -340,19 +354,5 @@
 <guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#2</guid>
 <pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
 <description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#2</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Microsoft Edgeに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261126.html#3</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#3</guid>
-<pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#3</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: IBM Guardium Data Protectionに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261126.html#4</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261126.html#4</guid>
-<pubDate>Thu, 26 Nov 2026 00:24:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261126.html#4</description>
 </item>
 </channel></rss>
