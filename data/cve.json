@@ -1381,13 +1381,94 @@
     "CWE-308"
    ],
    "desc_en": "An authentication enforcement vulnerability in SonicOS SSLVPN service may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
-   "fetched_at": "2026-11-06T23:14:27.275135+00:00",
+   "fetched_at": "2026-12-07T02:37:41.864067+00:00",
    "found": true,
    "id": "CVE-2026-19868",
-   "last_modified": "2026-11-06T21:17:08.737",
-   "products": [],
+   "last_modified": "2026-11-09T19:42:13.887",
+   "products": [
+    [
+     "sonicwall",
+     "sonicos"
+    ],
+    [
+     "sonicwall",
+     "nsv_270"
+    ],
+    [
+     "sonicwall",
+     "nsv_470"
+    ],
+    [
+     "sonicwall",
+     "nsv_870"
+    ],
+    [
+     "sonicwall",
+     "nsa_2700"
+    ],
+    [
+     "sonicwall",
+     "nsa_3700"
+    ],
+    [
+     "sonicwall",
+     "nsa_4700"
+    ],
+    [
+     "sonicwall",
+     "nsa_5700"
+    ],
+    [
+     "sonicwall",
+     "nsa_6700"
+    ],
+    [
+     "sonicwall",
+     "nssp_10700"
+    ],
+    [
+     "sonicwall",
+     "nssp_11700"
+    ],
+    [
+     "sonicwall",
+     "nssp_13700"
+    ],
+    [
+     "sonicwall",
+     "nssp_15700"
+    ],
+    [
+     "sonicwall",
+     "tz270"
+    ],
+    [
+     "sonicwall",
+     "tz270w"
+    ],
+    [
+     "sonicwall",
+     "tz370"
+    ],
+    [
+     "sonicwall",
+     "tz370w"
+    ],
+    [
+     "sonicwall",
+     "tz470"
+    ],
+    [
+     "sonicwall",
+     "tz470w"
+    ],
+    [
+     "sonicwall",
+     "tz570"
+    ]
+   ],
    "published": "2026-11-06T19:17:48.437",
-   "status": "Undergoing Analysis"
+   "status": "Analyzed"
   },
   "CVE-2026-21589": {
    "cvss": {
@@ -2805,5 +2886,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-06T20:39:18.452637+00:00"
+ "generated_at": "2026-12-07T02:37:41.580562+00:00"
 }
