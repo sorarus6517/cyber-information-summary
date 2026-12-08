@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-07T13:42:57.719626+00:00",
- "count": 511,
+ "generated_at": "2026-12-08T03:36:16.011165+00:00",
+ "count": 514,
  "items": [
+  {
+   "title": "日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性",
+   "url": "https://jvn.jp/jp/JVN41107759/",
+   "published": "2026-12-08T03:00:15+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-08T03:36:16.011165+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "Tera Termにおける複数の脆弱性",
+   "url": "https://jvn.jp/jp/JVN95360045/",
+   "published": "2026-12-08T03:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-08T03:36:16.011165+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "published": "2026-12-07T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-08T03:36:16.011165+00:00",
+   "source_id": "cisa",
+   "source_name": "CISA(米国)",
+   "country": "US",
+   "theme": "cyber",
+   "lang": "en"
+  },
   {
    "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
    "url": "https://jvn.jp/jp/JVN63837644/",

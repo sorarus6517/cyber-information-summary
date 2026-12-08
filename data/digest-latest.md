@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月7日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月8日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -33,10 +33,12 @@
   https://www.jpcert.or.jp/wr/2026/wr261202.html#14
 ・Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開（2026年12月2日）
   https://www.jpcert.or.jp/wr/2026/wr261202.html#15
-・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)（2026年12月1日）
-  https://www.jpcert.or.jp/at/2026/at260036.html
 
 ■ JVN(日本)
+・日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性（2026年12月8日）
+  https://jvn.jp/jp/JVN41107759/
+・Tera Termにおける複数の脆弱性（2026年12月8日）
+  https://jvn.jp/jp/JVN95360045/
 ・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性（2026年12月7日）
   https://jvn.jp/jp/JVN63837644/
 ・複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性（2026年12月7日）
@@ -59,14 +61,10 @@
   https://jvn.jp/vu/JVNVU94213869/
 ・Movable TypeにおけるOSコマンドインジェクションの脆弱性（2026年12月1日）
   https://jvn.jp/jp/JVN73624238/
-・Apache Struts 2における複数の脆弱性（2026年11月）（2026年12月1日）
-  https://jvn.jp/vu/JVNVU91472227/
-
-■ IPA(日本)
-・「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）（2026年12月1日）
-  https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html
 
 ■ CISA(米国)
+・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月7日）
+  https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
 ・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年12月4日）
   https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
 ・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月3日）
