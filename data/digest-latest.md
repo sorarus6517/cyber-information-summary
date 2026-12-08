@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月8日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月9日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -23,24 +23,16 @@
   https://www.jpcert.or.jp/wr/2026/wr261202.html#9
 ・Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性（2026年12月2日）
   https://www.jpcert.or.jp/wr/2026/wr261202.html#10
-・Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#11
-・Weekly Report: 複数のElastic製品に脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#12
-・Weekly Report: Google Chromeに不適切な入力検証の脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#13
-・Weekly Report: 複数のHPE製品に脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#14
-・Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#15
 
 ■ JVN(日本)
+・複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題（2026年12月8日）
+  https://jvn.jp/jp/JVN33436631/
+・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性（2026年12月8日）
+  https://jvn.jp/jp/JVN63837644/
 ・日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性（2026年12月8日）
   https://jvn.jp/jp/JVN41107759/
 ・Tera Termにおける複数の脆弱性（2026年12月8日）
   https://jvn.jp/jp/JVN95360045/
-・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性（2026年12月7日）
-  https://jvn.jp/jp/JVN63837644/
 ・複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性（2026年12月7日）
   https://jvn.jp/vu/JVNVU97751833/
 ・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性（2026年12月4日）
@@ -59,10 +51,26 @@
   https://jvn.jp/vu/JVNVU96910018/
 ・Siemens製品に対するアップデート（2026年12月）（2026年12月2日）
   https://jvn.jp/vu/JVNVU94213869/
-・Movable TypeにおけるOSコマンドインジェクションの脆弱性（2026年12月1日）
-  https://jvn.jp/jp/JVN73624238/
 
 ■ CISA(米国)
+・Siemens Mendix OIDC Provider（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08
+・CISA Malcolm（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02
+・Hitachi Energy RTU500 series CMU（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
+・Siemens Desigo CC, Siveillance Control（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05
+・CEFALY Connected（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
+・Siemens Industrial Edge Management Pro/Virtual（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07
+・Schneider Electric Oracle Java SE and OpenJDK（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
+・Siemens Mendix Runtime（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09
+・Siemens Industrial Edge（2026年12月8日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
 ・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月7日）
   https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
 ・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年12月4日）
@@ -71,24 +79,16 @@
   https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
 ・Defense Critical Infrastructure Community Coordination Guide（2026年12月2日）
   https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide
-・Nextgen Healthcare Mirth Connect（2026年12月1日）
-  https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01
-・OFFIS DCMTK (DICOM Toolkit)（2026年12月1日）
-  https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02
-・WAGO OS Linux（2026年12月1日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01
 
 ■ NCSC(英国)
+・SIM swap fraud: how criminals use phone numbers to access your online accounts（2026年12月8日）
+  https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts
 ・Cryptographic agility: part of your PQC migration（2026年12月3日）
   https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration
 ・NCSC advises urgent action on migration to post-quantum cryptography（2026年12月2日）
   https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography
 ・Outsourced IT? Make Cyber Essentials easier（2026年12月2日）
   https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier
-・A major step change in AI's offensive cyber capability demands a response（2026年12月1日）
-  https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response
-・NCSC statement on recent post-quantum cryptography research（2026年12月1日）
-  https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research
 
 すべての項目: https://cyber-information-summary.pages.dev/
 週ごとのまとめ: https://cyber-information-summary.pages.dev/archive.html

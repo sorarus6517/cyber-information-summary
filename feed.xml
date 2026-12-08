@@ -4,7 +4,91 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 08 Dec 2026 03:36:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 18:40:48 +0000</lastBuildDate>
+<item>
+<title>[CISA(米国)] Siemens Mendix OIDC Provider</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</description>
+</item>
+<item>
+<title>[CISA(米国)] CISA Malcolm</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</description>
+</item>
+<item>
+<title>[CISA(米国)] Hitachi Energy RTU500 series CMU</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</description>
+</item>
+<item>
+<title>[CISA(米国)] Siemens Desigo CC, Siveillance Control</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</description>
+</item>
+<item>
+<title>[CISA(米国)] CEFALY Connected</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</description>
+</item>
+<item>
+<title>[CISA(米国)] Siemens Industrial Edge Management Pro/Virtual</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</description>
+</item>
+<item>
+<title>[CISA(米国)] Schneider Electric Oracle Java SE and OpenJDK</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</description>
+</item>
+<item>
+<title>[CISA(米国)] Siemens Mendix Runtime</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</description>
+</item>
+<item>
+<title>[CISA(米国)] Siemens Industrial Edge</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06</description>
+</item>
+<item>
+<title>[NCSC(英国)] SIM swap fraud: how criminals use phone numbers to access your online accounts</title>
+<link>https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts</link>
+<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts</guid>
+<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
+<description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts</description>
+</item>
+<item>
+<title>[JVN(日本)] 複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題</title>
+<link>https://jvn.jp/jp/JVN33436631/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN33436631/</guid>
+<pubDate>Tue, 08 Dec 2026 06:30:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN33436631/</description>
+</item>
+<item>
+<title>[JVN(日本)] 会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性</title>
+<link>https://jvn.jp/jp/JVN63837644/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN63837644/</guid>
+<pubDate>Tue, 08 Dec 2026 05:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN63837644/</description>
+</item>
 <item>
 <title>[JVN(日本)] 日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性</title>
 <link>https://jvn.jp/jp/JVN41107759/</link>
@@ -25,13 +109,6 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
 <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog</description>
-</item>
-<item>
-<title>[JVN(日本)] 会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性</title>
-<link>https://jvn.jp/jp/JVN63837644/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN63837644/</guid>
-<pubDate>Mon, 07 Dec 2026 05:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN63837644/</description>
 </item>
 <item>
 <title>[JVN(日本)] 複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性</title>
@@ -277,82 +354,5 @@
 <guid isPermaLink="true">https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research</guid>
 <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
 <description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research</description>
-</item>
-<item>
-<title>[JVN(日本)] Movable TypeにおけるOSコマンドインジェクションの脆弱性</title>
-<link>https://jvn.jp/jp/JVN73624238/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN73624238/</guid>
-<pubDate>Tue, 01 Dec 2026 07:30:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN73624238/</description>
-</item>
-<item>
-<title>[JVN(日本)] Apache Struts 2における複数の脆弱性（2026年11月）</title>
-<link>https://jvn.jp/vu/JVNVU91472227/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU91472227/</guid>
-<pubDate>Tue, 01 Dec 2026 05:15:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU91472227/</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260036.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260036.html</guid>
-<pubDate>Tue, 01 Dec 2026 04:20:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260036.html</description>
-</item>
-<item>
-<title>[IPA(日本)] 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）</title>
-<link>https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html</link>
-<guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html</guid>
-<pubDate>Mon, 30 Nov 2026 15:00:00 +0000</pubDate>
-<description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html</description>
-</item>
-<item>
-<title>[CISA(米国)] CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog</description>
-</item>
-<item>
-<title>[CISA(米国)] Defending Against Malicious Use of Agentic Offensive Frameworks</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks</description>
-</item>
-<item>
-<title>[JVN(日本)] Siemens製品に対するアップデート（2026年11月）</title>
-<link>https://jvn.jp/vu/JVNVU98354779/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU98354779/</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU98354779/</description>
-</item>
-<item>
-<title>[CISA(米国)] CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
-<pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog</description>
-</item>
-<item>
-<title>[JVN(日本)] EspoCRMにおけるクロスサイトスクリプティングの脆弱性</title>
-<link>https://jvn.jp/jp/JVN36592422/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN36592422/</guid>
-<pubDate>Fri, 27 Nov 2026 03:00:15 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN36592422/</description>
-</item>
-<item>
-<title>[JVN(日本)] スマートフォンアプリ「マイナアプリ（旧マイナポータルアプリ）」における入力リストによる制限が不十分なことに起因する複数の脆弱性</title>
-<link>https://jvn.jp/jp/JVN19729125/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN19729125/</guid>
-<pubDate>Fri, 27 Nov 2026 03:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN19729125/</description>
-</item>
-<item>
-<title>[JVN(日本)] Androidアプリ「東京消防庁公式アプリ」におけるパストラバーサルの脆弱性</title>
-<link>https://jvn.jp/jp/JVN16383801/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN16383801/</guid>
-<pubDate>Thu, 26 Nov 2026 03:00:15 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN16383801/</description>
 </item>
 </channel></rss>

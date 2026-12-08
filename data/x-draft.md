@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月8日 自動生成）
+# Xの投稿下書き（2026年12月9日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,16 +12,17 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 201 / 280 ]
+**本文** [ 188 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月8日
 
 主な発表:
-・日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性
-・Tera Termにおける複数の脆弱性
+・Siemens Mendix OIDC Provider
+・CISA Malcolm
+・Hitachi Energy RTU500 series CMU
 
-日本の機関（JVN）からは2件。
+日本の機関（JVN）からは4件。
 詳細はリプライのリンクから。
 ```
 
@@ -37,16 +38,16 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 211 / 280 ]
+**本文** [ 163 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月7日〜12月13日
 
 主な発表:
-・日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性
-・Tera Termにおける複数の脆弱性
+・Siemens Mendix OIDC Provider
+・CISA Malcolm
 
-日本の機関（JVN）からは4件。
+日本の機関（JVN）からは5件。
 詳細はリプライのリンクから。
 ```
 
@@ -62,28 +63,12 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### JVN（2026年12月8日）
-
-本文 [ 80 / 280 ]
-
-```
-【JVN】日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN41107759/
-```
-
-### JVN（2026年12月8日）
+### CISA（2026年12月8日）
 
 本文 [ 50 / 280 ]
 
 ```
-【JVN】Tera Termにおける複数の脆弱性
+【CISA】Siemens Mendix OIDC Provider
 #セキュリティ
 ```
 
@@ -91,15 +76,15 @@ https://jvn.jp/jp/JVN41107759/
 
 ```
 原文はこちら
-https://jvn.jp/jp/JVN95360045/
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08
 ```
 
-### CISA（2026年12月7日）
+### CISA（2026年12月8日）
 
-本文 [ 76 / 280 ]
+本文 [ 34 / 280 ]
 
 ```
-【CISA】CISA Adds One Known Exploited Vulnerability to Catalog
+【CISA】CISA Malcolm
 #セキュリティ
 ```
 
@@ -107,10 +92,154 @@ https://jvn.jp/jp/JVN95360045/
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02
 ```
 
-### JVN（2026年12月7日）
+### CISA（2026年12月8日）
+
+本文 [ 54 / 280 ]
+
+```
+【CISA】Hitachi Energy RTU500 series CMU
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
+```
+
+### CISA（2026年12月8日）
+
+本文 [ 60 / 280 ]
+
+```
+【CISA】Siemens Desigo CC, Siveillance Control
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05
+```
+
+### CISA（2026年12月8日）
+
+本文 [ 38 / 280 ]
+
+```
+【CISA】CEFALY Connected
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
+```
+
+### CISA（2026年12月8日）
+
+本文 [ 68 / 280 ]
+
+```
+【CISA】Siemens Industrial Edge Management Pro/Virtual
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07
+```
+
+### CISA（2026年12月8日）
+
+本文 [ 67 / 280 ]
+
+```
+【CISA】Schneider Electric Oracle Java SE and OpenJDK
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
+```
+
+### CISA（2026年12月8日）
+
+本文 [ 44 / 280 ]
+
+```
+【CISA】Siemens Mendix Runtime
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09
+```
+
+### CISA（2026年12月8日）
+
+本文 [ 45 / 280 ]
+
+```
+【CISA】Siemens Industrial Edge
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
+```
+
+### NCSC（2026年12月8日）
+
+本文 [ 100 / 280 ]
+
+```
+【NCSC】SIM swap fraud: how criminals use phone numbers to access your online accounts
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts
+```
+
+### JVN（2026年12月8日）
+
+本文 [ 124 / 280 ]
+
+```
+【JVN】複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN33436631/
+```
+
+### JVN（2026年12月8日）
 
 本文 [ 97 / 280 ]
 
@@ -124,22 +253,6 @@ https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited
 ```
 原文はこちら
 https://jvn.jp/jp/JVN63837644/
-```
-
-### JVN（2026年12月7日）
-
-本文 [ 101 / 280 ]
-
-```
-【JVN】複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU97751833/
 ```
 
 ---
