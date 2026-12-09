@@ -12,17 +12,16 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 188 / 280 ]
+**本文** [ 260 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月8日
+【本日の公式セキュリティ情報】12月9日
 
 主な発表:
-・Siemens Mendix OIDC Provider
-・CISA Malcolm
-・Hitachi Energy RTU500 series CMU
+・注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)
+・PowerCMSにおけるOSコマンドインジェクションの脆弱性
 
-日本の機関（JVN）からは4件。
+日本の機関（JPCERT/CC・JVN・IPA）からは20件。
 詳細はリプライのリンクから。
 ```
 
@@ -38,16 +37,16 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 163 / 280 ]
+**本文** [ 263 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月7日〜12月13日
 
 主な発表:
-・Siemens Mendix OIDC Provider
-・CISA Malcolm
+・注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)
+・Weekly Report: Microsoft Edgeに複数の脆弱性
 
-日本の機関（JVN）からは5件。
+日本の機関（JPCERT/CC・JVN・IPA）からは25件。
 詳細はリプライのリンクから。
 ```
 
@@ -63,12 +62,12 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### CISA（2026年12月8日）
+### JVN（2026年12月9日）
 
-本文 [ 50 / 280 ]
+本文 [ 71 / 280 ]
 
 ```
-【CISA】Siemens Mendix OIDC Provider
+【JVN】PowerCMSにおけるOSコマンドインジェクションの脆弱性
 #セキュリティ
 ```
 
@@ -76,15 +75,15 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08
+https://jvn.jp/jp/JVN47533099/
 ```
 
-### CISA（2026年12月8日）
+### JPCERT/CC（2026年12月9日）
 
-本文 [ 34 / 280 ]
+本文 [ 107 / 280 ]
 
 ```
-【CISA】CISA Malcolm
+【JPCERT/CC】注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)
 #セキュリティ
 ```
 
@@ -92,15 +91,15 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02
+https://www.jpcert.or.jp/at/2026/at260038.html
 ```
 
-### CISA（2026年12月8日）
+### JPCERT/CC（2026年12月9日）
 
-本文 [ 54 / 280 ]
+本文 [ 110 / 280 ]
 
 ```
-【CISA】Hitachi Energy RTU500 series CMU
+【JPCERT/CC】注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)
 #セキュリティ
 ```
 
@@ -108,15 +107,15 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
+https://www.jpcert.or.jp/at/2026/at260037.html
 ```
 
-### CISA（2026年12月8日）
+### JVN（2026年12月9日）
 
-本文 [ 60 / 280 ]
+本文 [ 85 / 280 ]
 
 ```
-【CISA】Siemens Desigo CC, Siveillance Control
+【JVN】Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性
 #セキュリティ
 ```
 
@@ -124,15 +123,15 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05
+https://jvn.jp/jp/JVN72414978/
 ```
 
-### CISA（2026年12月8日）
+### JPCERT/CC（2026年12月9日）
 
-本文 [ 38 / 280 ]
+本文 [ 96 / 280 ]
 
 ```
-【CISA】CEFALY Connected
+【JPCERT/CC】Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性
 #セキュリティ
 ```
 
@@ -140,15 +139,15 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
+https://www.jpcert.or.jp/wr/2026/wr261209.html#1
 ```
 
-### CISA（2026年12月8日）
+### JPCERT/CC（2026年12月9日）
 
-本文 [ 68 / 280 ]
+本文 [ 70 / 280 ]
 
 ```
-【CISA】Siemens Industrial Edge Management Pro/Virtual
+【JPCERT/CC】Weekly Report: Microsoft Edgeに複数の脆弱性
 #セキュリティ
 ```
 
@@ -156,15 +155,15 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07
+https://www.jpcert.or.jp/wr/2026/wr261209.html#2
 ```
 
-### CISA（2026年12月8日）
+### JPCERT/CC（2026年12月9日）
 
-本文 [ 67 / 280 ]
+本文 [ 142 / 280 ]
 
 ```
-【CISA】Schneider Electric Oracle Java SE and OpenJDK
+【JPCERT/CC】Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性
 #セキュリティ
 ```
 
@@ -172,79 +171,15 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
+https://www.jpcert.or.jp/wr/2026/wr261209.html#3
 ```
 
-### CISA（2026年12月8日）
-
-本文 [ 44 / 280 ]
-
-```
-【CISA】Siemens Mendix Runtime
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09
-```
-
-### CISA（2026年12月8日）
-
-本文 [ 45 / 280 ]
-
-```
-【CISA】Siemens Industrial Edge
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
-```
-
-### NCSC（2026年12月8日）
-
-本文 [ 100 / 280 ]
-
-```
-【NCSC】SIM swap fraud: how criminals use phone numbers to access your online accounts
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts
-```
-
-### JVN（2026年12月8日）
-
-本文 [ 124 / 280 ]
-
-```
-【JVN】複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN33436631/
-```
-
-### JVN（2026年12月8日）
+### JPCERT/CC（2026年12月9日）
 
 本文 [ 97 / 280 ]
 
 ```
-【JVN】会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性
+【JPCERT/CC】Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性
 #セキュリティ
 ```
 
@@ -252,7 +187,71 @@ https://jvn.jp/jp/JVN33436631/
 
 ```
 原文はこちら
-https://jvn.jp/jp/JVN63837644/
+https://www.jpcert.or.jp/wr/2026/wr261209.html#4
+```
+
+### JPCERT/CC（2026年12月9日）
+
+本文 [ 63 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: OpenSSLに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261209.html#5
+```
+
+### JPCERT/CC（2026年12月9日）
+
+本文 [ 71 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: Android 17 QPR2に複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261209.html#6
+```
+
+### JPCERT/CC（2026年12月9日）
+
+本文 [ 63 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: 複数のHPE製品に脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261209.html#7
+```
+
+### JPCERT/CC（2026年12月9日）
+
+本文 [ 71 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: Apache Struts 2に複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261209.html#8
 ```
 
 ---
@@ -325,7 +324,7 @@ CVE-2026-123007に言及した公的機関の発表です。
 - JPCERT/CC 11月26日 … Weekly Report: Google Chromeに複数の脆弱性
 - JPCERT/CC 12月2日 … Weekly Report: Google Chromeに不適切な入力検証の脆弱性
 
-### 「Adobe」に触れた発表（2機関・4件）
+### 「Adobe」に触れた発表（3機関・6件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
 
@@ -333,4 +332,6 @@ CVE-2026-123007に言及した公的機関の発表です。
 - JPCERT/CC 11月5日 … Weekly Report: 複数のAdobe製品に脆弱性
 - JPCERT/CC 11月18日 … Weekly Report: 複数のAdobe製品に脆弱性
 - JPCERT/CC 12月2日 … Weekly Report: 複数のAdobe製品に脆弱性
+- IPA 12月9日 … Adobe Acrobat および Reader の脆弱性対策について(2026年12月)
+- JPCERT/CC 12月9日 … 注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)
 

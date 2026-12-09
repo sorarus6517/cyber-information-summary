@@ -3,28 +3,44 @@
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
-・Weekly Report: GeoServerに複数の脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#1
-・Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#2
-・Weekly Report: 複数のJenkinsプラグインに脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#3
-・Weekly Report: 複数のMozilla製品に脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#4
-・Weekly Report: Apache Tomcatに複数の脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#5
-・Weekly Report: OpenSSLに複数の脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#6
-・Weekly Report: 複数のVMware製品に脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#7
-・Weekly Report: 複数のASUS製品に脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#8
-・Weekly Report: 複数のAdobe製品に脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#9
-・Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性（2026年12月2日）
-  https://www.jpcert.or.jp/wr/2026/wr261202.html#10
+・注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)（2026年12月9日）
+  https://www.jpcert.or.jp/at/2026/at260038.html
+・注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)（2026年12月9日）
+  https://www.jpcert.or.jp/at/2026/at260037.html
+・Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#1
+・Weekly Report: Microsoft Edgeに複数の脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#2
+・Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#3
+・Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#4
+・Weekly Report: OpenSSLに複数の脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#5
+・Weekly Report: Android 17 QPR2に複数の脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#6
+・Weekly Report: 複数のHPE製品に脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#7
+・Weekly Report: Apache Struts 2に複数の脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#8
+・Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#9
+・Weekly Report: cjdnsを悪用したバックドア「CJDoor」（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#10
+・Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性（2026年12月9日）
+  https://www.jpcert.or.jp/wr/2026/wr261209.html#11
 
 ■ JVN(日本)
+・PowerCMSにおけるOSコマンドインジェクションの脆弱性（2026年12月9日）
+  https://jvn.jp/jp/JVN47533099/
+・Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性（2026年12月9日）
+  https://jvn.jp/jp/JVN72414978/
+・Siemens製品に対するアップデート（2026年12月）（2026年12月9日）
+  https://jvn.jp/vu/JVNVU94213869/
+・orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性（2026年12月9日）
+  https://jvn.jp/vu/JVNVU94173034/
+・CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）（2026年12月9日）
+  https://jvn.jp/vu/JVNVU94133454/
 ・複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題（2026年12月8日）
   https://jvn.jp/jp/JVN33436631/
 ・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性（2026年12月8日）
@@ -37,20 +53,12 @@
   https://jvn.jp/vu/JVNVU97751833/
 ・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性（2026年12月4日）
   https://jvn.jp/vu/JVNVU93684101/
-・SHIRASAGIにおけるサーバサイドリクエストフォージェリの脆弱性（2026年12月3日）
-  https://jvn.jp/jp/JVN12986769/
-・GROWIにおける権限チェックの欠如の脆弱性（2026年12月2日）
-  https://jvn.jp/jp/JVN78644665/
-・WTW-NEKOにおけるハードコードされた認証情報の使用の脆弱性（2026年12月2日）
-  https://jvn.jp/jp/JVN02532046/
-・EasyCTF 機能改善版における権限チェックの欠如の脆弱性（2026年12月2日）
-  https://jvn.jp/jp/JVN88590921/
-・OpenSSLにおける脆弱性に対するアップデート（2026年12月1日）（2026年12月2日）
-  https://jvn.jp/vu/JVNVU93781704/
-・CISA ICS Advisory / ICS Medical Advisory（2026年12月01日）（2026年12月2日）
-  https://jvn.jp/vu/JVNVU96910018/
-・Siemens製品に対するアップデート（2026年12月）（2026年12月2日）
-  https://jvn.jp/vu/JVNVU94213869/
+
+■ IPA(日本)
+・Adobe Acrobat および Reader の脆弱性対策について(2026年12月)（2026年12月9日）
+  https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html
+・Microsoft 製品の脆弱性対策について(2026年12月)（2026年12月9日）
+  https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html
 
 ■ CISA(米国)
 ・Siemens Mendix OIDC Provider（2026年12月8日）
@@ -77,18 +85,12 @@
   https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
 ・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月3日）
   https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
-・Defense Critical Infrastructure Community Coordination Guide（2026年12月2日）
-  https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide
 
 ■ NCSC(英国)
 ・SIM swap fraud: how criminals use phone numbers to access your online accounts（2026年12月8日）
   https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts
 ・Cryptographic agility: part of your PQC migration（2026年12月3日）
   https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration
-・NCSC advises urgent action on migration to post-quantum cryptography（2026年12月2日）
-  https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography
-・Outsourced IT? Make Cyber Essentials easier（2026年12月2日）
-  https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier
 
 すべての項目: https://cyber-information-summary.pages.dev/
 週ごとのまとめ: https://cyber-information-summary.pages.dev/archive.html
