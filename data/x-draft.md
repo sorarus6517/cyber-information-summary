@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月9日 自動生成）
+# Xの投稿下書き（2026年12月10日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -61,6 +61,22 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### NCSC（2026年12月9日）
+
+本文 [ 101 / 280 ]
+
+```
+【NCSC】Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
+```
 
 ### JVN（2026年12月9日）
 
@@ -236,22 +252,6 @@ https://www.jpcert.or.jp/wr/2026/wr261209.html#6
 ```
 原文はこちら
 https://www.jpcert.or.jp/wr/2026/wr261209.html#7
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 71 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Apache Struts 2に複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#8
 ```
 
 ---

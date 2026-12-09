@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月9日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月10日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -87,10 +87,10 @@
   https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
 
 ■ NCSC(英国)
+・Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET（2026年12月9日）
+  https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
 ・SIM swap fraud: how criminals use phone numbers to access your online accounts（2026年12月8日）
   https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts
-・Cryptographic agility: part of your PQC migration（2026年12月3日）
-  https://www.ncsc.gov.uk/blogs/cryptographic-agility-part-of-your-pqc-migration
 
 すべての項目: https://cyber-information-summary.pages.dev/
 週ごとのまとめ: https://cyber-information-summary.pages.dev/archive.html

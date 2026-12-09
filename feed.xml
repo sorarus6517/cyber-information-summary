@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Wed, 09 Dec 2026 05:52:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:15:22 +0000</lastBuildDate>
+<item>
+<title>[NCSC(英国)] Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET</title>
+<link>https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</link>
+<guid isPermaLink="true">https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</guid>
+<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
+<description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</description>
+</item>
 <item>
 <title>[JVN(日本)] PowerCMSにおけるOSコマンドインジェクションの脆弱性</title>
 <link>https://jvn.jp/jp/JVN47533099/</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://jvn.jp/vu/JVNVU96910018/</guid>
 <pubDate>Wed, 02 Dec 2026 00:30:15 +0000</pubDate>
 <description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU96910018/</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: GeoServerに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261202.html#1</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261202.html#1</guid>
-<pubDate>Wed, 02 Dec 2026 00:07:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261202.html#1</description>
 </item>
 </channel></rss>
