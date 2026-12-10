@@ -1,7 +1,103 @@
 {
- "generated_at": "2026-12-09T21:15:20.250445+00:00",
- "count": 544,
+ "generated_at": "2026-12-10T09:45:17.041198+00:00",
+ "count": 550,
  "items": [
+  {
+   "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)",
+   "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+   "published": "2026-12-10T06:56:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-10T09:45:17.041198+00:00",
+   "source_id": "jpcert",
+   "source_name": "JPCERT/CC(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)",
+   "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+   "published": "2026-12-10T06:50:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-01T04:45:53.412317+00:00",
+   "source_id": "jpcert",
+   "source_name": "JPCERT/CC(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU90818181/",
+   "published": "2026-12-10T04:00:15+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-10T09:45:17.041198+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "キーエンス製VT STUDIOにおける複数の脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU96566295/",
+   "published": "2026-12-10T04:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-10T09:45:17.041198+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU98062224/",
+   "published": "2026-12-10T03:30:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-10-09T08:01:10.596332+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性",
+   "url": "https://jvn.jp/jp/JVN20337390/",
+   "published": "2026-12-10T03:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-10T09:45:17.041198+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
+   "url": "https://jvn.jp/jp/JVN33436631/",
+   "published": "2026-12-10T02:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-10-20T21:37:24.300681+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）",
+   "url": "https://jvn.jp/vu/JVNVU94419353/",
+   "published": "2026-12-10T01:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-10T09:45:17.041198+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET",
    "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
@@ -11,6 +107,18 @@
    "source_id": "ncsc",
    "source_name": "NCSC(英国)",
    "country": "GB",
+   "theme": "cyber",
+   "lang": "en"
+  },
+  {
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-09T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-10T09:45:17.041198+00:00",
+   "source_id": "cisa",
+   "source_name": "CISA(米国)",
+   "country": "US",
    "theme": "cyber",
    "lang": "en"
   },
@@ -373,18 +481,6 @@
    "country": "GB",
    "theme": "cyber",
    "lang": "en"
-  },
-  {
-   "title": "複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題",
-   "url": "https://jvn.jp/jp/JVN33436631/",
-   "published": "2026-12-08T06:30:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-10-20T21:37:24.300681+00:00",
-   "source_id": "jvn",
-   "source_name": "JVN(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
   },
   {
    "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性",
@@ -862,18 +958,6 @@
    "first_seen": "2026-12-02T02:52:32.997015+00:00",
    "source_id": "jvn",
    "source_name": "JVN(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
-  },
-  {
-   "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)",
-   "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
-   "published": "2026-12-01T04:20:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-12-01T04:45:53.412317+00:00",
-   "source_id": "jpcert",
-   "source_name": "JPCERT/CC(日本)",
    "country": "JP",
    "theme": "cyber",
    "lang": "ja"
@@ -5298,18 +5382,6 @@
    "title": "Movable Typeにおける複数の脆弱性",
    "url": "https://jvn.jp/jp/JVN91153973/",
    "published": "2026-10-07T05:00:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-10-09T08:01:10.596332+00:00",
-   "source_id": "jvn",
-   "source_name": "JVN(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
-  },
-  {
-   "title": "キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
-   "url": "https://jvn.jp/vu/JVNVU98062224/",
-   "published": "2026-10-07T04:00:00+00:00",
    "date_estimated": false,
    "first_seen": "2026-10-09T08:01:10.596332+00:00",
    "source_id": "jvn",

@@ -1370,6 +1370,78 @@
    "fetched_at": "2026-12-01T04:45:56.544507+00:00",
    "found": false
   },
+  "CVE-2026-142748": {
+   "cvss": {
+    "score": 9.8,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "cwe": [
+    "CWE-94"
+   ],
+   "desc_en": "Improper control of generation of code ('code injection') in .NET Framework allows an unauthorized attacker to execute code over a network.",
+   "fetched_at": "2026-12-10T09:45:18.659962+00:00",
+   "found": true,
+   "id": "CVE-2026-142748",
+   "last_modified": "2026-12-10T05:19:50.167",
+   "products": [
+    [
+     "microsoft",
+     ".net_framework"
+    ],
+    [
+     "microsoft",
+     "windows_11_26h1"
+    ],
+    [
+     "microsoft",
+     "windows_10_1607"
+    ],
+    [
+     "microsoft",
+     "windows_server_2016"
+    ],
+    [
+     "microsoft",
+     "windows_server_2019"
+    ],
+    [
+     "microsoft",
+     "windows_10_1809"
+    ],
+    [
+     "microsoft",
+     "windows_10_21h2"
+    ],
+    [
+     "microsoft",
+     "windows_10_22h2"
+    ],
+    [
+     "microsoft",
+     "windows_server_2022"
+    ],
+    [
+     "microsoft",
+     "windows_11_24h2"
+    ],
+    [
+     "microsoft",
+     "windows_11_25h2"
+    ],
+    [
+     "microsoft",
+     "windows_11_26h2"
+    ],
+    [
+     "microsoft",
+     "windows_server_2025"
+    ]
+   ],
+   "published": "2026-12-08T18:23:30.160",
+   "status": "Analyzed"
+  },
   "CVE-2026-19868": {
    "cvss": {
     "score": 7.5,
@@ -2886,5 +2958,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-09T21:15:22.749036+00:00"
+ "generated_at": "2026-12-10T09:45:18.193065+00:00"
 }

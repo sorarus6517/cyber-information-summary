@@ -12,16 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 260 / 280 ]
+**本文** [ 228 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月9日
+【本日の公式セキュリティ情報】12月10日
 
 主な発表:
-・注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)
-・PowerCMSにおけるOSコマンドインジェクションの脆弱性
+・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)
 
-日本の機関（JPCERT/CC・JVN・IPA）からは20件。
+日本の機関（JPCERT/CC・JVN）からは8件。
 詳細はリプライのリンクから。
 ```
 
@@ -37,16 +36,16 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 263 / 280 ]
+**本文** [ 258 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月7日〜12月13日
 
 主な発表:
-・注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)
-・Weekly Report: Microsoft Edgeに複数の脆弱性
+・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)
+・CISA Malcolm
 
-日本の機関（JPCERT/CC・JVN・IPA）からは25件。
+日本の機関（JPCERT/CC・JVN・IPA）からは32件。
 詳細はリプライのリンクから。
 ```
 
@@ -62,6 +61,134 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
+### JPCERT/CC（2026年12月10日）
+
+本文 [ 133 / 280 ]
+
+```
+【JPCERT/CC】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/at/2026/at260039.html
+```
+
+### JPCERT/CC（2026年12月10日）
+
+本文 [ 133 / 280 ]
+
+```
+【JPCERT/CC】注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/at/2026/at260036.html
+```
+
+### JVN（2026年12月10日）
+
+本文 [ 98 / 280 ]
+
+```
+【JVN】キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU90818181/
+```
+
+### JVN（2026年12月10日）
+
+本文 [ 62 / 280 ]
+
+```
+【JVN】キーエンス製VT STUDIOにおける複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU96566295/
+```
+
+### JVN（2026年12月10日）
+
+本文 [ 101 / 280 ]
+
+```
+【JVN】キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU98062224/
+```
+
+### JVN（2026年12月10日）
+
+本文 [ 97 / 280 ]
+
+```
+【JVN】Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN20337390/
+```
+
+### JVN（2026年12月10日）
+
+本文 [ 124 / 280 ]
+
+```
+【JVN】複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN33436631/
+```
+
+### JVN（2026年12月10日）
+
+本文 [ 81 / 280 ]
+
+```
+【JVN】Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU94419353/
+```
+
 ### NCSC（2026年12月9日）
 
 本文 [ 101 / 280 ]
@@ -76,6 +203,22 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 ```
 原文はこちら
 https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
+```
+
+### CISA（2026年12月9日）
+
+本文 [ 78 / 280 ]
+
+```
+【CISA】CISA Adds Six Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
 ```
 
 ### JVN（2026年12月9日）
@@ -108,150 +251,6 @@ https://jvn.jp/jp/JVN47533099/
 ```
 原文はこちら
 https://www.jpcert.or.jp/at/2026/at260038.html
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 110 / 280 ]
-
-```
-【JPCERT/CC】注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/at/2026/at260037.html
-```
-
-### JVN（2026年12月9日）
-
-本文 [ 85 / 280 ]
-
-```
-【JVN】Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN72414978/
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 96 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#1
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 70 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Microsoft Edgeに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#2
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 142 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Acronis Backup plugin for cPanel & WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#3
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 97 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#4
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 63 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: OpenSSLに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#5
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 71 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Android 17 QPR2に複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#6
-```
-
-### JPCERT/CC（2026年12月9日）
-
-本文 [ 63 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のHPE製品に脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261209.html#7
 ```
 
 ---

@@ -3,6 +3,10 @@
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
+・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)（2026年12月10日）
+  https://www.jpcert.or.jp/at/2026/at260039.html
+・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)（2026年12月10日）
+  https://www.jpcert.or.jp/at/2026/at260036.html
 ・注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)（2026年12月9日）
   https://www.jpcert.or.jp/at/2026/at260038.html
 ・注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)（2026年12月9日）
@@ -31,6 +35,18 @@
   https://www.jpcert.or.jp/wr/2026/wr261209.html#11
 
 ■ JVN(日本)
+・キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性（2026年12月10日）
+  https://jvn.jp/vu/JVNVU90818181/
+・キーエンス製VT STUDIOにおける複数の脆弱性（2026年12月10日）
+  https://jvn.jp/vu/JVNVU96566295/
+・キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性（2026年12月10日）
+  https://jvn.jp/vu/JVNVU98062224/
+・Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性（2026年12月10日）
+  https://jvn.jp/jp/JVN20337390/
+・複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題（2026年12月10日）
+  https://jvn.jp/jp/JVN33436631/
+・Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）（2026年12月10日）
+  https://jvn.jp/vu/JVNVU94419353/
 ・PowerCMSにおけるOSコマンドインジェクションの脆弱性（2026年12月9日）
   https://jvn.jp/jp/JVN47533099/
 ・Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性（2026年12月9日）
@@ -41,18 +57,6 @@
   https://jvn.jp/vu/JVNVU94173034/
 ・CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）（2026年12月9日）
   https://jvn.jp/vu/JVNVU94133454/
-・複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題（2026年12月8日）
-  https://jvn.jp/jp/JVN33436631/
-・会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性（2026年12月8日）
-  https://jvn.jp/jp/JVN63837644/
-・日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性（2026年12月8日）
-  https://jvn.jp/jp/JVN41107759/
-・Tera Termにおける複数の脆弱性（2026年12月8日）
-  https://jvn.jp/jp/JVN95360045/
-・複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性（2026年12月7日）
-  https://jvn.jp/vu/JVNVU97751833/
-・TP-Link製Deco BE68におけるOSコマンドインジェクションの脆弱性（2026年12月4日）
-  https://jvn.jp/vu/JVNVU93684101/
 
 ■ IPA(日本)
 ・Adobe Acrobat および Reader の脆弱性対策について(2026年12月)（2026年12月9日）
@@ -61,6 +65,8 @@
   https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html
 
 ■ CISA(米国)
+・CISA Adds Six Known Exploited Vulnerabilities to Catalog（2026年12月9日）
+  https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
 ・Siemens Mendix OIDC Provider（2026年12月8日）
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08
 ・CISA Malcolm（2026年12月8日）
@@ -79,12 +85,6 @@
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09
 ・Siemens Industrial Edge（2026年12月8日）
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
-・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月7日）
-  https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
-・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年12月4日）
-  https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
-・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月3日）
-  https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
 
 ■ NCSC(英国)
 ・Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET（2026年12月9日）
