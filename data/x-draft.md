@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月11日 自動生成）
+# Xの投稿下書き（2026年12月12日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -60,6 +60,22 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### CISA（2026年12月11日）
+
+本文 [ 76 / 280 ]
+
+```
+【CISA】CISA Adds One Known Exploited Vulnerability to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
+```
 
 ### JPCERT/CC（2026年12月11日）
 
@@ -237,22 +253,6 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03
 https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04
 ```
 
-### CISA（2026年12月10日）
-
-本文 [ 75 / 280 ]
-
-```
-【CISA】CyberPower Systems PowerPanel Business Edition (PPBE)
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02
-```
-
 ---
 
 ## 4. 照合ネタ（引用リポスト用）
@@ -260,19 +260,6 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02
 話題になっている脆弱性を見かけたとき、ここから事実だけを足せます。
 **深刻度の評価・対応方法・推測は書かないでください。**
 日付と機関名と番号だけなら、専門知識が無くても間違えようがありません。
-
-### CVE-2026-111497
-
-そのまま投稿できます [ 172 / 280 ]
-
-```
-CVE-2026-111497（Google Brotli）に言及した公的機関の発表です。
-
-・JPCERT/CC 10月26日
-・CISA 10月27日（悪用確認として登録）
-・JPCERT/CC 11月5日
-・JVN 11月12日 JVNVU#97400824
-```
 
 ### CVE-2026-109618
 
@@ -296,6 +283,18 @@ CVE-2026-109619に言及した公的機関の発表です。
 ・JPCERT/CC 10月28日
 ・JVN 11月11日 JVNVU#99905564
 ・JPCERT/CC 11月20日
+```
+
+### CVE-2026-111497
+
+そのまま投稿できます [ 151 / 280 ]
+
+```
+CVE-2026-111497（Google Brotli）に言及した公的機関の発表です。
+
+・CISA 10月27日（悪用確認として登録）
+・JPCERT/CC 11月5日
+・JVN 11月12日 JVNVU#97400824
 ```
 
 ### CVE-2026-123007

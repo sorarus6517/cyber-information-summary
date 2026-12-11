@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Fri, 11 Dec 2026 05:56:42 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 23:40:29 +0000</lastBuildDate>
+<item>
+<title>[CISA(米国)] CISA Adds One Known Exploited Vulnerability to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</description>
+</item>
 <item>
 <title>[JPCERT/CC(日本)] 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)</title>
 <link>https://www.jpcert.or.jp/at/2026/at260039.html</link>
@@ -102,6 +109,13 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</guid>
 <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</description>
+</item>
+<item>
+<title>[CISA(米国)] Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</description>
 </item>
 <item>
 <title>[JPCERT/CC(日本)] 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)</title>
@@ -340,19 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</guid>
 <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</description>
-</item>
-<item>
-<title>[CISA(米国)] Schneider Electric Oracle Java SE and OpenJDK</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens Mendix Runtime</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09</description>
 </item>
 </channel></rss>

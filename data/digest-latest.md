@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月11日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月12日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -59,12 +59,10 @@
   https://jvn.jp/jp/JVN47533099/
 ・Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性（2026年12月9日）
   https://jvn.jp/jp/JVN72414978/
-・orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性（2026年12月9日）
-  https://jvn.jp/vu/JVNVU94173034/
-・CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）（2026年12月9日）
-  https://jvn.jp/vu/JVNVU94133454/
 
 ■ CISA(米国)
+・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月11日）
+  https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
 ・CISA Adds Four Known Exploited Vulnerabilities to Catalog（2026年12月10日）
   https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
 ・Systerel S2OPC（2026年12月10日）
@@ -83,6 +81,8 @@
   https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01
 ・Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching（2026年12月10日）
   https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching
+・Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching（2026年12月10日）
+  https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching
 ・CISA Adds Six Known Exploited Vulnerabilities to Catalog（2026年12月9日）
   https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
 
