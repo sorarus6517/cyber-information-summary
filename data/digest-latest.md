@@ -1,9 +1,9 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月10日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月11日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
-・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (公開)（2026年12月10日）
+・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)（2026年12月11日）
   https://www.jpcert.or.jp/at/2026/at260039.html
 ・注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)（2026年12月10日）
   https://www.jpcert.or.jp/at/2026/at260036.html
@@ -35,6 +35,14 @@
   https://www.jpcert.or.jp/wr/2026/wr261209.html#11
 
 ■ JVN(日本)
+・東芝テック製複合機における安全ではない初期設定の問題（2026年12月11日）
+  https://jvn.jp/vu/JVNVU95465400/
+・GROWIにおける権限チェックの欠如の脆弱性（2026年12月11日）
+  https://jvn.jp/jp/JVN08613919/
+・Siemens製品に対するアップデート（2026年12月）（2026年12月11日）
+  https://jvn.jp/vu/JVNVU94213869/
+・CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）（2026年12月11日）
+  https://jvn.jp/vu/JVNVU95366678/
 ・キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性（2026年12月10日）
   https://jvn.jp/vu/JVNVU90818181/
 ・キーエンス製VT STUDIOにおける複数の脆弱性（2026年12月10日）
@@ -51,46 +59,36 @@
   https://jvn.jp/jp/JVN47533099/
 ・Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性（2026年12月9日）
   https://jvn.jp/jp/JVN72414978/
-・Siemens製品に対するアップデート（2026年12月）（2026年12月9日）
-  https://jvn.jp/vu/JVNVU94213869/
 ・orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性（2026年12月9日）
   https://jvn.jp/vu/JVNVU94173034/
 ・CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）（2026年12月9日）
   https://jvn.jp/vu/JVNVU94133454/
 
-■ IPA(日本)
-・Adobe Acrobat および Reader の脆弱性対策について(2026年12月)（2026年12月9日）
-  https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html
-・Microsoft 製品の脆弱性対策について(2026年12月)（2026年12月9日）
-  https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html
-
 ■ CISA(米国)
+・CISA Adds Four Known Exploited Vulnerabilities to Catalog（2026年12月10日）
+  https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
+・Systerel S2OPC（2026年12月10日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06
+・Sunhillo Sureline（2026年12月10日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05
+・Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition（2026年12月10日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01
+・Dynon SkyView HDX EFIS（2026年12月10日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03
+・Sungrow Logger1000A（2026年12月10日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04
+・CyberPower Systems PowerPanel Business Edition (PPBE)（2026年12月10日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02
+・Mindray TE5, TE7, TE7 Max Ultrasound Machines（2026年12月10日）
+  https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01
+・Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching（2026年12月10日）
+  https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching
 ・CISA Adds Six Known Exploited Vulnerabilities to Catalog（2026年12月9日）
   https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
-・Siemens Mendix OIDC Provider（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08
-・CISA Malcolm（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02
-・Hitachi Energy RTU500 series CMU（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03
-・Siemens Desigo CC, Siveillance Control（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05
-・CEFALY Connected（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01
-・Siemens Industrial Edge Management Pro/Virtual（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07
-・Schneider Electric Oracle Java SE and OpenJDK（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04
-・Siemens Mendix Runtime（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09
-・Siemens Industrial Edge（2026年12月8日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06
 
 ■ NCSC(英国)
 ・Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET（2026年12月9日）
   https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet
-・SIM swap fraud: how criminals use phone numbers to access your online accounts（2026年12月8日）
-  https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts
 
 すべての項目: https://cyber-information-summary.pages.dev/
 週ごとのまとめ: https://cyber-information-summary.pages.dev/archive.html
