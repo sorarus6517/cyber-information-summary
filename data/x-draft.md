@@ -285,18 +285,6 @@ CVE-2026-109619に言及した公的機関の発表です。
 ・JPCERT/CC 11月20日
 ```
 
-### CVE-2026-111497
-
-そのまま投稿できます [ 151 / 280 ]
-
-```
-CVE-2026-111497（Google Brotli）に言及した公的機関の発表です。
-
-・CISA 10月27日（悪用確認として登録）
-・JPCERT/CC 11月5日
-・JVN 11月12日 JVNVU#97400824
-```
-
 ### CVE-2026-123007
 
 そのまま投稿できます [ 82 / 280 ]
@@ -308,26 +296,31 @@ CVE-2026-123007に言及した公的機関の発表です。
 ・JPCERT/CC 11月26日
 ```
 
-### 「Google」に触れた発表（2機関・7件）
+### CVE-2026-111497
+
+そのまま投稿できます [ 96 / 280 ]
+
+```
+CVE-2026-111497に言及した公的機関の発表です。
+
+・JPCERT/CC 11月5日
+・JVN 11月12日 JVNVU#97400824
+```
+
+### 「WordPress」に触れた発表（2機関・4件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
 
-- CISA 10月27日 … 悪用確認(KEV): Google Brotli — Unchecked Return Value (CVE-2026-111497)
-- JPCERT/CC 10月28日 … Weekly Report: Google Chromeに複数の脆弱性
-- JPCERT/CC 11月5日 … Weekly Report: Google Chromeに複数の脆弱性
-- JPCERT/CC 11月11日 … Weekly Report: Google Chromeに複数の脆弱性
-- JPCERT/CC 11月18日 … Weekly Report: Google Chromeに複数の脆弱性
-- JPCERT/CC 11月26日 … Weekly Report: Google Chromeに複数の脆弱性
-- JPCERT/CC 12月2日 … Weekly Report: Google Chromeに不適切な入力検証の脆弱性
+- CISA 11月3日 … 悪用確認(KEV): WordPress WordPress Core — 競合状態 (CVE-2026-119977)
+- JPCERT/CC 11月5日 … Weekly Report: WordPressに複数の脆弱性
+- JPCERT/CC 11月5日 … Weekly Report: Joomla!およびWordPress向けの拡張機能YOOtheme Proにリモートコード実行につながる脆弱性
+- JPCERT/CC 12月9日 … Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性
 
-### 「Adobe」に触れた発表（3機関・6件）
+### 「Apple」に触れた発表（2機関・3件）
 
 同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
 
-- CISA 10月27日 … 悪用確認(KEV): Adobe Commerce and Magento — 危険な種類のファイルのアップロード制限不備 (CVE-2026-48356)
-- JPCERT/CC 11月5日 … Weekly Report: 複数のAdobe製品に脆弱性
-- JPCERT/CC 11月18日 … Weekly Report: 複数のAdobe製品に脆弱性
-- JPCERT/CC 12月2日 … Weekly Report: 複数のAdobe製品に脆弱性
-- IPA 12月9日 … Adobe Acrobat および Reader の脆弱性対策について(2026年12月)
-- JPCERT/CC 12月9日 … 注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)
+- CISA 11月4日 … 悪用確認(KEV): Apple Multiple Products — 認証の不備 (CVE-2024-27834)
+- JPCERT/CC 11月5日 … Weekly Report: 複数のApple製品に脆弱性
+- JPCERT/CC 11月18日 … Weekly Report: 複数のApple製品に脆弱性
 
