@@ -4,7 +4,28 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Mon, 14 Dec 2026 01:03:51 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 19:31:24 +0000</lastBuildDate>
+<item>
+<title>[CISA(米国)] G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities</title>
+<link>https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</link>
+<guid isPermaLink="true">https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</description>
+</item>
+<item>
+<title>[JVN(日本)] サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性</title>
+<link>https://jvn.jp/jp/JVN73724633/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN73724633/</guid>
+<pubDate>Mon, 14 Dec 2026 03:00:15 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN73724633/</description>
+</item>
+<item>
+<title>[JVN(日本)] 決済ナビEC-CUBE決済モジュールにおける複数の脆弱性</title>
+<link>https://jvn.jp/jp/JVN40700717/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN40700717/</guid>
+<pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN40700717/</description>
+</item>
 <item>
 <title>[CISA(米国)] CISA Adds One Known Exploited Vulnerability to Catalog</title>
 <link>https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</link>
@@ -333,26 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</guid>
 <pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens Desigo CC, Siveillance Control</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05</description>
-</item>
-<item>
-<title>[CISA(米国)] CEFALY Connected</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens Industrial Edge Management Pro/Virtual</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07</description>
 </item>
 </channel></rss>

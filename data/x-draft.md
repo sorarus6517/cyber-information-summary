@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月14日 自動生成）
+# Xの投稿下書き（2026年12月15日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -10,17 +10,17 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ---
 
-## 1. 本日のまとめ（注意: 3日前の分です。新しい発表がまだありません）
+## 1. 本日のまとめ
 
-**本文** [ 228 / 280 ]
+**本文** [ 231 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月11日
+【本日の公式セキュリティ情報】12月14日
 
 主な発表:
-・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
+・G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
 
-日本の機関（JPCERT/CC・JVN）からは5件。
+日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,16 +36,15 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 260 / 280 ]
+**本文** [ 241 / 280 ]
 
 ```
-【今週の公式セキュリティ情報】12月7日〜12月13日
+【今週の公式セキュリティ情報】12月14日〜12月20日
 
 主な発表:
-・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
-・Systerel S2OPC
+・G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
 
-日本の機関（JPCERT/CC・JVN・IPA）からは35件。
+日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -53,7 +52,7 @@ https://cyber-information-summary.pages.dev/
 
 ```
 一覧はこちら
-https://cyber-information-summary.pages.dev/w/2026-W50.html
+https://cyber-information-summary.pages.dev/w/2026-W51.html
 #セキュリティ #脆弱性情報
 ```
 
@@ -61,12 +60,12 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### CISA（2026年12月11日）
+### CISA（2026年12月14日）
 
-本文 [ 76 / 280 ]
+本文 [ 142 / 280 ]
 
 ```
-【CISA】CISA Adds One Known Exploited Vulnerability to Catalog
+【CISA】G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
 #セキュリティ
 ```
 
@@ -74,15 +73,15 @@ https://cyber-information-summary.pages.dev/w/2026-W50.html
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
+https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises
 ```
 
-### JPCERT/CC（2026年12月11日）
+### JVN（2026年12月14日）
 
-本文 [ 133 / 280 ]
+本文 [ 92 / 280 ]
 
 ```
-【JPCERT/CC】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
+【JVN】サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性
 #セキュリティ
 ```
 
@@ -90,15 +89,15 @@ https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited
 
 ```
 原文はこちら
-https://www.jpcert.or.jp/at/2026/at260039.html
+https://jvn.jp/jp/JVN73724633/
 ```
 
-### JVN（2026年12月11日）
+### JVN（2026年12月14日）
 
-本文 [ 73 / 280 ]
+本文 [ 70 / 280 ]
 
 ```
-【JVN】東芝テック製複合機における安全ではない初期設定の問題
+【JVN】決済ナビEC-CUBE決済モジュールにおける複数の脆弱性
 #セキュリティ
 ```
 
@@ -106,151 +105,7 @@ https://www.jpcert.or.jp/at/2026/at260039.html
 
 ```
 原文はこちら
-https://jvn.jp/vu/JVNVU95465400/
-```
-
-### JVN（2026年12月11日）
-
-本文 [ 60 / 280 ]
-
-```
-【JVN】GROWIにおける権限チェックの欠如の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN08613919/
-```
-
-### JVN（2026年12月11日）
-
-本文 [ 66 / 280 ]
-
-```
-【JVN】Siemens製品に対するアップデート（2026年12月）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU94213869/
-```
-
-### JVN（2026年12月11日）
-
-本文 [ 79 / 280 ]
-
-```
-【JVN】CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU95366678/
-```
-
-### CISA（2026年12月10日）
-
-本文 [ 79 / 280 ]
-
-```
-【CISA】CISA Adds Four Known Exploited Vulnerabilities to Catalog
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
-```
-
-### CISA（2026年12月10日）
-
-本文 [ 36 / 280 ]
-
-```
-【CISA】Systerel S2OPC
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06
-```
-
-### CISA（2026年12月10日）
-
-本文 [ 39 / 280 ]
-
-```
-【CISA】Sunhillo Sureline
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05
-```
-
-### CISA（2026年12月10日）
-
-本文 [ 102 / 280 ]
-
-```
-【CISA】Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01
-```
-
-### CISA（2026年12月10日）
-
-本文 [ 44 / 280 ]
-
-```
-【CISA】Dynon SkyView HDX EFIS
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03
-```
-
-### CISA（2026年12月10日）
-
-本文 [ 41 / 280 ]
-
-```
-【CISA】Sungrow Logger1000A
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04
+https://jvn.jp/jp/JVN40700717/
 ```
 
 ---

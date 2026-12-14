@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月14日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月15日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -27,14 +27,12 @@
   https://www.jpcert.or.jp/wr/2026/wr261209.html#7
 ・Weekly Report: Apache Struts 2に複数の脆弱性（2026年12月9日）
   https://www.jpcert.or.jp/wr/2026/wr261209.html#8
-・Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性（2026年12月9日）
-  https://www.jpcert.or.jp/wr/2026/wr261209.html#9
-・Weekly Report: cjdnsを悪用したバックドア「CJDoor」（2026年12月9日）
-  https://www.jpcert.or.jp/wr/2026/wr261209.html#10
-・Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性（2026年12月9日）
-  https://www.jpcert.or.jp/wr/2026/wr261209.html#11
 
 ■ JVN(日本)
+・サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性（2026年12月14日）
+  https://jvn.jp/jp/JVN73724633/
+・決済ナビEC-CUBE決済モジュールにおける複数の脆弱性（2026年12月14日）
+  https://jvn.jp/jp/JVN40700717/
 ・東芝テック製複合機における安全ではない初期設定の問題（2026年12月11日）
   https://jvn.jp/vu/JVNVU95465400/
 ・GROWIにおける権限チェックの欠如の脆弱性（2026年12月11日）
@@ -61,6 +59,8 @@
   https://jvn.jp/jp/JVN72414978/
 
 ■ CISA(米国)
+・G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities（2026年12月14日）
+  https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises
 ・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月11日）
   https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
 ・CISA Adds Four Known Exploited Vulnerabilities to Catalog（2026年12月10日）

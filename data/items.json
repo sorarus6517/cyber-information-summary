@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-14T01:03:49.920872+00:00",
- "count": 564,
+ "generated_at": "2026-12-14T19:31:23.458121+00:00",
+ "count": 567,
  "items": [
+  {
+   "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+   "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+   "published": "2026-12-14T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-14T19:31:23.458121+00:00",
+   "source_id": "cisa",
+   "source_name": "CISA(米国)",
+   "country": "US",
+   "theme": "cyber",
+   "lang": "en"
+  },
+  {
+   "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性",
+   "url": "https://jvn.jp/jp/JVN73724633/",
+   "published": "2026-12-14T03:00:15+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-14T19:31:23.458121+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "決済ナビEC-CUBE決済モジュールにおける複数の脆弱性",
+   "url": "https://jvn.jp/jp/JVN40700717/",
+   "published": "2026-12-14T03:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-14T19:31:23.458121+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
    "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
