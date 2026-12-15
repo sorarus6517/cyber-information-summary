@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-14T19:31:23.458121+00:00",
+ "generated_at": "2026-12-15T15:27:41.642329+00:00",
  "count": 567,
  "items": [
+  {
+   "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
+   "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+   "published": "2026-12-15T04:43:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-10T09:45:17.041198+00:00",
+   "source_id": "jpcert",
+   "source_name": "JPCERT/CC(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
    "url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
@@ -49,18 +61,6 @@
    "country": "US",
    "theme": "cyber",
    "lang": "en"
-  },
-  {
-   "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)",
-   "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-   "published": "2026-12-11T04:30:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-12-10T09:45:17.041198+00:00",
-   "source_id": "jpcert",
-   "source_name": "JPCERT/CC(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
   },
   {
    "title": "東芝テック製複合機における安全ではない初期設定の問題",

@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Mon, 14 Dec 2026 19:31:24 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 15:27:44 +0000</lastBuildDate>
+<item>
+<title>[JPCERT/CC(日本)] 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)</title>
+<link>https://www.jpcert.or.jp/at/2026/at260039.html</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260039.html</guid>
+<pubDate>Tue, 15 Dec 2026 04:43:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260039.html</description>
+</item>
 <item>
 <title>[CISA(米国)] G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities</title>
 <link>https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</link>
@@ -32,13 +39,6 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
 <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260039.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260039.html</guid>
-<pubDate>Fri, 11 Dec 2026 04:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260039.html</description>
 </item>
 <item>
 <title>[JVN(日本)] 東芝テック製複合機における安全ではない初期設定の問題</title>

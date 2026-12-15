@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月15日 自動生成）
+# Xの投稿下書き（2026年12月16日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,15 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 231 / 280 ]
+**本文** [ 223 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月14日
+【本日の公式セキュリティ情報】12月15日
 
 主な発表:
-・G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
+・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
 
-日本の機関（JVN）からは2件。
+日本の機関（JPCERT/CC）からは1件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,15 +36,15 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 241 / 280 ]
+**本文** [ 238 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月14日〜12月20日
 
 主な発表:
-・G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
+・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
 
-日本の機関（JVN）からは2件。
+日本の機関（JPCERT/CC・JVN）からは3件。
 詳細はリプライのリンクから。
 ```
 
@@ -59,6 +59,22 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### JPCERT/CC（2026年12月15日）
+
+本文 [ 133 / 280 ]
+
+```
+【JPCERT/CC】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/at/2026/at260039.html
+```
 
 ### CISA（2026年12月14日）
 
