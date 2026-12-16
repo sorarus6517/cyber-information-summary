@@ -12,15 +12,17 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 223 / 280 ]
+**本文** [ 268 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月15日
+【本日の公式セキュリティ情報】12月16日
 
 主な発表:
-・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
+・Hinemosにおける認証不備の脆弱性
+・Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性
+・Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）
 
-日本の機関（JPCERT/CC）からは1件。
+日本の機関（JPCERT/CC・JVN）からは33件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,15 +38,16 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 238 / 280 ]
+**本文** [ 258 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月14日〜12月20日
 
 主な発表:
 ・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
+・Siemens Polarion
 
-日本の機関（JPCERT/CC・JVN）からは3件。
+日本の機関（JPCERT/CC・JVN）からは36件。
 詳細はリプライのリンクから。
 ```
 
@@ -60,12 +63,12 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### JPCERT/CC（2026年12月15日）
+### JVN（2026年12月16日）
 
-本文 [ 133 / 280 ]
+本文 [ 52 / 280 ]
 
 ```
-【JPCERT/CC】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
+【JVN】Hinemosにおける認証不備の脆弱性
 #セキュリティ
 ```
 
@@ -73,47 +76,15 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 
 ```
 原文はこちら
-https://www.jpcert.or.jp/at/2026/at260039.html
+https://jvn.jp/jp/JVN11272932/
 ```
 
-### CISA（2026年12月14日）
-
-本文 [ 142 / 280 ]
-
-```
-【CISA】G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises
-```
-
-### JVN（2026年12月14日）
-
-本文 [ 92 / 280 ]
-
-```
-【JVN】サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN73724633/
-```
-
-### JVN（2026年12月14日）
+### JVN（2026年12月16日）
 
 本文 [ 70 / 280 ]
 
 ```
-【JVN】決済ナビEC-CUBE決済モジュールにおける複数の脆弱性
+【JVN】Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性
 #セキュリティ
 ```
 
@@ -121,7 +92,167 @@ https://jvn.jp/jp/JVN73724633/
 
 ```
 原文はこちら
-https://jvn.jp/jp/JVN40700717/
+https://jvn.jp/jp/JVN57289356/
+```
+
+### JVN（2026年12月16日）
+
+本文 [ 137 / 280 ]
+
+```
+【JVN】NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN11335265/
+```
+
+### JVN（2026年12月16日）
+
+本文 [ 80 / 280 ]
+
+```
+【JVN】Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU92029921/
+```
+
+### JVN（2026年12月16日）
+
+本文 [ 79 / 280 ]
+
+```
+【JVN】CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU92950774/
+```
+
+### JVN（2026年12月16日）
+
+本文 [ 88 / 280 ]
+
+```
+【JVN】SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU91150771/
+```
+
+### JVN（2026年12月16日）
+
+本文 [ 89 / 280 ]
+
+```
+【JVN】SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU91554235/
+```
+
+### JVN（2026年12月16日）
+
+本文 [ 97 / 280 ]
+
+```
+【JVN】MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU90965513/
+```
+
+### JVN（2026年12月16日）
+
+本文 [ 66 / 280 ]
+
+```
+【JVN】Siemens製品に対するアップデート（2026年12月）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU94213869/
+```
+
+### JPCERT/CC（2026年12月16日）
+
+本文 [ 61 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: Sambaに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261216.html#1
+```
+
+### JPCERT/CC（2026年12月16日）
+
+本文 [ 63 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: MongoDBに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261216.html#2
+```
+
+### JPCERT/CC（2026年12月16日）
+
+本文 [ 70 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: PaperCut NG/MFに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261216.html#3
 ```
 
 ---

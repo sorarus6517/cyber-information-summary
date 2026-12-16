@@ -4,355 +4,355 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 15 Dec 2026 15:27:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:40:24 +0000</lastBuildDate>
 <item>
-<title>[JPCERT/CC(日本)] 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260039.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260039.html</guid>
-<pubDate>Tue, 15 Dec 2026 04:43:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260039.html</description>
+<title>[JVN(日本)] Hinemosにおける認証不備の脆弱性</title>
+<link>https://jvn.jp/jp/JVN11272932/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN11272932/</guid>
+<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN11272932/</description>
 </item>
 <item>
-<title>[CISA(米国)] G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities</title>
-<link>https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</link>
-<guid isPermaLink="true">https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises</description>
+<title>[JVN(日本)] Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性</title>
+<link>https://jvn.jp/jp/JVN57289356/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN57289356/</guid>
+<pubDate>Wed, 16 Dec 2026 03:00:15 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN57289356/</description>
 </item>
 <item>
-<title>[JVN(日本)] サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性</title>
-<link>https://jvn.jp/jp/JVN73724633/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN73724633/</guid>
-<pubDate>Mon, 14 Dec 2026 03:00:15 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN73724633/</description>
+<title>[JVN(日本)] NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題</title>
+<link>https://jvn.jp/jp/JVN11335265/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN11335265/</guid>
+<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN11335265/</description>
 </item>
 <item>
-<title>[JVN(日本)] 決済ナビEC-CUBE決済モジュールにおける複数の脆弱性</title>
-<link>https://jvn.jp/jp/JVN40700717/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN40700717/</guid>
-<pubDate>Mon, 14 Dec 2026 03:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN40700717/</description>
+<title>[JVN(日本)] Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）</title>
+<link>https://jvn.jp/vu/JVNVU92029921/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU92029921/</guid>
+<pubDate>Wed, 16 Dec 2026 02:00:40 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU92029921/</description>
 </item>
 <item>
-<title>[CISA(米国)] CISA Adds One Known Exploited Vulnerability to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</guid>
-<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</description>
+<title>[JVN(日本)] CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）</title>
+<link>https://jvn.jp/vu/JVNVU92950774/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU92950774/</guid>
+<pubDate>Wed, 16 Dec 2026 02:00:30 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU92950774/</description>
 </item>
 <item>
-<title>[JVN(日本)] 東芝テック製複合機における安全ではない初期設定の問題</title>
-<link>https://jvn.jp/vu/JVNVU95465400/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU95465400/</guid>
-<pubDate>Fri, 11 Dec 2026 04:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU95465400/</description>
+<title>[JVN(日本)] SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU91150771/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU91150771/</guid>
+<pubDate>Wed, 16 Dec 2026 02:00:20 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU91150771/</description>
 </item>
 <item>
-<title>[JVN(日本)] GROWIにおける権限チェックの欠如の脆弱性</title>
-<link>https://jvn.jp/jp/JVN08613919/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN08613919/</guid>
-<pubDate>Fri, 11 Dec 2026 03:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN08613919/</description>
+<title>[JVN(日本)] SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU91554235/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU91554235/</guid>
+<pubDate>Wed, 16 Dec 2026 02:00:10 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU91554235/</description>
+</item>
+<item>
+<title>[JVN(日本)] MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU90965513/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU90965513/</guid>
+<pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU90965513/</description>
 </item>
 <item>
 <title>[JVN(日本)] Siemens製品に対するアップデート（2026年12月）</title>
 <link>https://jvn.jp/vu/JVNVU94213869/</link>
 <guid isPermaLink="true">https://jvn.jp/vu/JVNVU94213869/</guid>
-<pubDate>Fri, 11 Dec 2026 00:15:00 +0000</pubDate>
+<pubDate>Wed, 16 Dec 2026 00:45:00 +0000</pubDate>
 <description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94213869/</description>
 </item>
 <item>
-<title>[JVN(日本)] CISA ICS Advisory / ICS Medical Advisory（2026年12月10日）</title>
-<link>https://jvn.jp/vu/JVNVU95366678/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU95366678/</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU95366678/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: Sambaに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#1</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#1</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#1</description>
 </item>
 <item>
-<title>[CISA(米国)] CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog</description>
+<title>[JPCERT/CC(日本)] Weekly Report: MongoDBに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#2</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#2</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#2</description>
 </item>
 <item>
-<title>[CISA(米国)] Systerel S2OPC</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06</description>
+<title>[JPCERT/CC(日本)] Weekly Report: PaperCut NG/MFに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#3</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#3</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#3</description>
 </item>
 <item>
-<title>[CISA(米国)] Sunhillo Sureline</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05</description>
+<title>[JPCERT/CC(日本)] Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#4</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#4</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#4</description>
 </item>
 <item>
-<title>[CISA(米国)] Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01</description>
+<title>[JPCERT/CC(日本)] Weekly Report: Apache HTTP Serverに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#5</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#5</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#5</description>
 </item>
 <item>
-<title>[CISA(米国)] Dynon SkyView HDX EFIS</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03</description>
+<title>[JPCERT/CC(日本)] Weekly Report: Unboundに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#6</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#6</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#6</description>
 </item>
 <item>
-<title>[CISA(米国)] Sungrow Logger1000A</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のFortinet製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#7</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#7</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#7</description>
 </item>
 <item>
-<title>[CISA(米国)] CyberPower Systems PowerPanel Business Edition (PPBE)</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02</description>
+<title>[JPCERT/CC(日本)] Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#8</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#8</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#8</description>
 </item>
 <item>
-<title>[CISA(米国)] Mindray TE5, TE7, TE7 Max Ultrasound Machines</title>
-<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のAtlassian製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#9</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#9</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#9</description>
 </item>
 <item>
-<title>[CISA(米国)] Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching</description>
+<title>[JPCERT/CC(日本)] Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#10</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#10</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#10</description>
 </item>
 <item>
-<title>[CISA(米国)] Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のMozilla製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#11</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#11</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#11</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] 注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (更新)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260036.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260036.html</guid>
-<pubDate>Thu, 10 Dec 2026 06:50:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260036.html</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のWatchGuard製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#12</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#12</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#12</description>
 </item>
 <item>
-<title>[JVN(日本)] キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU90818181/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU90818181/</guid>
-<pubDate>Thu, 10 Dec 2026 04:00:15 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU90818181/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: Google Chromeに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#13</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#13</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#13</description>
 </item>
 <item>
-<title>[JVN(日本)] キーエンス製VT STUDIOにおける複数の脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU96566295/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU96566295/</guid>
-<pubDate>Thu, 10 Dec 2026 04:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU96566295/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のIvanti製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#14</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#14</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#14</description>
 </item>
 <item>
-<title>[JVN(日本)] キーエンス製複数製品におけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU98062224/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU98062224/</guid>
-<pubDate>Thu, 10 Dec 2026 03:30:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU98062224/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のSAP製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#15</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#15</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#15</description>
 </item>
 <item>
-<title>[JVN(日本)] Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性</title>
-<link>https://jvn.jp/jp/JVN20337390/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN20337390/</guid>
-<pubDate>Thu, 10 Dec 2026 03:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN20337390/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#16</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#16</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#16</description>
 </item>
 <item>
-<title>[JVN(日本)] 複数のLenovo製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題</title>
-<link>https://jvn.jp/jp/JVN33436631/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN33436631/</guid>
-<pubDate>Thu, 10 Dec 2026 02:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN33436631/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#17</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#17</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#17</description>
 </item>
 <item>
-<title>[JVN(日本)] Apache HTTP Server 2.4における複数の脆弱性（2026年12月09日）</title>
-<link>https://jvn.jp/vu/JVNVU94419353/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94419353/</guid>
-<pubDate>Thu, 10 Dec 2026 01:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94419353/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#18</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#18</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#18</description>
 </item>
 <item>
-<title>[NCSC(英国)] Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET</title>
-<link>https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</link>
-<guid isPermaLink="true">https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet</description>
+<title>[JPCERT/CC(日本)] Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#19</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#19</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#19</description>
 </item>
 <item>
-<title>[CISA(米国)] CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</description>
+<title>[JPCERT/CC(日本)] Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#20</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#20</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#20</description>
 </item>
 <item>
-<title>[JVN(日本)] PowerCMSにおけるOSコマンドインジェクションの脆弱性</title>
-<link>https://jvn.jp/jp/JVN47533099/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN47533099/</guid>
-<pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN47533099/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#21</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#21</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#21</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] 注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起 (公開)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260038.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260038.html</guid>
-<pubDate>Wed, 09 Dec 2026 03:11:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260038.html</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のアドビ製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#22</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#22</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#22</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] 注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起 (公開)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260037.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260037.html</guid>
-<pubDate>Wed, 09 Dec 2026 03:11:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260037.html</description>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のマイクロソフト製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#23</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#23</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#23</description>
 </item>
 <item>
-<title>[JVN(日本)] Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性</title>
-<link>https://jvn.jp/jp/JVN72414978/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN72414978/</guid>
-<pubDate>Wed, 09 Dec 2026 03:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN72414978/</description>
+<title>[JPCERT/CC(日本)] Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#24</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#24</guid>
+<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#24</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#1</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#1</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#1</description>
+<title>[CISA(米国)] Siemens Polarion</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: Microsoft Edgeに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#2</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#2</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#2</description>
+<title>[CISA(米国)] Siemens COMOS</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: Acronis Backup plugin for cPanel &amp; WHMおよびAcronis Backup extension for Pleskに不適切な認可の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#3</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#3</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#3</description>
+<title>[CISA(米国)] Siemens WIBU CodeMeter Runtime</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: SHIRASAGIにサーバーサイドリクエストフォージェリの脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#4</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#4</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#4</description>
+<title>[CISA(米国)] Schneider Electric PowerLogic Engineering Suite</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: OpenSSLに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#5</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#5</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#5</description>
+<title>[CISA(米国)] Siemens SENTRON 7KT PAC1261 Data Manager</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: Android 17 QPR2に複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#6</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#6</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#6</description>
+<title>[CISA(米国)] CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のHPE製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#7</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#7</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#7</description>
+<title>[CISA(米国)] Siemens SIMATIC S7 PLCs Web Server</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: Apache Struts 2に複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#8</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#8</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#8</description>
+<title>[CISA(米国)] Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#9</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#9</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#9</description>
+<title>[CISA(米国)] Schneider Electric Google Brotli Decoder</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: cjdnsを悪用したバックドア「CJDoor」</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#10</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#10</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#10</description>
+<title>[CISA(米国)] Siemens SCALANCE LPE9403 and LPE9423</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</description>
 </item>
 <item>
-<title>[JPCERT/CC(日本)] Weekly Report: Movable TypeにOSコマンドインジェクションの脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261209.html#11</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261209.html#11</guid>
-<pubDate>Wed, 09 Dec 2026 00:30:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261209.html#11</description>
+<title>[CISA(米国)] Siemens debsbom</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</description>
 </item>
 <item>
-<title>[JVN(日本)] orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU94173034/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94173034/</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:15 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94173034/</description>
+<title>[CISA(米国)] Siemens Tecnomatix Plant Simulation</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</description>
 </item>
 <item>
-<title>[JVN(日本)] CISA ICS Advisory / ICS Medical Advisory（2026年12月08日）</title>
-<link>https://jvn.jp/vu/JVNVU94133454/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94133454/</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94133454/</description>
+<title>[CISA(米国)] Siemens Building X Access for Android/iOS</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</description>
 </item>
 <item>
-<title>[IPA(日本)] Adobe Acrobat および Reader の脆弱性対策について(2026年12月)</title>
-<link>https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html</link>
-<guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html</guid>
-<pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
-<description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html</description>
+<title>[CISA(米国)] Advance Care IP Nurse Call System</title>
+<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</description>
 </item>
 <item>
-<title>[IPA(日本)] Microsoft 製品の脆弱性対策について(2026年12月)</title>
-<link>https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html</link>
-<guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html</guid>
-<pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
-<description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html</description>
+<title>[CISA(米国)] Siemens SIMATIC S7 PLCs Web Server</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</description>
 </item>
 <item>
-<title>[CISA(米国)] Siemens Mendix OIDC Provider</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08</description>
+<title>[CISA(米国)] Siemens Private Mendix Platform</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</description>
 </item>
 <item>
-<title>[CISA(米国)] CISA Malcolm</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02</description>
-</item>
-<item>
-<title>[CISA(米国)] Hitachi Energy RTU500 series CMU</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</guid>
-<pubDate>Tue, 08 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03</description>
+<title>[CISA(米国)] Siemens SIMATIC S7-1500</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</description>
 </item>
 </channel></rss>
