@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月16日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月17日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -85,8 +85,10 @@
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11
 ・CISA Adds Two Known Exploited Vulnerabilities to Catalog（2026年12月15日）
   https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
-・Siemens SIMATIC S7 PLCs Web Server（2026年12月15日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13
+
+■ NCSC(英国)
+・Supporting the UK through the migration to post-quantum cryptography（2026年12月16日）
+  https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography
 
 すべての項目: https://cyber-information-summary.pages.dev/
 週ごとのまとめ: https://cyber-information-summary.pages.dev/archive.html

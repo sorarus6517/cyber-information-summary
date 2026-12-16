@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-16T08:39:54.498926+00:00",
- "count": 619,
+ "generated_at": "2026-12-16T19:29:31.972364+00:00",
+ "count": 620,
  "items": [
+  {
+   "title": "Supporting the UK through the migration to post-quantum cryptography",
+   "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
+   "published": "2026-12-16T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-16T19:29:31.972364+00:00",
+   "source_id": "ncsc",
+   "source_name": "NCSC(英国)",
+   "country": "GB",
+   "theme": "cyber",
+   "lang": "en"
+  },
   {
    "title": "Hinemosにおける認証不備の脆弱性",
    "url": "https://jvn.jp/jp/JVN11272932/",

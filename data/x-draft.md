@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月16日 自動生成）
+# Xの投稿下書き（2026年12月17日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,15 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 268 / 280 ]
+**本文** [ 262 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月16日
 
 主な発表:
+・Supporting the UK through the migration to post-quantum cryptography
 ・Hinemosにおける認証不備の脆弱性
-・Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性
-・Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）
+・Weekly Report: Sambaに複数の脆弱性
 
 日本の機関（JPCERT/CC・JVN）からは33件。
 詳細はリプライのリンクから。
@@ -62,6 +62,22 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### NCSC（2026年12月16日）
+
+本文 [ 90 / 280 ]
+
+```
+【NCSC】Supporting the UK through the migration to post-quantum cryptography
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography
+```
 
 ### JVN（2026年12月16日）
 
@@ -237,22 +253,6 @@ https://www.jpcert.or.jp/wr/2026/wr261216.html#1
 ```
 原文はこちら
 https://www.jpcert.or.jp/wr/2026/wr261216.html#2
-```
-
-### JPCERT/CC（2026年12月16日）
-
-本文 [ 70 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: PaperCut NG/MFに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261216.html#3
 ```
 
 ---

@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Wed, 16 Dec 2026 08:40:24 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:29:55 +0000</lastBuildDate>
+<item>
+<title>[NCSC(英国)] Supporting the UK through the migration to post-quantum cryptography</title>
+<link>https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</link>
+<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</description>
+</item>
 <item>
 <title>[JVN(日本)] Hinemosにおける認証不備の脆弱性</title>
 <link>https://jvn.jp/jp/JVN11272932/</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</guid>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens SIMATIC S7-1500</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15</description>
 </item>
 </channel></rss>
