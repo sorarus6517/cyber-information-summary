@@ -4,13 +4,34 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Wed, 16 Dec 2026 19:29:55 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 01:49:29 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU97767394/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU97767394/</guid>
+<pubDate>Thu, 17 Dec 2026 00:30:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU97767394/</description>
+</item>
+<item>
+<title>[JVN(日本)] Siemens製品に対するアップデート（2026年12月）</title>
+<link>https://jvn.jp/vu/JVNVU94213869/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94213869/</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94213869/</description>
+</item>
 <item>
 <title>[NCSC(英国)] Supporting the UK through the migration to post-quantum cryptography</title>
 <link>https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</link>
 <guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</guid>
 <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
 <description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</description>
+</item>
+<item>
+<title>[CISA(米国)] CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</guid>
+<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</description>
 </item>
 <item>
 <title>[JVN(日本)] Hinemosにおける認証不備の脆弱性</title>
@@ -67,13 +88,6 @@
 <guid isPermaLink="true">https://jvn.jp/vu/JVNVU90965513/</guid>
 <pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
 <description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU90965513/</description>
-</item>
-<item>
-<title>[JVN(日本)] Siemens製品に対するアップデート（2026年12月）</title>
-<link>https://jvn.jp/vu/JVNVU94213869/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94213869/</guid>
-<pubDate>Wed, 16 Dec 2026 00:45:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94213869/</description>
 </item>
 <item>
 <title>[JPCERT/CC(日本)] Weekly Report: Sambaに複数の脆弱性</title>
@@ -340,19 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</guid>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens SIMATIC S7 PLCs Web Server</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens Private Mendix Platform</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09</description>
 </item>
 </channel></rss>

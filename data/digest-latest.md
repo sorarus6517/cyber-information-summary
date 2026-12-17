@@ -53,6 +53,10 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#24
 
 ■ JVN(日本)
+・CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性（2026年12月17日）
+  https://jvn.jp/vu/JVNVU97767394/
+・Siemens製品に対するアップデート（2026年12月）（2026年12月17日）
+  https://jvn.jp/vu/JVNVU94213869/
 ・Hinemosにおける認証不備の脆弱性（2026年12月16日）
   https://jvn.jp/jp/JVN11272932/
 ・Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性（2026年12月16日）
@@ -69,10 +73,10 @@
   https://jvn.jp/vu/JVNVU91554235/
 ・MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性（2026年12月16日）
   https://jvn.jp/vu/JVNVU90965513/
-・Siemens製品に対するアップデート（2026年12月）（2026年12月16日）
-  https://jvn.jp/vu/JVNVU94213869/
 
 ■ CISA(米国)
+・CISA Adds 22 Known Exploited Vulnerabilities to Catalog（2026年12月16日）
+  https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
 ・Siemens Polarion（2026年12月15日）
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08
 ・Siemens COMOS（2026年12月15日）
@@ -81,10 +85,6 @@
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17
 ・Schneider Electric PowerLogic Engineering Suite（2026年12月15日）
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05
-・Siemens SENTRON 7KT PAC1261 Data Manager（2026年12月15日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11
-・CISA Adds Two Known Exploited Vulnerabilities to Catalog（2026年12月15日）
-  https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog
 
 ■ NCSC(英国)
 ・Supporting the UK through the migration to post-quantum cryptography（2026年12月16日）

@@ -1,7 +1,31 @@
 {
- "generated_at": "2026-12-16T19:29:31.972364+00:00",
- "count": 620,
+ "generated_at": "2026-12-17T01:48:28.573675+00:00",
+ "count": 622,
  "items": [
+  {
+   "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU97767394/",
+   "published": "2026-12-17T00:30:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-17T01:48:28.573675+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "Siemens製品に対するアップデート（2026年12月）",
+   "url": "https://jvn.jp/vu/JVNVU94213869/",
+   "published": "2026-12-17T00:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-02T02:52:32.997015+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "Supporting the UK through the migration to post-quantum cryptography",
    "url": "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
@@ -11,6 +35,18 @@
    "source_id": "ncsc",
    "source_name": "NCSC(英国)",
    "country": "GB",
+   "theme": "cyber",
+   "lang": "en"
+  },
+  {
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-16T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-17T01:48:28.573675+00:00",
+   "source_id": "cisa",
+   "source_name": "CISA(米国)",
+   "country": "US",
    "theme": "cyber",
    "lang": "en"
   },
@@ -104,18 +140,6 @@
    "published": "2026-12-16T02:00:00+00:00",
    "date_estimated": false,
    "first_seen": "2026-12-16T08:39:54.498926+00:00",
-   "source_id": "jvn",
-   "source_name": "JVN(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
-  },
-  {
-   "title": "Siemens製品に対するアップデート（2026年12月）",
-   "url": "https://jvn.jp/vu/JVNVU94213869/",
-   "published": "2026-12-16T00:45:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-12-02T02:52:32.997015+00:00",
    "source_id": "jvn",
    "source_name": "JVN(日本)",
    "country": "JP",

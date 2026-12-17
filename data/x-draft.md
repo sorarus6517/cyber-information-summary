@@ -12,17 +12,16 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 262 / 280 ]
+**本文** [ 248 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月16日
+【本日の公式セキュリティ情報】12月17日
 
 主な発表:
-・Supporting the UK through the migration to post-quantum cryptography
-・Hinemosにおける認証不備の脆弱性
-・Weekly Report: Sambaに複数の脆弱性
+・CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性
+・Siemens製品に対するアップデート（2026年12月）
 
-日本の機関（JPCERT/CC・JVN）からは33件。
+日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -47,7 +46,7 @@ https://cyber-information-summary.pages.dev/
 ・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
 ・Siemens Polarion
 
-日本の機関（JPCERT/CC・JVN）からは36件。
+日本の機関（JPCERT/CC・JVN）からは37件。
 詳細はリプライのリンクから。
 ```
 
@@ -63,6 +62,38 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
+### JVN（2026年12月17日）
+
+本文 [ 110 / 280 ]
+
+```
+【JVN】CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU97767394/
+```
+
+### JVN（2026年12月17日）
+
+本文 [ 66 / 280 ]
+
+```
+【JVN】Siemens製品に対するアップデート（2026年12月）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU94213869/
+```
+
 ### NCSC（2026年12月16日）
 
 本文 [ 90 / 280 ]
@@ -77,6 +108,22 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 ```
 原文はこちら
 https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography
+```
+
+### CISA（2026年12月16日）
+
+本文 [ 77 / 280 ]
+
+```
+【CISA】CISA Adds 22 Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
 ```
 
 ### JVN（2026年12月16日）
@@ -205,54 +252,6 @@ https://jvn.jp/vu/JVNVU91554235/
 ```
 原文はこちら
 https://jvn.jp/vu/JVNVU90965513/
-```
-
-### JVN（2026年12月16日）
-
-本文 [ 66 / 280 ]
-
-```
-【JVN】Siemens製品に対するアップデート（2026年12月）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU94213869/
-```
-
-### JPCERT/CC（2026年12月16日）
-
-本文 [ 61 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Sambaに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261216.html#1
-```
-
-### JPCERT/CC（2026年12月16日）
-
-本文 [ 63 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: MongoDBに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261216.html#2
 ```
 
 ---
