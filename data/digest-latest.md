@@ -27,8 +27,6 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#10
 ・Weekly Report: 複数のMozilla製品に脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#11
-・Weekly Report: 複数のWatchGuard製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#12
 
 ■ JVN(日本)
 ・三菱電機製GX Works3における認証回避の脆弱性（2026年12月17日）
@@ -85,6 +83,8 @@
   https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02
 ・LPD-MAX LPD-503（2026年12月17日）
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04
+・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年12月17日）
+  https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
 ・CISA Adds 22 Known Exploited Vulnerabilities to Catalog（2026年12月16日）
   https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
 

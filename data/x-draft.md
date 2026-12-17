@@ -239,12 +239,12 @@ https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02
 https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04
 ```
 
-### JPCERT/CC（2026年12月17日）
+### CISA（2026年12月17日）
 
-本文 [ 174 / 280 ]
+本文 [ 80 / 280 ]
 
 ```
-【JPCERT/CC】注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)
+【CISA】CISA Adds Three Known Exploited Vulnerabilities to Catalog
 #セキュリティ
 ```
 
@@ -252,7 +252,7 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04
 
 ```
 原文はこちら
-https://www.jpcert.or.jp/at/2026/at260040.html
+https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
 ```
 
 ---

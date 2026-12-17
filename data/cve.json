@@ -2744,7 +2744,7 @@
     "CWE-20"
    ],
    "desc_en": "VeloCloud Orchestrator (VCO) on-prem has a security issue where this issue may allow a remote attacker to access privileged internal functionality and impact the VCO host. Successful exploitation may compromise the confidentiality, integrity, and availability of the orchestrator and data managed by the orchestrator.\n\nHosted, including Dedicated, versions of VCO were impacted and have already been patched.",
-   "fetched_at": "2026-11-17T16:10:22.169257+00:00",
+   "fetched_at": "2026-12-17T22:12:25.527806+00:00",
    "found": true,
    "id": "CVE-2026-93952",
    "last_modified": "2026-09-23T14:32:12.417",
@@ -2986,5 +2986,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-17T17:56:43.006995+00:00"
+ "generated_at": "2026-12-17T22:12:25.400608+00:00"
 }
