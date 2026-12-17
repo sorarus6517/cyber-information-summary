@@ -3,6 +3,8 @@
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
+・注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)（2026年12月17日）
+  https://www.jpcert.or.jp/at/2026/at260040.html
 ・Weekly Report: Sambaに複数の脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#1
 ・Weekly Report: MongoDBに複数の脆弱性（2026年12月16日）
@@ -49,10 +51,14 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#22
 ・Weekly Report: 複数のマイクロソフト製品に脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#23
-・Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#24
 
 ■ JVN(日本)
+・三菱電機製GX Works3における認証回避の脆弱性（2026年12月17日）
+  https://jvn.jp/vu/JVNVU91053774/
+・ヤマハ製無線LANアクセスポイントにおける複数の脆弱性（2026年12月17日）
+  https://jvn.jp/jp/JVN33903110/
+・GroupSessionにおける複数の脆弱性（2026年12月17日）
+  https://jvn.jp/jp/JVN10589590/
 ・CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性（2026年12月17日）
   https://jvn.jp/vu/JVNVU97767394/
 ・Siemens製品に対するアップデート（2026年12月）（2026年12月17日）
@@ -74,17 +80,13 @@
 ・MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性（2026年12月16日）
   https://jvn.jp/vu/JVNVU90965513/
 
+■ IPA(日本)
+・【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について（2026年12月17日）
+  https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
+
 ■ CISA(米国)
 ・CISA Adds 22 Known Exploited Vulnerabilities to Catalog（2026年12月16日）
   https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
-・Siemens Polarion（2026年12月15日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08
-・Siemens COMOS（2026年12月15日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07
-・Siemens WIBU CodeMeter Runtime（2026年12月15日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17
-・Schneider Electric PowerLogic Engineering Suite（2026年12月15日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05
 
 ■ NCSC(英国)
 ・Supporting the UK through the migration to post-quantum cryptography（2026年12月16日）

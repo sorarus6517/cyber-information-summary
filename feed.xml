@@ -4,7 +4,35 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Thu, 17 Dec 2026 01:49:29 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:00:05 +0000</lastBuildDate>
+<item>
+<title>[JPCERT/CC(日本)] 注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)</title>
+<link>https://www.jpcert.or.jp/at/2026/at260040.html</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260040.html</guid>
+<pubDate>Thu, 17 Dec 2026 06:50:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260040.html</description>
+</item>
+<item>
+<title>[JVN(日本)] 三菱電機製GX Works3における認証回避の脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU91053774/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU91053774/</guid>
+<pubDate>Thu, 17 Dec 2026 03:30:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU91053774/</description>
+</item>
+<item>
+<title>[JVN(日本)] ヤマハ製無線LANアクセスポイントにおける複数の脆弱性</title>
+<link>https://jvn.jp/jp/JVN33903110/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN33903110/</guid>
+<pubDate>Thu, 17 Dec 2026 03:00:15 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN33903110/</description>
+</item>
+<item>
+<title>[JVN(日本)] GroupSessionにおける複数の脆弱性</title>
+<link>https://jvn.jp/jp/JVN10589590/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN10589590/</guid>
+<pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN10589590/</description>
+</item>
 <item>
 <title>[JVN(日本)] CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性</title>
 <link>https://jvn.jp/vu/JVNVU97767394/</link>
@@ -18,6 +46,13 @@
 <guid isPermaLink="true">https://jvn.jp/vu/JVNVU94213869/</guid>
 <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
 <description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94213869/</description>
+</item>
+<item>
+<title>[IPA(日本)] 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について</title>
+<link>https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html</link>
+<guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html</guid>
+<pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
+<description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html</description>
 </item>
 <item>
 <title>[NCSC(英国)] Supporting the UK through the migration to post-quantum cryptography</title>
@@ -319,40 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</guid>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens SCALANCE LPE9403 and LPE9423</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens debsbom</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens Tecnomatix Plant Simulation</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens Building X Access for Android/iOS</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06</description>
-</item>
-<item>
-<title>[CISA(米国)] Advance Care IP Nurse Call System</title>
-<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01</description>
 </item>
 </channel></rss>

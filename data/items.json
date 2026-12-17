@@ -1,7 +1,55 @@
 {
- "generated_at": "2026-12-17T01:48:28.573675+00:00",
- "count": 622,
+ "generated_at": "2026-12-17T09:59:27.587848+00:00",
+ "count": 627,
  "items": [
+  {
+   "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
+   "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+   "published": "2026-12-17T06:50:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-17T09:59:27.587848+00:00",
+   "source_id": "jpcert",
+   "source_name": "JPCERT/CC(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "三菱電機製GX Works3における認証回避の脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU91053774/",
+   "published": "2026-12-17T03:30:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-17T09:59:27.587848+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "ヤマハ製無線LANアクセスポイントにおける複数の脆弱性",
+   "url": "https://jvn.jp/jp/JVN33903110/",
+   "published": "2026-12-17T03:00:15+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-17T09:59:27.587848+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "GroupSessionにおける複数の脆弱性",
+   "url": "https://jvn.jp/jp/JVN10589590/",
+   "published": "2026-12-17T03:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-17T09:59:27.587848+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性",
    "url": "https://jvn.jp/vu/JVNVU97767394/",
@@ -22,6 +70,18 @@
    "first_seen": "2026-12-02T02:52:32.997015+00:00",
    "source_id": "jvn",
    "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+   "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+   "published": "2026-12-16T15:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-17T09:59:27.587848+00:00",
+   "source_id": "ipa",
+   "source_name": "IPA(日本)",
    "country": "JP",
    "theme": "cyber",
    "lang": "ja"

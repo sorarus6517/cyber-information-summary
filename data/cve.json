@@ -744,7 +744,7 @@
     "CWE-22"
    ],
    "desc_en": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMail 7.2.0 through 7.2.9, FortiMail 7.0 all versions may allow an unauthenticated attacker to write arbitrary files on the underlying system via crafted HTTP or HTTPS requests.",
-   "fetched_at": "2026-11-17T03:57:42.038618+00:00",
+   "fetched_at": "2026-12-17T09:59:43.445813+00:00",
    "found": true,
    "id": "CVE-2026-104286",
    "last_modified": "2026-10-28T20:09:29.257",
@@ -1369,6 +1369,34 @@
   "CVE-2026-125615": {
    "fetched_at": "2026-12-01T04:45:56.544507+00:00",
    "found": false
+  },
+  "CVE-2026-131524": {
+   "cvss": {
+    "score": 10.0,
+    "severity": "CRITICAL",
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "version": "3.1"
+   },
+   "cwe": [
+    "CWE-122"
+   ],
+   "desc_en": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.\r\n\r\nThis vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root, possibly resulting in the complete compromise of the affected device.",
+   "fetched_at": "2026-12-17T09:59:29.337610+00:00",
+   "found": true,
+   "id": "CVE-2026-131524",
+   "last_modified": "2026-12-16T21:21:24.260",
+   "products": [
+    [
+     "cisco",
+     "secure_firewall_threat_defense"
+    ],
+    [
+     "cisco",
+     "adaptive_security_appliance_software"
+    ]
+   ],
+   "published": "2026-12-16T17:17:53.093",
+   "status": "Undergoing Analysis"
   },
   "CVE-2026-142748": {
    "cvss": {
@@ -2088,7 +2116,7 @@
     "CWE-841"
    ],
    "desc_en": "RouterOS SSH enters the connection protocol after a client-requested rekey even though user authentication was never attempted, allowing an unauthenticated client to open a session channel and send an exec request. On affected builds the server dispatches the command, enabling unauthenticated creation, overwrite, and reconstruction of files in the RouterOS managed file namespace, including support files containing configuration and diagnostic data.This issue was fixed in versions: 6.49.21 (Long-term), 7.23.4 (Long-term) and 7.24.2 (Stable)",
-   "fetched_at": "2026-11-17T03:58:03.545982+00:00",
+   "fetched_at": "2026-12-17T10:00:05.480931+00:00",
    "found": true,
    "id": "CVE-2026-67279",
    "last_modified": "2026-09-26T04:17:47.273",
@@ -2348,7 +2376,7 @@
     "CWE-177"
    ],
    "desc_en": "A vulnerability in the API session-based authentication management of Cisco Catalyst SD-WAN Manager could allow an unauthenticated, remote attacker to access an affected system with privileges of the admin user.\r\n\r\nThis vulnerability is due to improper handling of URI encoding in an HTTP request, which allows the request to bypass an authentication rule that is intended to restrict access to a specific API endpoint. An attacker could exploit this vulnerability by sending a crafted HTTP request to the API of the affected system. A successful exploit could allow the attacker to bypass authentication and gain access to the API as the admin user.",
-   "fetched_at": "2026-11-17T03:57:49.225231+00:00",
+   "fetched_at": "2026-12-17T09:59:50.522418+00:00",
    "found": true,
    "id": "CVE-2026-76504",
    "last_modified": "2026-10-03T00:16:39.140",
@@ -2520,7 +2548,7 @@
     "CWE-787"
    ],
    "desc_en": "An out-of-bounds write issue was addressed with improved bounds checking. This issue is fixed in iOS 18.7.11 and iPadOS 18.7.11, iOS 26.7.1 and iPadOS 26.7.1, macOS Sequoia 15.8.1, macOS Tahoe 26.7.1. Processing a maliciously crafted file may lead to arbitrary code execution. Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.",
-   "fetched_at": "2026-11-17T03:57:56.433985+00:00",
+   "fetched_at": "2026-12-17T09:59:57.591533+00:00",
    "found": true,
    "id": "CVE-2026-86950",
    "last_modified": "2026-10-27T12:29:30.297",
@@ -2632,7 +2660,7 @@
     "CWE-119"
    ],
    "desc_en": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway.\n\nThis issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.1-64.23 leading to Remote Code Execution or Denial of Service",
-   "fetched_at": "2026-11-16T19:41:05.130634+00:00",
+   "fetched_at": "2026-12-17T09:59:36.394687+00:00",
    "found": true,
    "id": "CVE-2026-88772",
    "last_modified": "2026-09-28T12:26:47.670",
@@ -2958,5 +2986,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-17T01:48:30.554474+00:00"
+ "generated_at": "2026-12-17T09:59:29.224477+00:00"
 }
