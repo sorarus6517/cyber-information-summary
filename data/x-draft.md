@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月17日 自動生成）
+# Xの投稿下書き（2026年12月18日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,15 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 259 / 280 ]
+**本文** [ 213 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月17日
 
 主な発表:
-・三菱電機製GX Works3における認証回避の脆弱性
-・ヤマハ製無線LANアクセスポイントにおける複数の脆弱性
-・GroupSessionにおける複数の脆弱性
+・Inductive Automation Ignition
+・Lantronix Inc. EDS5000
+・DPS Telecom NetGuardian832-G5
 
 日本の機関（JPCERT/CC・JVN・IPA）からは7件。
 詳細はリプライのリンクから。
@@ -38,14 +38,14 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 263 / 280 ]
+**本文** [ 258 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月14日〜12月20日
 
 主な発表:
 ・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
-・Siemens Polarion
+・OFFIS DCMTK
 
 日本の機関（JPCERT/CC・JVN・IPA）からは42件。
 詳細はリプライのリンクから。
@@ -63,6 +63,182 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
+### CISA（2026年12月17日）
+
+本文 [ 51 / 280 ]
+
+```
+【CISA】Inductive Automation Ignition
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 44 / 280 ]
+
+```
+【CISA】Lantronix Inc. EDS5000
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 51 / 280 ]
+
+```
+【CISA】DPS Telecom NetGuardian832-G5
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 45 / 280 ]
+
+```
+【CISA】Crebri Technologies ERP
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 47 / 280 ]
+
+```
+【CISA】Tenda Technology Co. HG15
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 58 / 280 ]
+
+```
+【CISA】Tozed Kangwei ZLT X300 5G CPE Router
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 49 / 280 ]
+
+```
+【CISA】Tycon Systems TPDIN-SC48-20
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 33 / 280 ]
+
+```
+【CISA】OFFIS DCMTK
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 42 / 280 ]
+
+```
+【CISA】Netis Systems MW5360
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 54 / 280 ]
+
+```
+【CISA】Oxford Instruments Imaris Viewer
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02
+```
+
+### CISA（2026年12月17日）
+
+本文 [ 37 / 280 ]
+
+```
+【CISA】LPD-MAX LPD-503
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04
+```
+
 ### JPCERT/CC（2026年12月17日）
 
 本文 [ 174 / 280 ]
@@ -77,182 +253,6 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 ```
 原文はこちら
 https://www.jpcert.or.jp/at/2026/at260040.html
-```
-
-### JVN（2026年12月17日）
-
-本文 [ 64 / 280 ]
-
-```
-【JVN】三菱電機製GX Works3における認証回避の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU91053774/
-```
-
-### JVN（2026年12月17日）
-
-本文 [ 72 / 280 ]
-
-```
-【JVN】ヤマハ製無線LANアクセスポイントにおける複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN33903110/
-```
-
-### JVN（2026年12月17日）
-
-本文 [ 53 / 280 ]
-
-```
-【JVN】GroupSessionにおける複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN10589590/
-```
-
-### JVN（2026年12月17日）
-
-本文 [ 110 / 280 ]
-
-```
-【JVN】CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU97767394/
-```
-
-### JVN（2026年12月17日）
-
-本文 [ 66 / 280 ]
-
-```
-【JVN】Siemens製品に対するアップデート（2026年12月）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU94213869/
-```
-
-### IPA（2026年12月17日）
-
-本文 [ 112 / 280 ]
-
-```
-【IPA】【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
-```
-
-### NCSC（2026年12月16日）
-
-本文 [ 90 / 280 ]
-
-```
-【NCSC】Supporting the UK through the migration to post-quantum cryptography
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography
-```
-
-### CISA（2026年12月16日）
-
-本文 [ 77 / 280 ]
-
-```
-【CISA】CISA Adds 22 Known Exploited Vulnerabilities to Catalog
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
-```
-
-### JVN（2026年12月16日）
-
-本文 [ 52 / 280 ]
-
-```
-【JVN】Hinemosにおける認証不備の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN11272932/
-```
-
-### JVN（2026年12月16日）
-
-本文 [ 70 / 280 ]
-
-```
-【JVN】Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN57289356/
-```
-
-### JVN（2026年12月16日）
-
-本文 [ 137 / 280 ]
-
-```
-【JVN】NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN11335265/
 ```
 
 ---

@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月17日時点 / 40件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月18日時点 / 40件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -29,28 +29,6 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#11
 ・Weekly Report: 複数のWatchGuard製品に脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#12
-・Weekly Report: Google Chromeに複数の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#13
-・Weekly Report: 複数のIvanti製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#14
-・Weekly Report: 複数のSAP製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#15
-・Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#16
-・Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#17
-・Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#18
-・Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#19
-・Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#20
-・Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#21
-・Weekly Report: 複数のアドビ製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#22
-・Weekly Report: 複数のマイクロソフト製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#23
 
 ■ JVN(日本)
 ・三菱電機製GX Works3における認証回避の脆弱性（2026年12月17日）
@@ -85,6 +63,28 @@
   https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
 
 ■ CISA(米国)
+・Inductive Automation Ignition（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03
+・Lantronix Inc. EDS5000（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05
+・DPS Telecom NetGuardian832-G5（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02
+・Crebri Technologies ERP（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01
+・Tenda Technology Co. HG15（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07
+・Tozed Kangwei ZLT X300 5G CPE Router（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08
+・Tycon Systems TPDIN-SC48-20（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09
+・OFFIS DCMTK（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01
+・Netis Systems MW5360（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06
+・Oxford Instruments Imaris Viewer（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02
+・LPD-MAX LPD-503（2026年12月17日）
+  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04
 ・CISA Adds 22 Known Exploited Vulnerabilities to Catalog（2026年12月16日）
   https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
 

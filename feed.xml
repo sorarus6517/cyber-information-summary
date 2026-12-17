@@ -4,7 +4,84 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Thu, 17 Dec 2026 10:00:05 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 17:57:23 +0000</lastBuildDate>
+<item>
+<title>[CISA(米国)] Inductive Automation Ignition</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</description>
+</item>
+<item>
+<title>[CISA(米国)] Lantronix Inc. EDS5000</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05</description>
+</item>
+<item>
+<title>[CISA(米国)] DPS Telecom NetGuardian832-G5</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</description>
+</item>
+<item>
+<title>[CISA(米国)] Crebri Technologies ERP</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</description>
+</item>
+<item>
+<title>[CISA(米国)] Tenda Technology Co. HG15</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</description>
+</item>
+<item>
+<title>[CISA(米国)] Tozed Kangwei ZLT X300 5G CPE Router</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</description>
+</item>
+<item>
+<title>[CISA(米国)] Tycon Systems TPDIN-SC48-20</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</description>
+</item>
+<item>
+<title>[CISA(米国)] OFFIS DCMTK</title>
+<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</description>
+</item>
+<item>
+<title>[CISA(米国)] Netis Systems MW5360</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</description>
+</item>
+<item>
+<title>[CISA(米国)] Oxford Instruments Imaris Viewer</title>
+<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</description>
+</item>
+<item>
+<title>[CISA(米国)] LPD-MAX LPD-503</title>
+<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</description>
+</item>
 <item>
 <title>[JPCERT/CC(日本)] 注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)</title>
 <link>https://www.jpcert.or.jp/at/2026/at260040.html</link>
@@ -277,82 +354,5 @@
 <guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#22</guid>
 <pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
 <description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#22</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のマイクロソフト製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#23</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#23</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#23</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#24</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#24</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#24</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens Polarion</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens COMOS</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens WIBU CodeMeter Runtime</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17</description>
-</item>
-<item>
-<title>[CISA(米国)] Schneider Electric PowerLogic Engineering Suite</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens SENTRON 7KT PAC1261 Data Manager</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11</description>
-</item>
-<item>
-<title>[CISA(米国)] CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog</description>
-</item>
-<item>
-<title>[CISA(米国)] Siemens SIMATIC S7 PLCs Web Server</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13</description>
-</item>
-<item>
-<title>[CISA(米国)] Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04</description>
-</item>
-<item>
-<title>[CISA(米国)] Schneider Electric Google Brotli Decoder</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03</description>
 </item>
 </channel></rss>

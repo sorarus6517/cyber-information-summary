@@ -1964,7 +1964,7 @@
     "CWE-347"
    ],
    "desc_en": "The JWT authentication mechanism accepts tokens signed with algorithms other than those explicitly configured or supported. This allows an attacker to craft a JWT with an unsupported algorithm, which is then incorrectly validated, leading to unauthorized access.\n\nSuccessful exploitation of this vulnerability may result in unauthorized access to the system, including the potential compromise of administrative accounts and full account takeover. The CVSS score is adjusted to 9.8 (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H) in single-tenant deployments, reflecting that the impact is contained within a single security authority boundary.",
-   "fetched_at": "2026-11-17T16:10:07.942311+00:00",
+   "fetched_at": "2026-12-17T17:57:04.371601+00:00",
    "found": true,
    "id": "CVE-2026-5430",
    "last_modified": "2026-09-25T12:53:05.517",
@@ -2092,7 +2092,7 @@
     "CWE-94"
    ],
    "desc_en": "Improper control of generation of code ('code injection') in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
-   "fetched_at": "2026-11-17T03:58:10.756833+00:00",
+   "fetched_at": "2026-12-17T17:56:43.084479+00:00",
    "found": true,
    "id": "CVE-2026-65660",
    "last_modified": "2026-10-26T13:10:00.140",
@@ -2140,7 +2140,7 @@
     "CWE-863"
    ],
    "desc_en": "Adobe Commerce is affected by an Incorrect Authorization vulnerability that could result in privilege escalation. An attacker could leverage this vulnerability to gain elevated access to sensitive resources. Exploitation of this issue does not require user interaction.",
-   "fetched_at": "2026-11-17T16:10:15.000501+00:00",
+   "fetched_at": "2026-12-17T17:57:23.586637+00:00",
    "found": true,
    "id": "CVE-2026-71362",
    "last_modified": "2026-10-26T13:10:00.140",
@@ -2608,7 +2608,7 @@
     "CWE-98"
    ],
    "desc_en": "An unauthenticated attacker can make `get_page_template()` page-template resolution include a chosen readable local `.php` file outside the active theme directories. If relevant pre-conditions for both the server and the active theme are met, this can lead to RCE.",
-   "fetched_at": "2026-11-17T16:09:53.549404+00:00",
+   "fetched_at": "2026-12-17T17:56:50.137395+00:00",
    "found": true,
    "id": "CVE-2026-87902",
    "last_modified": "2026-09-28T12:20:54.040",
@@ -2768,7 +2768,7 @@
     "CWE-122"
    ],
    "desc_en": "When a BIG-IP APM access policy and an OAuth profile are configured on a virtual server, specific malicious traffic can lead to remote code execution (RCE). This vulnerability is only present when BIG-IP APM is configured as an OAuth Authorization Server. Deployments using APM strictly as an OAuth Client / Resource Server (without OAuth authorization server profiles configured) are not affected by this vulnerability.\n\nImpact:\nThis vulnerability allows an unauthenticated attacker to perform remote code execution. The BIG-IP system in Appliance mode is also vulnerable. This is a data plane issue; there is no control plane exposure.\n\n \n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-   "fetched_at": "2026-11-17T16:10:00.738355+00:00",
+   "fetched_at": "2026-12-17T17:56:57.297452+00:00",
    "found": true,
    "id": "CVE-2026-94127",
    "last_modified": "2026-09-23T14:32:07.910",
@@ -2986,5 +2986,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-17T09:59:29.224477+00:00"
+ "generated_at": "2026-12-17T17:56:43.006995+00:00"
 }
