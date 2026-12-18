@@ -2347,7 +2347,7 @@
     "CWE-89"
    ],
    "desc_en": "A vulnerability in the email parsing of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to execute arbitrary commands with root privileges on the underlying operating system.\r\n\r\nThis vulnerability is due to insufficient validation in the email parsing logic. An attacker could exploit this vulnerability by sending a crafted email message that contains malicious SQL statements through an affected device. A successful exploit could allow the attacker to execute arbitrary SQL statements, leading to command execution with root privileges on the underlying operating system.",
-   "fetched_at": "2026-11-18T11:52:26.053472+00:00",
+   "fetched_at": "2026-12-18T18:58:55.698513+00:00",
    "found": true,
    "id": "CVE-2026-76461",
    "last_modified": "2026-09-15T12:47:32.497",
@@ -3005,5 +3005,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-18T12:56:32.704233+00:00"
+ "generated_at": "2026-12-18T18:58:55.588765+00:00"
 }
