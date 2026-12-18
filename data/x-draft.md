@@ -12,16 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 230 / 280 ]
+**本文** [ 242 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月18日
 
 主な発表:
-・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性
-・Siemens製品に対するアップデート（2026年12月）
+・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)
 
-日本の機関（JVN・IPA）からは4件。
+日本の機関（JPCERT/CC・JVN・IPA）からは6件。
 詳細はリプライのリンクから。
 ```
 
@@ -37,16 +36,16 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 258 / 280 ]
+**本文** [ 267 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月14日〜12月20日
 
 主な発表:
-・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
+・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)
 ・OFFIS DCMTK
 
-日本の機関（JPCERT/CC・JVN・IPA）からは45件。
+日本の機関（JPCERT/CC・JVN・IPA）からは47件。
 詳細はリプライのリンクから。
 ```
 
@@ -61,6 +60,22 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### JPCERT/CC（2026年12月18日）
+
+本文 [ 142 / 280 ]
+
+```
+【JPCERT/CC】注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/at/2026/at260041.html
+```
 
 ### JVN（2026年12月18日）
 
@@ -124,6 +139,22 @@ https://jvn.jp/vu/JVNVU94611426/
 ```
 原文はこちら
 https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
+```
+
+### IPA（2026年12月18日）
+
+本文 [ 105 / 280 ]
+
+```
+【IPA】Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html
 ```
 
 ### CISA（2026年12月17日）
@@ -222,38 +253,6 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07
 https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08
 ```
 
-### CISA（2026年12月17日）
-
-本文 [ 49 / 280 ]
-
-```
-【CISA】Tycon Systems TPDIN-SC48-20
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 33 / 280 ]
-
-```
-【CISA】OFFIS DCMTK
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01
-```
-
 ---
 
 ## 4. 照合ネタ（引用リポスト用）
@@ -261,6 +260,17 @@ https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01
 話題になっている脆弱性を見かけたとき、ここから事実だけを足せます。
 **深刻度の評価・対応方法・推測は書かないでください。**
 日付と機関名と番号だけなら、専門知識が無くても間違えようがありません。
+
+### CVE-2026-131524
+
+そのまま投稿できます [ 82 / 280 ]
+
+```
+CVE-2026-131524に言及した公的機関の発表です。
+
+・JPCERT/CC 12月17日
+・IPA 12月18日
+```
 
 ### CVE-2026-142748
 
@@ -316,13 +326,4 @@ CVE-2026-111497に言及した公的機関の発表です。
 ・JPCERT/CC 11月5日
 ・JVN 11月12日 JVNVU#97400824
 ```
-
-### 「WordPress」に触れた発表（2機関・4件）
-
-同じ脆弱性とは限りません。見出しを見て、同じ話題だと確認できたものだけ使ってください。
-
-- CISA 11月3日 … 悪用確認(KEV): WordPress WordPress Core — 競合状態 (CVE-2026-119977)
-- JPCERT/CC 11月5日 … Weekly Report: WordPressに複数の脆弱性
-- JPCERT/CC 11月5日 … Weekly Report: Joomla!およびWordPress向けの拡張機能YOOtheme Proにリモートコード実行につながる脆弱性
-- JPCERT/CC 12月9日 … Weekly Report: WordPress用プラグインWP Rocketにディレクトリトラバーサルの脆弱性
 

@@ -3,6 +3,8 @@
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
+・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)（2026年12月18日）
+  https://www.jpcert.or.jp/at/2026/at260041.html
 ・注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)（2026年12月17日）
   https://www.jpcert.or.jp/at/2026/at260040.html
 ・Weekly Report: Sambaに複数の脆弱性（2026年12月16日）
@@ -17,10 +19,6 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#5
 ・Weekly Report: Unboundに複数の脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#6
-・Weekly Report: 複数のFortinet製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#7
-・Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#8
 
 ■ JVN(日本)
 ・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性（2026年12月18日）
@@ -57,6 +55,8 @@
 ■ IPA(日本)
 ・PHPの脆弱性対策について（2026年12月）（2026年12月18日）
   https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
+・Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)（2026年12月18日）
+  https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html
 ・【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について（2026年12月17日）
   https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
 
