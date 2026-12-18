@@ -4,7 +4,35 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Thu, 17 Dec 2026 22:12:25 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 05:33:07 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性</title>
+<link>https://jvn.jp/jp/JVN64740097/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN64740097/</guid>
+<pubDate>Fri, 18 Dec 2026 01:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN64740097/</description>
+</item>
+<item>
+<title>[JVN(日本)] Siemens製品に対するアップデート（2026年12月）</title>
+<link>https://jvn.jp/vu/JVNVU94213869/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94213869/</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94213869/</description>
+</item>
+<item>
+<title>[JVN(日本)] CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）</title>
+<link>https://jvn.jp/vu/JVNVU94611426/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94611426/</guid>
+<pubDate>Thu, 17 Dec 2026 23:45:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94611426/</description>
+</item>
+<item>
+<title>[IPA(日本)] PHPの脆弱性対策について（2026年12月）</title>
+<link>https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html</link>
+<guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html</guid>
+<pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
+<description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html</description>
+</item>
 <item>
 <title>[CISA(米国)] Inductive Automation Ignition</title>
 <link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</link>
@@ -123,13 +151,6 @@
 <guid isPermaLink="true">https://jvn.jp/vu/JVNVU97767394/</guid>
 <pubDate>Thu, 17 Dec 2026 00:30:00 +0000</pubDate>
 <description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU97767394/</description>
-</item>
-<item>
-<title>[JVN(日本)] Siemens製品に対するアップデート（2026年12月）</title>
-<link>https://jvn.jp/vu/JVNVU94213869/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU94213869/</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU94213869/</description>
 </item>
 <item>
 <title>[IPA(日本)] 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について</title>
@@ -333,26 +354,5 @@
 <guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#18</guid>
 <pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
 <description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#18</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#19</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#19</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#19</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#20</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#20</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#20</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#21</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#21</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#21</description>
 </item>
 </channel></rss>

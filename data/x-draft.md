@@ -12,17 +12,16 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 213 / 280 ]
+**本文** [ 230 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月17日
+【本日の公式セキュリティ情報】12月18日
 
 主な発表:
-・Inductive Automation Ignition
-・Lantronix Inc. EDS5000
-・DPS Telecom NetGuardian832-G5
+・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性
+・Siemens製品に対するアップデート（2026年12月）
 
-日本の機関（JPCERT/CC・JVN・IPA）からは7件。
+日本の機関（JVN・IPA）からは4件。
 詳細はリプライのリンクから。
 ```
 
@@ -47,7 +46,7 @@ https://cyber-information-summary.pages.dev/
 ・注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起 (更新)
 ・OFFIS DCMTK
 
-日本の機関（JPCERT/CC・JVN・IPA）からは42件。
+日本の機関（JPCERT/CC・JVN・IPA）からは45件。
 詳細はリプライのリンクから。
 ```
 
@@ -62,6 +61,70 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### JVN（2026年12月18日）
+
+本文 [ 87 / 280 ]
+
+```
+【JVN】SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN64740097/
+```
+
+### JVN（2026年12月18日）
+
+本文 [ 66 / 280 ]
+
+```
+【JVN】Siemens製品に対するアップデート（2026年12月）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU94213869/
+```
+
+### JVN（2026年12月18日）
+
+本文 [ 79 / 280 ]
+
+```
+【JVN】CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU94611426/
+```
+
+### IPA（2026年12月18日）
+
+本文 [ 58 / 280 ]
+
+```
+【IPA】PHPの脆弱性対策について（2026年12月）
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
+```
 
 ### CISA（2026年12月17日）
 
@@ -189,70 +252,6 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09
 ```
 原文はこちら
 https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 42 / 280 ]
-
-```
-【CISA】Netis Systems MW5360
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 54 / 280 ]
-
-```
-【CISA】Oxford Instruments Imaris Viewer
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 37 / 280 ]
-
-```
-【CISA】LPD-MAX LPD-503
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 80 / 280 ]
-
-```
-【CISA】CISA Adds Three Known Exploited Vulnerabilities to Catalog
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
 ```
 
 ---

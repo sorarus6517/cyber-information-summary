@@ -1,7 +1,55 @@
 {
- "generated_at": "2026-12-17T22:12:24.505860+00:00",
- "count": 639,
+ "generated_at": "2026-12-18T05:32:43.599058+00:00",
+ "count": 641,
  "items": [
+  {
+   "title": "SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性",
+   "url": "https://jvn.jp/jp/JVN64740097/",
+   "published": "2026-12-18T01:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-11-12T11:26:05.292676+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "Siemens製品に対するアップデート（2026年12月）",
+   "url": "https://jvn.jp/vu/JVNVU94213869/",
+   "published": "2026-12-18T00:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-02T02:52:32.997015+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）",
+   "url": "https://jvn.jp/vu/JVNVU94611426/",
+   "published": "2026-12-17T23:45:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-18T05:32:43.599058+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "PHPの脆弱性対策について（2026年12月）",
+   "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
+   "published": "2026-12-17T15:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-18T05:32:43.599058+00:00",
+   "source_id": "ipa",
+   "source_name": "IPA(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "Inductive Automation Ignition",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
@@ -200,18 +248,6 @@
    "published": "2026-12-17T00:30:00+00:00",
    "date_estimated": false,
    "first_seen": "2026-12-17T01:48:28.573675+00:00",
-   "source_id": "jvn",
-   "source_name": "JVN(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
-  },
-  {
-   "title": "Siemens製品に対するアップデート（2026年12月）",
-   "url": "https://jvn.jp/vu/JVNVU94213869/",
-   "published": "2026-12-17T00:00:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-12-02T02:52:32.997015+00:00",
    "source_id": "jvn",
    "source_name": "JVN(日本)",
    "country": "JP",
@@ -2590,18 +2626,6 @@
    "first_seen": "2026-10-22T04:58:01.783445+00:00",
    "source_id": "jpcert",
    "source_name": "JPCERT/CC(日本)",
-   "country": "JP",
-   "theme": "cyber",
-   "lang": "ja"
-  },
-  {
-   "title": "SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性",
-   "url": "https://jvn.jp/jp/JVN64740097/",
-   "published": "2026-11-20T01:00:00+00:00",
-   "date_estimated": false,
-   "first_seen": "2026-11-12T11:26:05.292676+00:00",
-   "source_id": "jvn",
-   "source_name": "JVN(日本)",
    "country": "JP",
    "theme": "cyber",
    "lang": "ja"

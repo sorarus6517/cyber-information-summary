@@ -21,14 +21,14 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#7
 ・Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#8
-・Weekly Report: 複数のAtlassian製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#9
-・Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#10
-・Weekly Report: 複数のMozilla製品に脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#11
 
 ■ JVN(日本)
+・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性（2026年12月18日）
+  https://jvn.jp/jp/JVN64740097/
+・Siemens製品に対するアップデート（2026年12月）（2026年12月18日）
+  https://jvn.jp/vu/JVNVU94213869/
+・CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）（2026年12月18日）
+  https://jvn.jp/vu/JVNVU94611426/
 ・三菱電機製GX Works3における認証回避の脆弱性（2026年12月17日）
   https://jvn.jp/vu/JVNVU91053774/
 ・ヤマハ製無線LANアクセスポイントにおける複数の脆弱性（2026年12月17日）
@@ -37,8 +37,6 @@
   https://jvn.jp/jp/JVN10589590/
 ・CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性（2026年12月17日）
   https://jvn.jp/vu/JVNVU97767394/
-・Siemens製品に対するアップデート（2026年12月）（2026年12月17日）
-  https://jvn.jp/vu/JVNVU94213869/
 ・Hinemosにおける認証不備の脆弱性（2026年12月16日）
   https://jvn.jp/jp/JVN11272932/
 ・Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性（2026年12月16日）
@@ -57,6 +55,8 @@
   https://jvn.jp/vu/JVNVU90965513/
 
 ■ IPA(日本)
+・PHPの脆弱性対策について（2026年12月）（2026年12月18日）
+  https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
 ・【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について（2026年12月17日）
   https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
 
