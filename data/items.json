@@ -1,7 +1,19 @@
 {
- "generated_at": "2026-12-18T18:58:54.345072+00:00",
- "count": 643,
+ "generated_at": "2026-12-19T00:37:36.090802+00:00",
+ "count": 644,
  "items": [
+  {
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "published": "2026-12-18T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-19T00:37:36.090802+00:00",
+   "source_id": "cisa",
+   "source_name": "CISA(米国)",
+   "country": "US",
+   "theme": "cyber",
+   "lang": "en"
+  },
   {
    "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)",
    "url": "https://www.jpcert.or.jp/at/2026/at260041.html",

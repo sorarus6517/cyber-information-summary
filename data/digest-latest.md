@@ -17,8 +17,6 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#4
 ・Weekly Report: Apache HTTP Serverに複数の脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#5
-・Weekly Report: Unboundに複数の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#6
 
 ■ JVN(日本)
 ・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性（2026年12月18日）
@@ -61,6 +59,8 @@
   https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html
 
 ■ CISA(米国)
+・CISA Adds 10 Known Exploited Vulnerabilities to Catalog（2026年12月18日）
+  https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
 ・Inductive Automation Ignition（2026年12月17日）
   https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03
 ・Lantronix Inc. EDS5000（2026年12月17日）

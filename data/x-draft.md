@@ -61,6 +61,22 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
+### CISA（2026年12月18日）
+
+本文 [ 77 / 280 ]
+
+```
+【CISA】CISA Adds 10 Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+```
+
 ### JPCERT/CC（2026年12月18日）
 
 本文 [ 142 / 280 ]
@@ -235,22 +251,6 @@ https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01
 ```
 原文はこちら
 https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 58 / 280 ]
-
-```
-【CISA】Tozed Kangwei ZLT X300 5G CPE Router
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08
 ```
 
 ---
