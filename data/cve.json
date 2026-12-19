@@ -1299,13 +1299,54 @@
     "CWE-787"
    ],
    "desc_en": "This issue affects NGINX Plus or NGINX Open Source configurations that use HTTP/2. When NGINX processes undisclosed traffic, the flow control window can exceed the allowed threshold, potentially resulting in a heap buffer overflow typically followed by an NGINX worker segmentation fault. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\nImpact: An attacker could leverage this vulnerability to crash the NGINX worker process, corrupt its memory, or potentially execute code remotely. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-   "fetched_at": "2026-11-19T11:49:29.575210+00:00",
+   "fetched_at": "2026-12-19T17:09:47.149831+00:00",
    "found": true,
    "id": "CVE-2026-123007",
-   "last_modified": "2026-11-19T06:16:53.520",
-   "products": [],
+   "last_modified": "2026-11-20T12:18:20.763",
+   "products": [
+    [
+     "f5",
+     "nginx_open_source"
+    ],
+    [
+     "f5",
+     "nginx_plus"
+    ],
+    [
+     "f5",
+     "nginx_gateway_fabric"
+    ],
+    [
+     "f5",
+     "nginx_ingress_controller"
+    ],
+    [
+     "f5",
+     "nginx_instance_manager"
+    ],
+    [
+     "f5",
+     "dos"
+    ],
+    [
+     "f5",
+     "waf"
+    ],
+    [
+     "redhat",
+     "3scale_api_management_platform"
+    ],
+    [
+     "redhat",
+     "hardened_images"
+    ],
+    [
+     "redhat",
+     "enterprise_linux"
+    ]
+   ],
    "published": "2026-11-18T16:18:04.047",
-   "status": "Received"
+   "status": "Modified"
   },
   "CVE-2026-123633": {
    "cvss": {
@@ -1318,13 +1359,54 @@
     "CWE-416"
    ],
    "desc_en": "When NGINX Plus or NGINX Open Source is configured to use HTTP/2 for client connections and proxy client requests to a backend, a specially crafted request can result in use-after-free in the worker process, if this process is running low on worker_connections. Additionally, attackers can execute code on systems with Address Space Layout Randomization (ASLR) disabled or when the attacker can bypass ASLR.\n\n\n\n\nImpact:\n\n\n\nThis vulnerability may allow remote attackers to cause a denial-of-service (DoS) on the NGINX system or may allow a code execution. There is no control plane exposure; this is a data plane issue only.\n\n\n\nNote: Software versions which have reached End of Technical Support (EoTS) are not evaluated.",
-   "fetched_at": "2026-11-19T11:49:36.703961+00:00",
+   "fetched_at": "2026-12-19T17:09:54.383104+00:00",
    "found": true,
    "id": "CVE-2026-123633",
-   "last_modified": "2026-11-19T06:16:53.710",
-   "products": [],
+   "last_modified": "2026-12-08T13:18:59.427",
+   "products": [
+    [
+     "f5",
+     "dos"
+    ],
+    [
+     "f5",
+     "nginx_open_source"
+    ],
+    [
+     "f5",
+     "nginx_plus"
+    ],
+    [
+     "f5",
+     "nginx_gateway_fabric"
+    ],
+    [
+     "f5",
+     "nginx_ingress_controller"
+    ],
+    [
+     "f5",
+     "nginx_instance_manager"
+    ],
+    [
+     "f5",
+     "waf"
+    ],
+    [
+     "redhat",
+     "3scale_api_management_platform"
+    ],
+    [
+     "redhat",
+     "hardened_images"
+    ],
+    [
+     "redhat",
+     "enterprise_linux"
+    ]
+   ],
    "published": "2026-11-18T16:18:04.207",
-   "status": "Received"
+   "status": "Modified"
   },
   "CVE-2026-123890": {
    "cvss": {
@@ -3005,5 +3087,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-19T09:21:42.442836+00:00"
+ "generated_at": "2026-12-19T17:09:46.985471+00:00"
 }
