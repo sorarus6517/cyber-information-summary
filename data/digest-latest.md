@@ -13,12 +13,12 @@
   https://www.jpcert.or.jp/wr/2026/wr261216.html#2
 ・Weekly Report: PaperCut NG/MFに複数の脆弱性（2026年12月16日）
   https://www.jpcert.or.jp/wr/2026/wr261216.html#3
-・Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#4
-・Weekly Report: Apache HTTP Serverに複数の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#5
 
 ■ JVN(日本)
+・mackerel-agentにおけるアクセス制限不備の脆弱性（2026年12月21日）
+  https://jvn.jp/vu/JVNVU96673373/
+・Cente MQTTcにおける境界外読み取りの脆弱性（2026年12月21日）
+  https://jvn.jp/vu/JVNVU99894117/
 ・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性（2026年12月18日）
   https://jvn.jp/jp/JVN64740097/
 ・Siemens製品に対するアップデート（2026年12月）（2026年12月18日）

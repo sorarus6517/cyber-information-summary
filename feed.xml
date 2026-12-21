@@ -4,7 +4,21 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:27:29 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 10:46:51 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] mackerel-agentにおけるアクセス制限不備の脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU96673373/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU96673373/</guid>
+<pubDate>Mon, 21 Dec 2026 03:30:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU96673373/</description>
+</item>
+<item>
+<title>[JVN(日本)] Cente MQTTcにおける境界外読み取りの脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU99894117/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU99894117/</guid>
+<pubDate>Mon, 21 Dec 2026 01:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU99894117/</description>
+</item>
 <item>
 <title>[CISA(米国)] CISA Adds 10 Known Exploited Vulnerabilities to Catalog</title>
 <link>https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog</link>
@@ -340,19 +354,5 @@
 <guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#13</guid>
 <pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
 <description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#13</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のIvanti製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#14</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#14</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#14</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のSAP製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#15</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#15</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#15</description>
 </item>
 </channel></rss>

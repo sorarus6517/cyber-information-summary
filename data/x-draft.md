@@ -10,17 +10,18 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ---
 
-## 1. 本日のまとめ（注意: 3日前の分です。新しい発表がまだありません）
+## 1. 本日のまとめ
 
-**本文** [ 242 / 280 ]
+**本文** [ 201 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月18日
+【本日の公式セキュリティ情報】12月21日
 
 主な発表:
-・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)
+・mackerel-agentにおけるアクセス制限不備の脆弱性
+・Cente MQTTcにおける境界外読み取りの脆弱性
 
-日本の機関（JPCERT/CC・JVN・IPA）からは6件。
+日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,16 +37,16 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 267 / 280 ]
+**本文** [ 211 / 280 ]
 
 ```
-【今週の公式セキュリティ情報】12月14日〜12月20日
+【今週の公式セキュリティ情報】12月21日〜12月27日
 
 主な発表:
-・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)
-・OFFIS DCMTK
+・mackerel-agentにおけるアクセス制限不備の脆弱性
+・Cente MQTTcにおける境界外読み取りの脆弱性
 
-日本の機関（JPCERT/CC・JVN・IPA）からは47件。
+日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -53,7 +54,7 @@ https://cyber-information-summary.pages.dev/
 
 ```
 一覧はこちら
-https://cyber-information-summary.pages.dev/w/2026-W51.html
+https://cyber-information-summary.pages.dev/w/2026-W52.html
 #セキュリティ #脆弱性情報
 ```
 
@@ -61,12 +62,12 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### CISA（2026年12月18日）
+### JVN（2026年12月21日）
 
-本文 [ 77 / 280 ]
+本文 [ 67 / 280 ]
 
 ```
-【CISA】CISA Adds 10 Known Exploited Vulnerabilities to Catalog
+【JVN】mackerel-agentにおけるアクセス制限不備の脆弱性
 #セキュリティ
 ```
 
@@ -74,15 +75,15 @@ https://cyber-information-summary.pages.dev/w/2026-W51.html
 
 ```
 原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+https://jvn.jp/vu/JVNVU96673373/
 ```
 
-### JPCERT/CC（2026年12月18日）
+### JVN（2026年12月21日）
 
-本文 [ 142 / 280 ]
+本文 [ 62 / 280 ]
 
 ```
-【JPCERT/CC】注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)
+【JVN】Cente MQTTcにおける境界外読み取りの脆弱性
 #セキュリティ
 ```
 
@@ -90,167 +91,7 @@ https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-
 
 ```
 原文はこちら
-https://www.jpcert.or.jp/at/2026/at260041.html
-```
-
-### JVN（2026年12月18日）
-
-本文 [ 87 / 280 ]
-
-```
-【JVN】SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN64740097/
-```
-
-### JVN（2026年12月18日）
-
-本文 [ 66 / 280 ]
-
-```
-【JVN】Siemens製品に対するアップデート（2026年12月）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU94213869/
-```
-
-### JVN（2026年12月18日）
-
-本文 [ 79 / 280 ]
-
-```
-【JVN】CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU94611426/
-```
-
-### IPA（2026年12月18日）
-
-本文 [ 58 / 280 ]
-
-```
-【IPA】PHPの脆弱性対策について（2026年12月）
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
-```
-
-### IPA（2026年12月18日）
-
-本文 [ 105 / 280 ]
-
-```
-【IPA】Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 51 / 280 ]
-
-```
-【CISA】Inductive Automation Ignition
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 44 / 280 ]
-
-```
-【CISA】Lantronix Inc. EDS5000
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 51 / 280 ]
-
-```
-【CISA】DPS Telecom NetGuardian832-G5
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 45 / 280 ]
-
-```
-【CISA】Crebri Technologies ERP
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01
-```
-
-### CISA（2026年12月17日）
-
-本文 [ 47 / 280 ]
-
-```
-【CISA】Tenda Technology Co. HG15
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07
+https://jvn.jp/vu/JVNVU99894117/
 ```
 
 ---
@@ -314,16 +155,5 @@ CVE-2026-109619に言及した公的機関の発表です。
 
 ・JVN 11月11日 JVNVU#99905564
 ・JPCERT/CC 11月20日
-```
-
-### CVE-2026-111497
-
-そのまま投稿できます [ 96 / 280 ]
-
-```
-CVE-2026-111497に言及した公的機関の発表です。
-
-・JPCERT/CC 11月5日
-・JVN 11月12日 JVNVU#97400824
 ```
 
