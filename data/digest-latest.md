@@ -3,18 +3,18 @@
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
+・注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)（2026年12月22日）
+  https://www.jpcert.or.jp/at/2026/at260042.html
 ・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)（2026年12月18日）
   https://www.jpcert.or.jp/at/2026/at260041.html
 ・注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)（2026年12月17日）
   https://www.jpcert.or.jp/at/2026/at260040.html
-・Weekly Report: Sambaに複数の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#1
-・Weekly Report: MongoDBに複数の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#2
-・Weekly Report: PaperCut NG/MFに複数の脆弱性（2026年12月16日）
-  https://www.jpcert.or.jp/wr/2026/wr261216.html#3
 
 ■ JVN(日本)
+・Movable Typeにおける複数の脆弱性（2026年12月22日）
+  https://jvn.jp/jp/JVN87281170/
+・WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性（2026年12月22日）
+  https://jvn.jp/jp/JVN76673568/
 ・mackerel-agentにおけるアクセス制限不備の脆弱性（2026年12月21日）
   https://jvn.jp/vu/JVNVU96673373/
 ・Cente MQTTcにおける境界外読み取りの脆弱性（2026年12月21日）
@@ -47,10 +47,10 @@
   https://jvn.jp/vu/JVNVU91150771/
 ・SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性（2026年12月16日）
   https://jvn.jp/vu/JVNVU91554235/
-・MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性（2026年12月16日）
-  https://jvn.jp/vu/JVNVU90965513/
 
 ■ IPA(日本)
+・「Movable Type」における複数の脆弱性について（JVN#87281170）（2026年12月22日）
+  https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html
 ・PHPの脆弱性対策について（2026年12月）（2026年12月18日）
   https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
 ・Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)（2026年12月18日）

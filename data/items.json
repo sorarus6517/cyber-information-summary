@@ -1,7 +1,55 @@
 {
- "generated_at": "2026-12-22T02:42:44.592628+00:00",
- "count": 646,
+ "generated_at": "2026-12-22T10:24:26.306341+00:00",
+ "count": 650,
  "items": [
+  {
+   "title": "Movable Typeにおける複数の脆弱性",
+   "url": "https://jvn.jp/jp/JVN87281170/",
+   "published": "2026-12-22T09:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-22T10:24:26.306341+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)",
+   "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+   "published": "2026-12-22T06:58:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-22T10:24:26.306341+00:00",
+   "source_id": "jpcert",
+   "source_name": "JPCERT/CC(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性",
+   "url": "https://jvn.jp/jp/JVN76673568/",
+   "published": "2026-12-22T03:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-22T10:24:26.306341+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+   "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+   "published": "2026-12-21T15:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-22T10:24:26.306341+00:00",
+   "source_id": "ipa",
+   "source_name": "IPA(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "mackerel-agentにおけるアクセス制限不備の脆弱性",
    "url": "https://jvn.jp/vu/JVNVU96673373/",
