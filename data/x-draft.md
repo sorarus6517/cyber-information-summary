@@ -20,7 +20,7 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 主な発表:
 ・Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起
 
-日本の機関（JPCERT/CC・JVN）からは24件。
+日本の機関（JPCERT/CC・JVN）からは28件。
 詳細はリプライのリンクから。
 ```
 
@@ -44,7 +44,7 @@ https://cyber-information-summary.pages.dev/
 主な発表:
 ・Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起
 
-日本の機関（JPCERT/CC・JVN・IPA）からは30件。
+日本の機関（JPCERT/CC・JVN・IPA）からは34件。
 詳細はリプライのリンクから。
 ```
 
@@ -59,6 +59,70 @@ https://cyber-information-summary.pages.dev/w/2026-W52.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### JVN（2026年12月23日）
+
+本文 [ 52 / 280 ]
+
+```
+【JVN】GROWIにおける情報漏えいの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN29322985/
+```
+
+### JVN（2026年12月23日）
+
+本文 [ 119 / 280 ]
+
+```
+【JVN】キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU92853521/
+```
+
+### JVN（2026年12月23日）
+
+本文 [ 88 / 280 ]
+
+```
+【JVN】EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN03446866/
+```
+
+### JVN（2026年12月23日）
+
+本文 [ 73 / 280 ]
+
+```
+【JVN】WordPress用プラグインNinja Formsにおける複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/jp/JVN15964389/
+```
 
 ### JPCERT/CC（2026年12月23日）
 
@@ -186,70 +250,6 @@ https://www.jpcert.or.jp/wr/2026/wr261223.html#7
 ```
 原文はこちら
 https://www.jpcert.or.jp/wr/2026/wr261223.html#8
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 83 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Drupal coreに不適切な権限チェックの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#9
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 152 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#10
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 69 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Apache Tomcatに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#11
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 100 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#12
 ```
 
 ---

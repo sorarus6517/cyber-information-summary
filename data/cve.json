@@ -1073,7 +1073,7 @@
     "CWE-78"
    ],
    "desc_en": "Collabora Online Built-in CODE Server before 26.4.303 (richdocumentscode), a Nextcloud app, allows remote code execution, as exploited in the wild in September and October 2026, a different vulnerability than CVE-2025-66208. This is an OS command injection in proxy.php when the CODE server isn't running (e.g., the product was recently restarted). The vulnerability is not present in standalone Collabora Online servers; only this deployment with CODE Server is affected.",
-   "fetched_at": "2026-11-23T01:47:17.954270+00:00",
+   "fetched_at": "2026-12-23T10:18:52.646527+00:00",
    "found": true,
    "id": "CVE-2026-110447",
    "last_modified": "2026-10-30T16:32:46.647",
@@ -3123,5 +3123,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-23T01:27:22.673774+00:00"
+ "generated_at": "2026-12-23T10:18:52.412233+00:00"
 }

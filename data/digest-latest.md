@@ -55,6 +55,14 @@
   https://www.jpcert.or.jp/at/2026/at260041.html
 
 ■ JVN(日本)
+・GROWIにおける情報漏えいの脆弱性（2026年12月23日）
+  https://jvn.jp/jp/JVN29322985/
+・キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性（2026年12月23日）
+  https://jvn.jp/vu/JVNVU92853521/
+・EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性（2026年12月23日）
+  https://jvn.jp/jp/JVN03446866/
+・WordPress用プラグインNinja Formsにおける複数の脆弱性（2026年12月23日）
+  https://jvn.jp/jp/JVN15964389/
 ・OpenSSLの脆弱性に関するアップデート（2026年12月22日）（2026年12月23日）
   https://jvn.jp/vu/JVNVU99579794/
 ・Movable Typeにおける複数の脆弱性（2026年12月22日）
@@ -75,20 +83,12 @@
 ■ IPA(日本)
 ・「Movable Type」における複数の脆弱性について（JVN#87281170）（2026年12月22日）
   https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html
-・PHPの脆弱性対策について（2026年12月）（2026年12月18日）
-  https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html
-・Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)（2026年12月18日）
-  https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html
 
 ■ CISA(米国)
 ・CISA Adds Two Known Exploited Vulnerabilities to Catalog（2026年12月22日）
   https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
 ・CISA Adds 10 Known Exploited Vulnerabilities to Catalog（2026年12月18日）
   https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
-・Inductive Automation Ignition（2026年12月17日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03
-・Lantronix Inc. EDS5000（2026年12月17日）
-  https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05
 
 すべての項目: https://cyber-information-summary.pages.dev/
 週ごとのまとめ: https://cyber-information-summary.pages.dev/archive.html

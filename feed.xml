@@ -4,7 +4,35 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Wed, 23 Dec 2026 01:27:30 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:18:52 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] GROWIにおける情報漏えいの脆弱性</title>
+<link>https://jvn.jp/jp/JVN29322985/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN29322985/</guid>
+<pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN29322985/</description>
+</item>
+<item>
+<title>[JVN(日本)] キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU92853521/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU92853521/</guid>
+<pubDate>Wed, 23 Dec 2026 04:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU92853521/</description>
+</item>
+<item>
+<title>[JVN(日本)] EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性</title>
+<link>https://jvn.jp/jp/JVN03446866/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN03446866/</guid>
+<pubDate>Wed, 23 Dec 2026 03:00:15 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN03446866/</description>
+</item>
+<item>
+<title>[JVN(日本)] WordPress用プラグインNinja Formsにおける複数の脆弱性</title>
+<link>https://jvn.jp/jp/JVN15964389/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN15964389/</guid>
+<pubDate>Wed, 23 Dec 2026 03:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN15964389/</description>
+</item>
 <item>
 <title>[JPCERT/CC(日本)] Weekly Report: Google Chromeに複数の脆弱性</title>
 <link>https://www.jpcert.or.jp/wr/2026/wr261223.html#1</link>
@@ -326,33 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01</description>
-</item>
-<item>
-<title>[CISA(米国)] Netis Systems MW5360</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06</description>
-</item>
-<item>
-<title>[CISA(米国)] Oxford Instruments Imaris Viewer</title>
-<link>https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02</description>
-</item>
-<item>
-<title>[CISA(米国)] LPD-MAX LPD-503</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04</description>
-</item>
-<item>
-<title>[CISA(米国)] CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</description>
 </item>
 </channel></rss>

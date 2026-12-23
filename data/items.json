@@ -1,7 +1,55 @@
 {
- "generated_at": "2026-12-23T01:27:21.310559+00:00",
- "count": 675,
+ "generated_at": "2026-12-23T10:18:50.548833+00:00",
+ "count": 679,
  "items": [
+  {
+   "title": "GROWIにおける情報漏えいの脆弱性",
+   "url": "https://jvn.jp/jp/JVN29322985/",
+   "published": "2026-12-23T05:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-23T10:18:50.548833+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性",
+   "url": "https://jvn.jp/vu/JVNVU92853521/",
+   "published": "2026-12-23T04:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-23T10:18:50.548833+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性",
+   "url": "https://jvn.jp/jp/JVN03446866/",
+   "published": "2026-12-23T03:00:15+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-23T10:18:50.548833+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
+  {
+   "title": "WordPress用プラグインNinja Formsにおける複数の脆弱性",
+   "url": "https://jvn.jp/jp/JVN15964389/",
+   "published": "2026-12-23T03:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-23T10:18:50.548833+00:00",
+   "source_id": "jvn",
+   "source_name": "JVN(日本)",
+   "country": "JP",
+   "theme": "cyber",
+   "lang": "ja"
+  },
   {
    "title": "Weekly Report: Google Chromeに複数の脆弱性",
    "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
