@@ -12,15 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 262 / 280 ]
+**本文** [ 236 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月22日
+【本日の公式セキュリティ情報】12月23日
 
 主な発表:
-・注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)
+・Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起
 
-日本の機関（JPCERT/CC・JVN・IPA）からは4件。
+日本の機関（JPCERT/CC・JVN）からは24件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,16 +36,15 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 239 / 280 ]
+**本文** [ 251 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月21日〜12月27日
 
 主な発表:
-・Movable Typeにおける複数の脆弱性
-・WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性
+・Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起
 
-日本の機関（JPCERT/CC・JVN・IPA）からは6件。
+日本の機関（JPCERT/CC・JVN・IPA）からは30件。
 詳細はリプライのリンクから。
 ```
 
@@ -61,12 +60,12 @@ https://cyber-information-summary.pages.dev/w/2026-W52.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### JVN（2026年12月22日）
+### JPCERT/CC（2026年12月23日）
 
-本文 [ 53 / 280 ]
+本文 [ 69 / 280 ]
 
 ```
-【JVN】Movable Typeにおける複数の脆弱性
+【JPCERT/CC】Weekly Report: Google Chromeに複数の脆弱性
 #セキュリティ
 ```
 
@@ -74,15 +73,15 @@ https://cyber-information-summary.pages.dev/w/2026-W52.html
 
 ```
 原文はこちら
-https://jvn.jp/jp/JVN87281170/
+https://www.jpcert.or.jp/wr/2026/wr261223.html#1
 ```
 
-### JPCERT/CC（2026年12月22日）
+### JPCERT/CC（2026年12月23日）
 
-本文 [ 162 / 280 ]
+本文 [ 69 / 280 ]
 
 ```
-【JPCERT/CC】注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)
+【JPCERT/CC】Weekly Report: 複数のSonicWall製品に脆弱性
 #セキュリティ
 ```
 
@@ -90,15 +89,15 @@ https://jvn.jp/jp/JVN87281170/
 
 ```
 原文はこちら
-https://www.jpcert.or.jp/at/2026/at260042.html
+https://www.jpcert.or.jp/wr/2026/wr261223.html#2
 ```
 
-### JVN（2026年12月22日）
+### JPCERT/CC（2026年12月23日）
 
-本文 [ 88 / 280 ]
+本文 [ 78 / 280 ]
 
 ```
-【JVN】WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性
+【JPCERT/CC】Weekly Report: ServiceNow AI Platformに複数の脆弱性
 #セキュリティ
 ```
 
@@ -106,15 +105,15 @@ https://www.jpcert.or.jp/at/2026/at260042.html
 
 ```
 原文はこちら
-https://jvn.jp/jp/JVN76673568/
+https://www.jpcert.or.jp/wr/2026/wr261223.html#3
 ```
 
-### IPA（2026年12月22日）
+### JPCERT/CC（2026年12月23日）
 
-本文 [ 81 / 280 ]
+本文 [ 105 / 280 ]
 
 ```
-【IPA】「Movable Type」における複数の脆弱性について（JVN#87281170）
+【JPCERT/CC】Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性
 #セキュリティ
 ```
 
@@ -122,15 +121,47 @@ https://jvn.jp/jp/JVN76673568/
 
 ```
 原文はこちら
-https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html
+https://www.jpcert.or.jp/wr/2026/wr261223.html#4
 ```
 
-### JVN（2026年12月21日）
+### JPCERT/CC（2026年12月23日）
+
+本文 [ 87 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261223.html#5
+```
+
+### JPCERT/CC（2026年12月23日）
+
+本文 [ 68 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: GroupSessionに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261223.html#6
+```
+
+### JPCERT/CC（2026年12月23日）
 
 本文 [ 67 / 280 ]
 
 ```
-【JVN】mackerel-agentにおけるアクセス制限不備の脆弱性
+【JPCERT/CC】Weekly Report: Hinemosに認証不備の脆弱性
 #セキュリティ
 ```
 
@@ -138,15 +169,15 @@ https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html
 
 ```
 原文はこちら
-https://jvn.jp/vu/JVNVU96673373/
+https://www.jpcert.or.jp/wr/2026/wr261223.html#7
 ```
 
-### JVN（2026年12月21日）
+### JPCERT/CC（2026年12月23日）
 
-本文 [ 62 / 280 ]
+本文 [ 112 / 280 ]
 
 ```
-【JVN】Cente MQTTcにおける境界外読み取りの脆弱性
+【JPCERT/CC】Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性
 #セキュリティ
 ```
 
@@ -154,7 +185,71 @@ https://jvn.jp/vu/JVNVU96673373/
 
 ```
 原文はこちら
-https://jvn.jp/vu/JVNVU99894117/
+https://www.jpcert.or.jp/wr/2026/wr261223.html#8
+```
+
+### JPCERT/CC（2026年12月23日）
+
+本文 [ 83 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: Drupal coreに不適切な権限チェックの脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261223.html#9
+```
+
+### JPCERT/CC（2026年12月23日）
+
+本文 [ 152 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261223.html#10
+```
+
+### JPCERT/CC（2026年12月23日）
+
+本文 [ 69 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: Apache Tomcatに複数の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261223.html#11
+```
+
+### JPCERT/CC（2026年12月23日）
+
+本文 [ 100 / 280 ]
+
+```
+【JPCERT/CC】Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.jpcert.or.jp/wr/2026/wr261223.html#12
 ```
 
 ---
@@ -167,24 +262,26 @@ https://jvn.jp/vu/JVNVU99894117/
 
 ### CVE-2026-131524
 
-そのまま投稿できます [ 82 / 280 ]
+そのまま投稿できます [ 103 / 280 ]
 
 ```
 CVE-2026-131524に言及した公的機関の発表です。
 
 ・JPCERT/CC 12月17日
 ・IPA 12月18日
+・JPCERT/CC 12月23日
 ```
 
 ### CVE-2026-142748
 
-そのまま投稿できます [ 82 / 280 ]
+そのまま投稿できます [ 103 / 280 ]
 
 ```
 CVE-2026-142748に言及した公的機関の発表です。
 
 ・JPCERT/CC 12月15日
 ・IPA 12月17日
+・JPCERT/CC 12月23日
 ```
 
 ### CVE-2026-123007

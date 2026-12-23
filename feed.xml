@@ -4,7 +4,182 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 22 Dec 2026 19:25:55 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 01:27:30 +0000</lastBuildDate>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Google Chromeに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#1</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#1</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#1</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のSonicWall製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#2</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#2</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#2</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: ServiceNow AI Platformに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#3</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#3</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#3</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#4</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#4</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#4</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: ヤマハ製無線LANアクセスポイントに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#5</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#5</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#5</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: GroupSessionに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#6</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#6</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#6</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Hinemosに認証不備の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#7</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#7</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#7</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#8</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#8</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#8</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Drupal coreに不適切な権限チェックの脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#9</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#9</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#9</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能に既知のテスト用鍵がそのまま使用されている問題</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#10</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#10</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#10</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Apache Tomcatに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#11</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#11</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#11</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: MozillaのFirefoxにメモリ解放用関数の正しくない使用の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#12</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#12</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#12</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のOracle製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#13</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#13</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#13</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: GitLabにEvalインジェクションの脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#14</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#14</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#14</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: 複数のApple製品に脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#15</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#15</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#15</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: サイボウズ リモートサービスに重要な機能に対する認証の欠如の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#16</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#16</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#16</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: 決済ナビEC-CUBE決済モジュールに複数の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#17</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#17</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#17</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Viteに出力に対する不適切なエンコード処理もしくはエスケープ処理の脆弱性</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#18</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#18</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#18</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: JPRSがサーバー証明書の失効および入れ替えに関する対応を呼びかけ</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#19</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#19</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#19</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#20</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#20</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#20</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: PHPにおける複数の脆弱性（CVE-2026-151113など）について</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#21</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#21</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#21</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#22</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#22</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#22</description>
+</item>
+<item>
+<title>[JPCERT/CC(日本)] Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開</title>
+<link>https://www.jpcert.or.jp/wr/2026/wr261223.html#23</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261223.html#23</guid>
+<pubDate>Wed, 23 Dec 2026 00:10:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261223.html#23</description>
+</item>
+<item>
+<title>[JVN(日本)] OpenSSLの脆弱性に関するアップデート（2026年12月22日）</title>
+<link>https://jvn.jp/vu/JVNVU99579794/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU99579794/</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU99579794/</description>
+</item>
+<item>
+<title>[CISA(米国)] CISA Adds Two Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</guid>
+<pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</description>
+</item>
 <item>
 <title>[JVN(日本)] Movable Typeにおける複数の脆弱性</title>
 <link>https://jvn.jp/jp/JVN87281170/</link>
@@ -179,180 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] 注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260040.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260040.html</guid>
-<pubDate>Thu, 17 Dec 2026 06:50:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260040.html</description>
-</item>
-<item>
-<title>[JVN(日本)] 三菱電機製GX Works3における認証回避の脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU91053774/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU91053774/</guid>
-<pubDate>Thu, 17 Dec 2026 03:30:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU91053774/</description>
-</item>
-<item>
-<title>[JVN(日本)] ヤマハ製無線LANアクセスポイントにおける複数の脆弱性</title>
-<link>https://jvn.jp/jp/JVN33903110/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN33903110/</guid>
-<pubDate>Thu, 17 Dec 2026 03:00:15 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN33903110/</description>
-</item>
-<item>
-<title>[JVN(日本)] GroupSessionにおける複数の脆弱性</title>
-<link>https://jvn.jp/jp/JVN10589590/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN10589590/</guid>
-<pubDate>Thu, 17 Dec 2026 03:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN10589590/</description>
-</item>
-<item>
-<title>[JVN(日本)] CRYSTALS-KyberおよびCRYSTALS-DilithiumにおけるRowhammer攻撃を利用した秘密鍵漏えいの脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU97767394/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU97767394/</guid>
-<pubDate>Thu, 17 Dec 2026 00:30:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU97767394/</description>
-</item>
-<item>
-<title>[IPA(日本)] 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について</title>
-<link>https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html</link>
-<guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html</guid>
-<pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
-<description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html</description>
-</item>
-<item>
-<title>[NCSC(英国)] Supporting the UK through the migration to post-quantum cryptography</title>
-<link>https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</link>
-<guid isPermaLink="true">https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<description>NCSC(英国) が公表。原文: https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography</description>
-</item>
-<item>
-<title>[CISA(米国)] CISA Adds 22 Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</guid>
-<pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog</description>
-</item>
-<item>
-<title>[JVN(日本)] Hinemosにおける認証不備の脆弱性</title>
-<link>https://jvn.jp/jp/JVN11272932/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN11272932/</guid>
-<pubDate>Wed, 16 Dec 2026 07:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN11272932/</description>
-</item>
-<item>
-<title>[JVN(日本)] Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性</title>
-<link>https://jvn.jp/jp/JVN57289356/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN57289356/</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:15 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN57289356/</description>
-</item>
-<item>
-<title>[JVN(日本)] NECパーソナルコンピュータ製タブレットのAndroid Verified Boot機能において既知のテスト用鍵がそのまま使用されている問題</title>
-<link>https://jvn.jp/jp/JVN11335265/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN11335265/</guid>
-<pubDate>Wed, 16 Dec 2026 03:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN11335265/</description>
-</item>
-<item>
-<title>[JVN(日本)] Apache Tomcatの脆弱性に関するアップデート（2026年12月15日）</title>
-<link>https://jvn.jp/vu/JVNVU92029921/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU92029921/</guid>
-<pubDate>Wed, 16 Dec 2026 02:00:40 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU92029921/</description>
-</item>
-<item>
-<title>[JVN(日本)] CISA ICS Advisory / ICS Medical Advisory（2026年12月15日）</title>
-<link>https://jvn.jp/vu/JVNVU92950774/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU92950774/</guid>
-<pubDate>Wed, 16 Dec 2026 02:00:30 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU92950774/</description>
-</item>
-<item>
-<title>[JVN(日本)] SmartOSの複数のバージョンにおけるOSコマンドインジェクションの脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU91150771/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU91150771/</guid>
-<pubDate>Wed, 16 Dec 2026 02:00:20 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU91150771/</description>
-</item>
-<item>
-<title>[JVN(日本)] SmartOSにおけるADTRANおよびSmartRGルーターに影響を与える複数の脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU91554235/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU91554235/</guid>
-<pubDate>Wed, 16 Dec 2026 02:00:10 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU91554235/</description>
-</item>
-<item>
-<title>[JVN(日本)] MediaTek WiFi APドライバにおけるヒープベースのバッファオーバーフローの脆弱性</title>
-<link>https://jvn.jp/vu/JVNVU90965513/</link>
-<guid isPermaLink="true">https://jvn.jp/vu/JVNVU90965513/</guid>
-<pubDate>Wed, 16 Dec 2026 02:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU90965513/</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Sambaに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#1</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#1</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#1</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: MongoDBに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#2</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#2</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#2</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: PaperCut NG/MFに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#3</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#3</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#3</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#4</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#4</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#4</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Apache HTTP Serverに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#5</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#5</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#5</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Unboundに複数の脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#6</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#6</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#6</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のFortinet製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#7</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#7</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#7</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#8</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#8</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#8</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] Weekly Report: 複数のAtlassian製品に脆弱性</title>
-<link>https://www.jpcert.or.jp/wr/2026/wr261216.html#9</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/wr/2026/wr261216.html#9</guid>
-<pubDate>Wed, 16 Dec 2026 00:09:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/wr/2026/wr261216.html#9</description>
 </item>
 </channel></rss>
