@@ -77,14 +77,14 @@
   https://jvn.jp/jp/JVN64740097/
 ・Siemens製品に対するアップデート（2026年12月）（2026年12月18日）
   https://jvn.jp/vu/JVNVU94213869/
-・CISA ICS Advisory / ICS Medical Advisory（2026年12月17日）（2026年12月18日）
-  https://jvn.jp/vu/JVNVU94611426/
 
 ■ IPA(日本)
 ・「Movable Type」における複数の脆弱性について（JVN#87281170）（2026年12月22日）
   https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html
 
 ■ CISA(米国)
+・CISA Adds Four Known Exploited Vulnerabilities to Catalog（2026年12月23日）
+  https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
 ・CISA Adds Two Known Exploited Vulnerabilities to Catalog（2026年12月22日）
   https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
 ・CISA Adds 10 Known Exploited Vulnerabilities to Catalog（2026年12月18日）

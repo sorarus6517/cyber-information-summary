@@ -60,6 +60,22 @@ https://cyber-information-summary.pages.dev/w/2026-W52.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
+### CISA（2026年12月23日）
+
+本文 [ 79 / 280 ]
+
+```
+【CISA】CISA Adds Four Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
+```
+
 ### JVN（2026年12月23日）
 
 本文 [ 52 / 280 ]
@@ -234,22 +250,6 @@ https://www.jpcert.or.jp/wr/2026/wr261223.html#6
 ```
 原文はこちら
 https://www.jpcert.or.jp/wr/2026/wr261223.html#7
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 112 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Barracuda Email Security Gatewayに重要な機能に対する認証の欠如の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#8
 ```
 
 ---
