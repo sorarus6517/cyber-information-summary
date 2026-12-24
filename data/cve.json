@@ -1419,7 +1419,7 @@
     "CWE-288"
    ],
    "desc_en": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service.\nAffected versions: 9.1.x (fixed in 9.1.1.0200); 9.0.x (fixed in 9.0.2.0200); 8.0 (fixed in 8.0 U3m); 5.x (fixed in 5.2.5).\nTelco Cloud Platform 3.0, 4.x, 5.0.x, 5.1.x, 5.2 and Telco Cloud Infrastructure 3.0 are also affected (see KB463116).",
-   "fetched_at": "2026-11-24T13:52:16.047021+00:00",
+   "fetched_at": "2026-12-24T18:52:15.611791+00:00",
    "found": true,
    "id": "CVE-2026-123890",
    "last_modified": "2026-11-21T05:18:10.817",
@@ -3123,5 +3123,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-24T10:34:39.242647+00:00"
+ "generated_at": "2026-12-24T18:52:15.441374+00:00"
 }
