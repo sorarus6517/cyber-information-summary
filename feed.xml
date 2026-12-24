@@ -4,7 +4,28 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Thu, 24 Dec 2026 01:31:44 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 10:34:39 +0000</lastBuildDate>
+<item>
+<title>[JPCERT/CC(日本)] 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)</title>
+<link>https://www.jpcert.or.jp/at/2026/at260042.html</link>
+<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260042.html</guid>
+<pubDate>Thu, 24 Dec 2026 07:40:00 +0000</pubDate>
+<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260042.html</description>
+</item>
+<item>
+<title>[JVN(日本)] Movable Typeにおける複数の脆弱性</title>
+<link>https://jvn.jp/jp/JVN87281170/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN87281170/</guid>
+<pubDate>Thu, 24 Dec 2026 06:30:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN87281170/</description>
+</item>
+<item>
+<title>[JVN(日本)] スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性</title>
+<link>https://jvn.jp/jp/JVN57662308/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN57662308/</guid>
+<pubDate>Thu, 24 Dec 2026 03:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN57662308/</description>
+</item>
 <item>
 <title>[CISA(米国)] CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
 <link>https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
@@ -216,20 +237,6 @@
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog</description>
 </item>
 <item>
-<title>[JVN(日本)] Movable Typeにおける複数の脆弱性</title>
-<link>https://jvn.jp/jp/JVN87281170/</link>
-<guid isPermaLink="true">https://jvn.jp/jp/JVN87281170/</guid>
-<pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
-<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN87281170/</description>
-</item>
-<item>
-<title>[JPCERT/CC(日本)] 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)</title>
-<link>https://www.jpcert.or.jp/at/2026/at260042.html</link>
-<guid isPermaLink="true">https://www.jpcert.or.jp/at/2026/at260042.html</guid>
-<pubDate>Tue, 22 Dec 2026 06:58:00 +0000</pubDate>
-<description>JPCERT/CC(日本) が公表。原文: https://www.jpcert.or.jp/at/2026/at260042.html</description>
-</item>
-<item>
 <title>[JVN(日本)] WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性</title>
 <link>https://jvn.jp/jp/JVN76673568/</link>
 <guid isPermaLink="true">https://jvn.jp/jp/JVN76673568/</guid>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</description>
-</item>
-<item>
-<title>[CISA(米国)] Tycon Systems TPDIN-SC48-20</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09</description>
 </item>
 </channel></rss>

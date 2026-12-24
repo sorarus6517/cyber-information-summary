@@ -3,6 +3,8 @@
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
 ■ JPCERT/CC(日本)
+・注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)（2026年12月24日）
+  https://www.jpcert.or.jp/at/2026/at260042.html
 ・Weekly Report: Google Chromeに複数の脆弱性（2026年12月23日）
   https://www.jpcert.or.jp/wr/2026/wr261223.html#1
 ・Weekly Report: 複数のSonicWall製品に脆弱性（2026年12月23日）
@@ -49,12 +51,14 @@
   https://www.jpcert.or.jp/wr/2026/wr261223.html#22
 ・Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開（2026年12月23日）
   https://www.jpcert.or.jp/wr/2026/wr261223.html#23
-・注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (公開)（2026年12月22日）
-  https://www.jpcert.or.jp/at/2026/at260042.html
 ・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)（2026年12月18日）
   https://www.jpcert.or.jp/at/2026/at260041.html
 
 ■ JVN(日本)
+・Movable Typeにおける複数の脆弱性（2026年12月24日）
+  https://jvn.jp/jp/JVN87281170/
+・スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性（2026年12月24日）
+  https://jvn.jp/jp/JVN57662308/
 ・GROWIにおける情報漏えいの脆弱性（2026年12月23日）
   https://jvn.jp/jp/JVN29322985/
 ・キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性（2026年12月23日）
@@ -65,8 +69,6 @@
   https://jvn.jp/jp/JVN15964389/
 ・OpenSSLの脆弱性に関するアップデート（2026年12月22日）（2026年12月23日）
   https://jvn.jp/vu/JVNVU99579794/
-・Movable Typeにおける複数の脆弱性（2026年12月22日）
-  https://jvn.jp/jp/JVN87281170/
 ・WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性（2026年12月22日）
   https://jvn.jp/jp/JVN76673568/
 ・mackerel-agentにおけるアクセス制限不備の脆弱性（2026年12月21日）
@@ -75,8 +77,6 @@
   https://jvn.jp/vu/JVNVU99894117/
 ・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性（2026年12月18日）
   https://jvn.jp/jp/JVN64740097/
-・Siemens製品に対するアップデート（2026年12月）（2026年12月18日）
-  https://jvn.jp/vu/JVNVU94213869/
 
 ■ IPA(日本)
 ・「Movable Type」における複数の脆弱性について（JVN#87281170）（2026年12月22日）
