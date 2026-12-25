@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Thu, 24 Dec 2026 18:52:15 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 01:24:50 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性</title>
+<link>https://jvn.jp/vu/JVNVU92356658/</link>
+<guid isPermaLink="true">https://jvn.jp/vu/JVNVU92356658/</guid>
+<pubDate>Fri, 25 Dec 2026 01:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/vu/JVNVU92356658/</description>
+</item>
 <item>
 <title>[JPCERT/CC(日本)] 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)</title>
 <link>https://www.jpcert.or.jp/at/2026/at260042.html</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</description>
-</item>
-<item>
-<title>[CISA(米国)] Tozed Kangwei ZLT X300 5G CPE Router</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08</description>
 </item>
 </channel></rss>

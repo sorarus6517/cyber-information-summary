@@ -55,6 +55,8 @@
   https://www.jpcert.or.jp/at/2026/at260041.html
 
 ■ JVN(日本)
+・Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性（2026年12月25日）
+  https://jvn.jp/vu/JVNVU92356658/
 ・Movable Typeにおける複数の脆弱性（2026年12月24日）
   https://jvn.jp/jp/JVN87281170/
 ・スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性（2026年12月24日）
@@ -75,8 +77,6 @@
   https://jvn.jp/vu/JVNVU96673373/
 ・Cente MQTTcにおける境界外読み取りの脆弱性（2026年12月21日）
   https://jvn.jp/vu/JVNVU99894117/
-・SoftBank製Airターミナル6におけるOSコマンドインジェクションの脆弱性（2026年12月18日）
-  https://jvn.jp/jp/JVN64740097/
 
 ■ IPA(日本)
 ・「Movable Type」における複数の脆弱性について（JVN#87281170）（2026年12月22日）

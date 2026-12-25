@@ -12,15 +12,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 257 / 280 ]
+**本文** [ 216 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月24日
+【本日の公式セキュリティ情報】12月25日
 
 主な発表:
-・注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)
+・Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性
 
-日本の機関（JPCERT/CC・JVN）からは3件。
+日本の機関（JVN）からは1件。
 詳細はリプライのリンクから。
 ```
 
@@ -44,7 +44,7 @@ https://cyber-information-summary.pages.dev/
 主な発表:
 ・Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起
 
-日本の機関（JPCERT/CC・JVN・IPA）からは35件。
+日本の機関（JPCERT/CC・JVN・IPA）からは36件。
 詳細はリプライのリンクから。
 ```
 
@@ -59,6 +59,22 @@ https://cyber-information-summary.pages.dev/w/2026-W52.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### JVN（2026年12月25日）
+
+本文 [ 126 / 280 ]
+
+```
+【JVN】Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://jvn.jp/vu/JVNVU92356658/
+```
 
 ### JPCERT/CC（2026年12月24日）
 
@@ -234,22 +250,6 @@ https://www.jpcert.or.jp/wr/2026/wr261223.html#2
 ```
 原文はこちら
 https://www.jpcert.or.jp/wr/2026/wr261223.html#3
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 105 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#4
 ```
 
 ---
