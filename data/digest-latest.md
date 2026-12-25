@@ -51,10 +51,10 @@
   https://www.jpcert.or.jp/wr/2026/wr261223.html#22
 ・Weekly Report: JPCERT/CCが「AIエージェントを用いた .NET Frameworkの脆弱性（CVE-2026-142748）の悪用事例」を公開（2026年12月23日）
   https://www.jpcert.or.jp/wr/2026/wr261223.html#23
-・注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起 (公開)（2026年12月18日）
-  https://www.jpcert.or.jp/at/2026/at260041.html
 
 ■ JVN(日本)
+・Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性（2026年12月25日）
+  https://jvn.jp/jp/JVN42431444/
 ・Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性（2026年12月25日）
   https://jvn.jp/vu/JVNVU92356658/
 ・Movable Typeにおける複数の脆弱性（2026年12月24日）

@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Fri, 25 Dec 2026 01:24:50 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 10:43:38 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性</title>
+<link>https://jvn.jp/jp/JVN42431444/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN42431444/</guid>
+<pubDate>Fri, 25 Dec 2026 03:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN42431444/</description>
+</item>
 <item>
 <title>[JVN(日本)] Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性</title>
 <link>https://jvn.jp/vu/JVNVU92356658/</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</description>
-</item>
-<item>
-<title>[CISA(米国)] Tenda Technology Co. HG15</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07</description>
 </item>
 </channel></rss>
