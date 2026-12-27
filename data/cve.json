@@ -1941,10 +1941,10 @@
     "CWE-434"
    ],
    "desc_en": "Adobe Commerce is affected by an Unrestricted Upload of File with Dangerous Type vulnerability that could result in arbitrary code execution in the context of the current user, potentially gaining elevated access or control over the victim's account or session. Exploitation of this issue requires user interaction in that a victim must visit a maliciously crafted URL or interact with a compromised web page. Scope is changed.",
-   "fetched_at": "2026-11-27T01:46:04.286286+00:00",
+   "fetched_at": "2026-12-27T05:55:41.964542+00:00",
    "found": true,
    "id": "CVE-2026-48356",
-   "last_modified": "2026-10-28T13:34:50.330",
+   "last_modified": "2026-12-03T21:18:14.100",
    "products": [
     [
      "adobe",
@@ -3123,5 +3123,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-26T21:58:31.659342+00:00"
+ "generated_at": "2026-12-27T05:55:41.653840+00:00"
 }
