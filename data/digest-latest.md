@@ -53,6 +53,8 @@
   https://www.jpcert.or.jp/wr/2026/wr261223.html#23
 
 ■ JVN(日本)
+・GROWIにおける権限チェックの欠如の脆弱性（2026年12月28日）
+  https://jvn.jp/vu/JVNVU91629745/
 ・Tera Termおよび同梱のプラグインにおける複数の脆弱性（2026年12月28日）
   https://jvn.jp/jp/JVN95360045/
 ・Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性（2026年12月25日）
@@ -75,8 +77,6 @@
   https://jvn.jp/vu/JVNVU99579794/
 ・WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性（2026年12月22日）
   https://jvn.jp/jp/JVN76673568/
-・mackerel-agentにおけるアクセス制限不備の脆弱性（2026年12月21日）
-  https://jvn.jp/vu/JVNVU96673373/
 
 ■ IPA(日本)
 ・「Movable Type」における複数の脆弱性について（JVN#87281170）（2026年12月22日）
