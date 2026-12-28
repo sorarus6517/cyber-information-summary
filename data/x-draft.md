@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月28日 自動生成）
+# Xの投稿下書き（2026年12月29日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,12 +12,13 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 204 / 280 ]
+**本文** [ 265 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月28日
 
 主な発表:
+・CISA Adds Three Known Exploited Vulnerabilities to Catalog
 ・GROWIにおける権限チェックの欠如の脆弱性
 ・Tera Termおよび同梱のプラグインにおける複数の脆弱性
 
@@ -37,14 +38,14 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 212 / 280 ]
+**本文** [ 219 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月28日〜1月3日
 
 主な発表:
+・CISA Adds Three Known Exploited Vulnerabilities to Catalog
 ・GROWIにおける権限チェックの欠如の脆弱性
-・Tera Termおよび同梱のプラグインにおける複数の脆弱性
 
 日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
@@ -61,6 +62,22 @@ https://cyber-information-summary.pages.dev/w/2026-W53.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### CISA（2026年12月28日）
+
+本文 [ 80 / 280 ]
+
+```
+【CISA】CISA Adds Three Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog
+```
 
 ### JVN（2026年12月28日）
 
