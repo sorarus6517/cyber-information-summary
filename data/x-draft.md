@@ -10,17 +10,17 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ---
 
-## 1. 本日のまとめ（注意: 3日前の分です。新しい発表がまだありません）
+## 1. 本日のまとめ
 
-**本文** [ 188 / 280 ]
+**本文** [ 162 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月25日
+【本日の公式セキュリティ情報】12月28日
 
 主な発表:
-・Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性
+・Tera Termおよび同梱のプラグインにおける複数の脆弱性
 
-日本の機関（JVN）からは2件。
+日本の機関（JVN）からは1件。
 詳細はリプライのリンクから。
 ```
 
@@ -36,15 +36,15 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 251 / 280 ]
+**本文** [ 170 / 280 ]
 
 ```
-【今週の公式セキュリティ情報】12月21日〜12月27日
+【今週の公式セキュリティ情報】12月28日〜1月3日
 
 主な発表:
-・Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起
+・Tera Termおよび同梱のプラグインにおける複数の脆弱性
 
-日本の機関（JPCERT/CC・JVN・IPA）からは37件。
+日本の機関（JVN）からは1件。
 詳細はリプライのリンクから。
 ```
 
@@ -52,7 +52,7 @@ https://cyber-information-summary.pages.dev/
 
 ```
 一覧はこちら
-https://cyber-information-summary.pages.dev/w/2026-W52.html
+https://cyber-information-summary.pages.dev/w/2026-W53.html
 #セキュリティ #脆弱性情報
 ```
 
@@ -60,12 +60,12 @@ https://cyber-information-summary.pages.dev/w/2026-W52.html
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
 
-### JVN（2026年12月25日）
+### JVN（2026年12月28日）
 
-本文 [ 98 / 280 ]
+本文 [ 72 / 280 ]
 
 ```
-【JVN】Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性
+【JVN】Tera Termおよび同梱のプラグインにおける複数の脆弱性
 #セキュリティ
 ```
 
@@ -73,183 +73,7 @@ https://cyber-information-summary.pages.dev/w/2026-W52.html
 
 ```
 原文はこちら
-https://jvn.jp/jp/JVN42431444/
-```
-
-### JVN（2026年12月25日）
-
-本文 [ 126 / 280 ]
-
-```
-【JVN】Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU92356658/
-```
-
-### JPCERT/CC（2026年12月24日）
-
-本文 [ 162 / 280 ]
-
-```
-【JPCERT/CC】注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起 (更新)
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/at/2026/at260042.html
-```
-
-### JVN（2026年12月24日）
-
-本文 [ 53 / 280 ]
-
-```
-【JVN】Movable Typeにおける複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN87281170/
-```
-
-### JVN（2026年12月24日）
-
-本文 [ 101 / 280 ]
-
-```
-【JVN】スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN57662308/
-```
-
-### CISA（2026年12月23日）
-
-本文 [ 79 / 280 ]
-
-```
-【CISA】CISA Adds Four Known Exploited Vulnerabilities to Catalog
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
-```
-
-### JVN（2026年12月23日）
-
-本文 [ 52 / 280 ]
-
-```
-【JVN】GROWIにおける情報漏えいの脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN29322985/
-```
-
-### JVN（2026年12月23日）
-
-本文 [ 119 / 280 ]
-
-```
-【JVN】キーエンス製Safety Device ConfiguratorにおけるXML外部エンティティ参照（XXE）の不適切な制限の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/vu/JVNVU92853521/
-```
-
-### JVN（2026年12月23日）
-
-本文 [ 88 / 280 ]
-
-```
-【JVN】EC-CUBE 3系における代替パスまたはチャネルを使用した認証回避の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN03446866/
-```
-
-### JVN（2026年12月23日）
-
-本文 [ 73 / 280 ]
-
-```
-【JVN】WordPress用プラグインNinja Formsにおける複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://jvn.jp/jp/JVN15964389/
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 69 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: Google Chromeに複数の脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#1
-```
-
-### JPCERT/CC（2026年12月23日）
-
-本文 [ 69 / 280 ]
-
-```
-【JPCERT/CC】Weekly Report: 複数のSonicWall製品に脆弱性
-#セキュリティ
-```
-
-リプライ [ 36 / 280 ]
-
-```
-原文はこちら
-https://www.jpcert.or.jp/wr/2026/wr261223.html#2
+https://jvn.jp/jp/JVN95360045/
 ```
 
 ---

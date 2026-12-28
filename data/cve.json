@@ -1879,7 +1879,7 @@
     "CWE-778"
    ],
    "desc_en": "VMware ESX contains an insufficient logging vulnerability. A malicious administrator could exploit this issue to perform certain operations without them being logged.",
-   "fetched_at": "2026-11-27T22:44:50.002988+00:00",
+   "fetched_at": "2026-12-28T01:16:56.260436+00:00",
    "found": true,
    "id": "CVE-2026-41709",
    "last_modified": "2026-10-29T17:29:11.590",
@@ -3123,5 +3123,5 @@
    "status": "Analyzed"
   }
  },
- "generated_at": "2026-12-27T18:55:02.366520+00:00"
+ "generated_at": "2026-12-28T01:16:56.119808+00:00"
 }

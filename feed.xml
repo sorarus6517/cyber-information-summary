@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Sun, 27 Dec 2026 18:55:02 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 01:16:56 +0000</lastBuildDate>
+<item>
+<title>[JVN(日本)] Tera Termおよび同梱のプラグインにおける複数の脆弱性</title>
+<link>https://jvn.jp/jp/JVN95360045/</link>
+<guid isPermaLink="true">https://jvn.jp/jp/JVN95360045/</guid>
+<pubDate>Mon, 28 Dec 2026 01:00:00 +0000</pubDate>
+<description>JVN(日本) が公表。原文: https://jvn.jp/jp/JVN95360045/</description>
+</item>
 <item>
 <title>[JVN(日本)] Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性</title>
 <link>https://jvn.jp/jp/JVN42431444/</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
 <description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02</description>
-</item>
-<item>
-<title>[CISA(米国)] Crebri Technologies ERP</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01</description>
 </item>
 </channel></rss>
