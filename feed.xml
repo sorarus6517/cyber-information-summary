@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Tue, 29 Dec 2026 17:21:39 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 23:44:35 +0000</lastBuildDate>
+<item>
+<title>[CISA(米国)] CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog</description>
+</item>
 <item>
 <title>[CISA(米国)] CISA Adds Three Known Exploited Vulnerabilities to Catalog</title>
 <link>https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html</guid>
 <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
 <description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html</description>
-</item>
-<item>
-<title>[CISA(米国)] Inductive Automation Ignition</title>
-<link>https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</link>
-<guid isPermaLink="true">https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</guid>
-<pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
-<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03</description>
 </item>
 </channel></rss>

@@ -10,19 +10,16 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ---
 
-## 1. 本日のまとめ（注意: 2日前の分です。新しい発表がまだありません）
+## 1. 本日のまとめ
 
-**本文** [ 265 / 280 ]
+**本文** [ 139 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月28日
+【本日の公式セキュリティ情報】12月29日
 
 主な発表:
-・CISA Adds Three Known Exploited Vulnerabilities to Catalog
-・GROWIにおける権限チェックの欠如の脆弱性
-・Tera Termおよび同梱のプラグインにおける複数の脆弱性
+・CISA Adds Four Known Exploited Vulnerabilities to Catalog
 
-日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
 ```
 
@@ -38,14 +35,14 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 219 / 280 ]
+**本文** [ 237 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月28日〜1月3日
 
 主な発表:
+・CISA Adds Four Known Exploited Vulnerabilities to Catalog
 ・CISA Adds Three Known Exploited Vulnerabilities to Catalog
-・GROWIにおける権限チェックの欠如の脆弱性
 
 日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
@@ -62,6 +59,22 @@ https://cyber-information-summary.pages.dev/w/2026-W53.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### CISA（2026年12月29日）
+
+本文 [ 79 / 280 ]
+
+```
+【CISA】CISA Adds Four Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog
+```
 
 ### CISA（2026年12月28日）
 
