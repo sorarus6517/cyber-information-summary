@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月29日時点 / 39件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月29日時点 / 38件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -75,8 +75,6 @@
   https://jvn.jp/jp/JVN15964389/
 ・OpenSSLの脆弱性に関するアップデート（2026年12月22日）（2026年12月23日）
   https://jvn.jp/vu/JVNVU99579794/
-・WordPress用プラグインYoast SEO Freeにおける権限チェック欠如の脆弱性（2026年12月22日）
-  https://jvn.jp/jp/JVN76673568/
 
 ■ CISA(米国)
 ・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年12月28日）
