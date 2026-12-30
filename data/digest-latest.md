@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月30日時点 / 10件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月31日時点 / 10件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -21,12 +21,12 @@
   https://jvn.jp/jp/JVN57662308/
 
 ■ CISA(米国)
+・CISA Adds Eight Known Exploited Vulnerabilities to Catalog（2026年12月30日）
+  https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog
 ・CISA Adds Four Known Exploited Vulnerabilities to Catalog（2026年12月29日）
   https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog
 ・CISA Adds Three Known Exploited Vulnerabilities to Catalog（2026年12月28日）
   https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog
-・CISA Adds Four Known Exploited Vulnerabilities to Catalog（2026年12月23日）
-  https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
 
 すべての項目: https://cyber-information-summary.pages.dev/
 週ごとのまとめ: https://cyber-information-summary.pages.dev/archive.html

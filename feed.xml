@@ -4,7 +4,14 @@
 <link>https://cyber-information-summary.pages.dev/</link>
 <description>米国CISA・日本JPCERT/CC・JVN・IPA・英国NCSCが公表したサイバーセキュリティの注意喚起を、日本語で横断的にまとめています。</description>
 <language>ja</language>
-<lastBuildDate>Wed, 30 Dec 2026 06:43:21 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 20:15:19 +0000</lastBuildDate>
+<item>
+<title>[CISA(米国)] CISA Adds Eight Known Exploited Vulnerabilities to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog</link>
+<guid isPermaLink="true">https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog</guid>
+<pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+<description>CISA(米国) が公表。原文: https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog</description>
+</item>
 <item>
 <title>[CISA(米国)] CISA Adds Four Known Exploited Vulnerabilities to Catalog</title>
 <link>https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog</link>
@@ -347,12 +354,5 @@
 <guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html</guid>
 <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
 <description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html</description>
-</item>
-<item>
-<title>[IPA(日本)] Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)</title>
-<link>https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html</link>
-<guid isPermaLink="true">https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html</guid>
-<pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-<description>IPA(日本) が公表。原文: https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html</description>
 </item>
 </channel></rss>

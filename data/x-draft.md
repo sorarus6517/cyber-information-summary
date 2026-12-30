@@ -1,4 +1,4 @@
-# Xの投稿下書き（2026年12月30日 自動生成）
+# Xの投稿下書き（2026年12月31日 自動生成）
 
 **本文を投稿したあと、その投稿に自分でリプライしてリンクを貼ってください。**
 Xは外部リンクを含む投稿の表示を抑える傾向があるため、本文にはリンクを入れず、
@@ -12,13 +12,13 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 139 / 280 ]
+**本文** [ 140 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月29日
+【本日の公式セキュリティ情報】12月30日
 
 主な発表:
-・CISA Adds Four Known Exploited Vulnerabilities to Catalog
+・CISA Adds Eight Known Exploited Vulnerabilities to Catalog
 
 詳細はリプライのリンクから。
 ```
@@ -41,8 +41,8 @@ https://cyber-information-summary.pages.dev/
 【今週の公式セキュリティ情報】12月28日〜1月3日
 
 主な発表:
+・CISA Adds Eight Known Exploited Vulnerabilities to Catalog
 ・CISA Adds Four Known Exploited Vulnerabilities to Catalog
-・CISA Adds Three Known Exploited Vulnerabilities to Catalog
 
 日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
@@ -59,6 +59,22 @@ https://cyber-information-summary.pages.dev/w/2026-W53.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### CISA（2026年12月30日）
+
+本文 [ 80 / 280 ]
+
+```
+【CISA】CISA Adds Eight Known Exploited Vulnerabilities to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog
+```
 
 ### CISA（2026年12月29日）
 
