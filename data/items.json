@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-30T20:15:16.653878+00:00",
- "count": 687,
+ "generated_at": "2026-12-30T23:42:53.332006+00:00",
+ "count": 688,
  "items": [
   {
    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
@@ -11,6 +11,18 @@
    "source_id": "cisa",
    "source_name": "CISA(米国)",
    "country": "US",
+   "theme": "cyber",
+   "lang": "en"
+  },
+  {
+   "title": "NCSC statement on algorithms requiring post-quantum cryptography migration",
+   "url": "https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration",
+   "published": "2026-12-30T12:00:00+00:00",
+   "date_estimated": false,
+   "first_seen": "2026-12-30T23:42:53.332006+00:00",
+   "source_id": "ncsc",
+   "source_name": "NCSC(英国)",
+   "country": "GB",
    "theme": "cyber",
    "lang": "en"
   },

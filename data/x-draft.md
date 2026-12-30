@@ -12,13 +12,14 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ## 1. 本日のまとめ
 
-**本文** [ 140 / 280 ]
+**本文** [ 217 / 280 ]
 
 ```
 【本日の公式セキュリティ情報】12月30日
 
 主な発表:
 ・CISA Adds Eight Known Exploited Vulnerabilities to Catalog
+・NCSC statement on algorithms requiring post-quantum cryptography migration
 
 詳細はリプライのリンクから。
 ```
@@ -35,14 +36,14 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 237 / 280 ]
+**本文** [ 254 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月28日〜1月3日
 
 主な発表:
 ・CISA Adds Eight Known Exploited Vulnerabilities to Catalog
-・CISA Adds Four Known Exploited Vulnerabilities to Catalog
+・NCSC statement on algorithms requiring post-quantum cryptography migration
 
 日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
@@ -74,6 +75,22 @@ https://cyber-information-summary.pages.dev/w/2026-W53.html
 ```
 原文はこちら
 https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog
+```
+
+### NCSC（2026年12月30日）
+
+本文 [ 96 / 280 ]
+
+```
+【NCSC】NCSC statement on algorithms requiring post-quantum cryptography migration
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.ncsc.gov.uk/news/statement-on-algorithms-requiring-post-quantum-cryptography-migration
 ```
 
 ### CISA（2026年12月29日）
