@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2026年12月31日時点 / 11件)
+件名: 今週のサイバー注意喚起まとめ(2026年12月31日時点 / 9件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -15,10 +15,6 @@
   https://jvn.jp/jp/JVN42431444/
 ・Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性（2026年12月25日）
   https://jvn.jp/vu/JVNVU92356658/
-・Movable Typeにおける複数の脆弱性（2026年12月24日）
-  https://jvn.jp/jp/JVN87281170/
-・スマートフォンアプリ「ASTEMPO SMART plus」における認証情報の不十分な保護の脆弱性（2026年12月24日）
-  https://jvn.jp/jp/JVN57662308/
 
 ■ CISA(米国)
 ・CISA Adds Eight Known Exploited Vulnerabilities to Catalog（2026年12月30日）
