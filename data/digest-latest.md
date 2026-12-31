@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2027年1月1日時点 / 8件)
+件名: 今週のサイバー注意喚起まとめ(2027年1月1日時点 / 9件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -13,6 +13,8 @@
   https://jvn.jp/vu/JVNVU92356658/
 
 ■ CISA(米国)
+・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月31日）
+  https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
 ・CISA Adds Eight Known Exploited Vulnerabilities to Catalog（2026年12月30日）
   https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog
 ・CISA Adds Four Known Exploited Vulnerabilities to Catalog（2026年12月29日）

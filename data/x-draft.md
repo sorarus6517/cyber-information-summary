@@ -10,16 +10,15 @@ Xは外部リンクを含む投稿の表示を抑える傾向があるため、�
 
 ---
 
-## 1. 本日のまとめ（注意: 2日前の分です。新しい発表がまだありません）
+## 1. 本日のまとめ
 
-**本文** [ 217 / 280 ]
+**本文** [ 136 / 280 ]
 
 ```
-【本日の公式セキュリティ情報】12月30日
+【本日の公式セキュリティ情報】12月31日
 
 主な発表:
-・CISA Adds Eight Known Exploited Vulnerabilities to Catalog
-・NCSC statement on algorithms requiring post-quantum cryptography migration
+・CISA Adds One Known Exploited Vulnerability to Catalog
 
 詳細はリプライのリンクから。
 ```
@@ -36,14 +35,14 @@ https://cyber-information-summary.pages.dev/
 
 ## 2. 今週のまとめ
 
-**本文** [ 254 / 280 ]
+**本文** [ 234 / 280 ]
 
 ```
 【今週の公式セキュリティ情報】12月28日〜1月3日
 
 主な発表:
+・CISA Adds One Known Exploited Vulnerability to Catalog
 ・CISA Adds Eight Known Exploited Vulnerabilities to Catalog
-・NCSC statement on algorithms requiring post-quantum cryptography migration
 
 日本の機関（JVN）からは2件。
 詳細はリプライのリンクから。
@@ -60,6 +59,22 @@ https://cyber-information-summary.pages.dev/w/2026-W53.html
 ---
 
 ## 3. 1件ずつ紹介する下書き（新しい順に最大12件）
+
+### CISA（2026年12月31日）
+
+本文 [ 76 / 280 ]
+
+```
+【CISA】CISA Adds One Known Exploited Vulnerability to Catalog
+#セキュリティ
+```
+
+リプライ [ 36 / 280 ]
+
+```
+原文はこちら
+https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
+```
 
 ### CISA（2026年12月30日）
 
