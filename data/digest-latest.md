@@ -1,4 +1,4 @@
-件名: 今週のサイバー注意喚起まとめ(2027年1月1日時点 / 9件)
+件名: 今週のサイバー注意喚起まとめ(2027年1月1日時点 / 7件)
 
 公式セキュリティ情報まとめ です。直近1週間に各国の公的機関が公表した注意喚起をまとめました。
 
@@ -7,10 +7,6 @@
   https://jvn.jp/vu/JVNVU91629745/
 ・Tera Termおよび同梱のプラグインにおける複数の脆弱性（2026年12月28日）
   https://jvn.jp/jp/JVN95360045/
-・Androidアプリ「JPKI利用者ソフト」における入力リストによる制限が不十分な脆弱性（2026年12月25日）
-  https://jvn.jp/jp/JVN42431444/
-・Sleipnir Mobile for iPhone / iPadのユーザーインターフェースにおいて偽のアドレスバーなどが表示される脆弱性（2026年12月25日）
-  https://jvn.jp/vu/JVNVU92356658/
 
 ■ CISA(米国)
 ・CISA Adds One Known Exploited Vulnerability to Catalog（2026年12月31日）
